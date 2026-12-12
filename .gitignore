@@ -1,10 +1,14 @@
-﻿# 运行期缓存与临时文件（不属于交付内容）
+# 运行期缓存与临时文件（不属于交付内容）
+# 注意：以下模式必须锚定到仓库根目录，否则会误伤 site-packages 里的同名目录
+#       （历史教训：logs/ 曾把 opentelemetry/logs 整个包排除，导致对方电脑上无法启动）
+/__pycache__/
 __pycache__/
 *.pyc
 *.pyo
 .pytest_cache/
 *.log
-logs/
+/logs/
+/data/*.log
 app.db-wal
 app.db-shm
 Thumbs.db
