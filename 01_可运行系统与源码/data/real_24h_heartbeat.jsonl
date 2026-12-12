@@ -1,0 +1,4 @@
+{"mode": "REAL_WALL_CLOCK", "sequence": 1, "timestamp": "2026-12-02T15:17:16+08:00", "elapsed_seconds": 12.6, "service_alive": true}
+{"mode": "REAL_WALL_CLOCK", "sequence": 2, "timestamp": "2026-12-02T15:17:26+08:00", "elapsed_seconds": 22.6, "service_alive": true}
+{"mode": "REAL_WALL_CLOCK", "sequence": 3, "timestamp": "2026-12-02T15:17:36+08:00", "elapsed_seconds": 32.6, "service_alive": true}
+{"mode": "REAL_WALL_CLOCK", "sequence": 4, "timestamp": "2026-12-02T15:17:46+08:00", "elapsed_seconds": 42.6, "service_alive": true}

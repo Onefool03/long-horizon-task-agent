@@ -1,0 +1,12 @@
+﻿# 运行期缓存与临时文件（不属于交付内容）
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.log
+logs/
+app.db-wal
+app.db-shm
+Thumbs.db
+desktop.ini
+.DS_Store

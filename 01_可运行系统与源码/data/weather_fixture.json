@@ -1,0 +1,17 @@
+{
+  "note": "本地演示天气源：按城市与日期确定性生成可核对数据，非真实气象数据；接入真实接口时替换本文件与适配器即可。",
+  "cities": ["北京", "上海", "广州", "合肥", "杭州", "成都"],
+  "conditions": ["晴", "多云", "阴", "小雨", "中雨", "晴转多云"],
+  "city_profiles": {
+    "北京": {"min_temp_base": -5, "min_temp_span": 6},
+    "上海": {"min_temp_base": 3, "min_temp_span": 5},
+    "广州": {"min_temp_base": 12, "min_temp_span": 6},
+    "合肥": {"min_temp_base": -1, "min_temp_span": 5},
+    "杭州": {"min_temp_base": 2, "min_temp_span": 5},
+    "成都": {"min_temp_base": 4, "min_temp_span": 5}
+  },
+  "season_temp_offset": {
+    "1": 0, "2": 1, "3": 8, "4": 14, "5": 18, "6": 22,
+    "7": 24, "8": 24, "9": 19, "10": 13, "11": 6, "12": 0
+  }
+}

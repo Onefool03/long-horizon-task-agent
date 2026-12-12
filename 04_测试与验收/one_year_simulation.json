@@ -1,0 +1,31 @@
+{
+  "period": "2026-12-12 ~ 2027-12-12",
+  "tasks": {
+    "历史上的今天": {
+      "task_type": "history",
+      "occurrences_in_365_days": 365,
+      "first": "2026-12-12T07:00:00+08:00",
+      "last": "2027-12-11T07:00:00+08:00"
+    },
+    "每日央视新闻": {
+      "task_type": "news",
+      "occurrences_in_365_days": 365,
+      "first": "2026-12-12T07:30:00+08:00",
+      "last": "2027-12-11T07:30:00+08:00"
+    },
+    "合肥每日天气": {
+      "task_type": "weather",
+      "occurrences_in_365_days": 365,
+      "first": "2026-12-12T08:00:00+08:00",
+      "last": "2027-12-11T08:00:00+08:00"
+    },
+    "考研英语每日10词（艾宾浩斯复习）": {
+      "task_type": "english",
+      "occurrences_in_365_days": 365,
+      "first": "2026-12-12T21:00:00+08:00",
+      "last": "2027-12-11T21:00:00+08:00"
+    }
+  },
+  "total_occurrences": 1460,
+  "passed": true
+}

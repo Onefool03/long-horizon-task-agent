@@ -1,0 +1,13 @@
+{
+  "running_with_retry_budget": {
+    "status": "queued",
+    "attempt": 2,
+    "error": "服务重启导致中断，已自动补跑"
+  },
+  "running_without_retry_budget": {
+    "status": "failed",
+    "attempt": 3,
+    "error": "服务重启导致中断且重试次数已用尽"
+  },
+  "passed": true
+}

@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-12-12T15:26:41+08:00",
+  "scope": "4 个每日任务：历史上的今天 / 每日央视新闻 / 合肥每日天气 / 考研英语每日10词（艾宾浩斯复习）",
+  "simulation_window": "2026-12-12 ~ 2027-03-11",
+  "tasks": [
+    {
+      "key": "history_today",
+      "id": "task_44f13c2a9d5d",
+      "name": "历史上的今天",
+      "type": "history",
+      "time_of_day": "07:00",
+      "note": "每天 07:00 取「历史上的今天」，未收录日期按最近日期回退并标注"
+    },
+    {
+      "key": "cctv_news_daily",
+      "id": "task_1df43d6ee06e",
+      "name": "每日央视新闻",
+      "type": "news",
+      "time_of_day": "07:30",
+      "note": "每天 07:30 获取央视新闻简报，带来源与原文链接"
+    },
+    {
+      "key": "hefei_weather_daily",
+      "id": "task_0acc3ccdce10",
+      "name": "合肥每日天气",
+      "type": "weather",
+      "time_of_day": "08:00",
+      "note": "每天 08:00 查询合肥当日天气并生成出行提示"
+    },
+    {
+      "key": "english_daily_words",
+      "id": "task_23fbf4f12080",
+      "name": "考研英语每日10词（艾宾浩斯复习）",
+      "type": "english",
+      "time_of_day": "21:00",
+      "note": "每天 21:00 新学 10 个考研单词，并按艾宾浩斯曲线复习到期单词"
+    }
+  ],
+  "evidence_files": [
+    "schedule_records.csv",
+    "metrics.json",
+    "one_year_simulation.json",
+    "restart_recovery_test.json",
+    "simulated_24h_heartbeat.jsonl",
+    "real_run_notice.md",
+    "test_report.md",
+    "ebbinghaus_review.json",
+    "execution_records_acceptance.json",
+    "execution_records_sample.json",
+    "03_样例与演示/执行记录样例.md",
+    "03_样例与演示/samples_index.json"
+  ],
+  "coverage": {
+    "task_count": 4,
+    "schedule_count": 362,
+    "executions_by_type": {
+      "history": 92,
+      "news": 90,
+      "weather": 90,
+      "english": 90
+    },
+    "scenario_samples": {
+      "weather": 2,
+      "news": 2,
+      "history": 2,
+      "english": 2
+    },
+    "conversation_modes": {
+      "fixed_tasks": 4,
+      "new_tasks": 0
+    },
+    "lifecycle": {
+      "task": "合肥每日天气",
+      "disabled": {
+        "status": "disabled",
+        "next_run_at": null
+      },
+      "enabled": {
+        "status": "enabled",
+        "next_run_at": "2026-12-13T08:00:00+08:00"
+      },
+      "history_executions": 90,
+      "passed": true
+    },
+    "dedupe": {
+      "key": "UNIQUE(task_id, scheduled_at)",
+      "before": 1,
+      "after": 1,
+      "passed": true
+    },
+    "restart_recovery": {
+      "running_with_retry_budget": {
+        "status": "queued",
+        "attempt": 2,
+        "error": "服务重启导致中断，已自动补跑"
+      },
+      "running_without_retry_budget": {
+        "status": "failed",
+        "attempt": 3,
+        "error": "服务重启导致中断且重试次数已用尽"
+      },
+      "passed": true
+    },
+    "one_year_simulation": {
+      "period": "2026-12-12 ~ 2027-12-12",
+      "tasks": {
+        "历史上的今天": {
+          "task_type": "history",
+          "occurrences_in_365_days": 365,
+          "first": "2026-12-12T07:00:00+08:00",
+          "last": "2027-12-11T07:00:00+08:00"
+        },
+        "每日央视新闻": {
+          "task_type": "news",
+          "occurrences_in_365_days": 365,
+          "first": "2026-12-12T07:30:00+08:00",
+          "last": "2027-12-11T07:30:00+08:00"
+        },
+        "合肥每日天气": {
+          "task_type": "weather",
+          "occurrences_in_365_days": 365,
+          "first": "2026-12-12T08:00:00+08:00",
+          "last": "2027-12-11T08:00:00+08:00"
+        },
+        "考研英语每日10词（艾宾浩斯复习）": {
+          "task_type": "english",
+          "occurrences_in_365_days": 365,
+          "first": "2026-12-12T21:00:00+08:00",
+          "last": "2027-12-11T21:00:00+08:00"
+        }
+      },
+      "total_occurrences": 1460,
+      "passed": true
+    },
+    "ebbinghaus": {
+      "generated_at": "2026-12-12T15:26:40+08:00",
+      "intervals_days": [
+        1,
+        2,
+        4,
+        7,
+        15,
+        30
+      ],
+      "max_reviews_per_word": 6,
+      "bank_size": 572,
+      "words_entered_plan": 572,
+      "words_graduated": 310,
+      "stage_distribution": [
+        {
+          "stage": 5,
+          "status": "learning",
+          "count": 262
+        },
+        {
+          "stage": 6,
+          "status": "done",
+          "count": 310
+        }
+      ],
+      "english_executions": 90,
+      "new_words_total": 572,
+      "reviews_total": 3170,
+      "peak_reviews_in_a_day": 50,
+      "days_with_backlog": 0,
+      "bank_exhausted_on_day": 59,
+      "passed": true
+    },
+    "24h_mode_label": "加速时钟模拟，详见 simulated_24h_heartbeat.jsonl；真实运行见 real_run_notice.md"
+  },
+  "metrics": {
+    "in_process_startup_latency_ms": 760,
+    "startup_latency_source": "验收脚本进程内初始化（含建表、恢复、4 个任务创建）",
+    "total_tasks": 4,
+    "total_executions": 362,
+    "success_executions": 361,
+    "failed_executions": 1,
+    "success_rate": 0.9972,
+    "archive_completeness": 1.0,
+    "average_duration_ms": 5.73,
+    "conversations": 4,
+    "messages": 361,
+    "simulation_window": "2026-12-12 ~ 2027-03-11",
+    "simulation_days": 90
+  }
+}

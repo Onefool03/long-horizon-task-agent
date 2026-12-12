@@ -1,0 +1,9 @@
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27
+apscheduler>=3.10,<4
+httpx>=0.27
+pydantic>=2
+jinja2>=3.1
+python-multipart>=0.0.9
+# Access 归档库自动同步用；Windows 上提供预编译轮子，无需编译
+pyodbc>=5.0; sys_platform == "win32"

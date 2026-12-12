@@ -1,0 +1,12 @@
+[
+  {"id": "msg_001", "sender": "王老师", "role": "teacher", "timestamp": "2026-12-01T09:12:00+08:00", "content": "【数据结构】请完成第3章课后习题1-5，截止：12月5日23:59。"},
+  {"id": "msg_002", "sender": "李同学", "role": "student", "timestamp": "2026-12-01T10:03:00+08:00", "content": "老师，习题4的图是要有向图吗？"},
+  {"id": "msg_003", "sender": "李老师", "role": "teacher", "timestamp": "2026-12-02T14:20:00+08:00", "content": "【操作系统】实验二：进程调度模拟，截止：12月8日20:00，提交到学习通。"},
+  {"id": "msg_004", "sender": "张老师", "role": "teacher", "timestamp": "2026-12-03T11:05:00+08:00", "content": "【英语】请复习第5单元单词，下节课听写。"},
+  {"id": "msg_005", "sender": "王老师", "role": "teacher", "timestamp": "2026-12-04T16:40:00+08:00", "content": "【数据结构】补充要求：习题5需要写出时间复杂度分析。"},
+  {"id": "msg_006", "sender": "李老师", "role": "teacher", "timestamp": "2026-12-05T08:30:00+08:00", "content": "【操作系统】实验报告模板已上传，请注意格式。"},
+  {"id": "msg_007", "sender": "张老师", "role": "teacher", "timestamp": "2026-12-06T19:10:00+08:00", "content": "【英语】提交Unit 5词汇思维导图，截止：12月10日。"},
+  {"id": "msg_008", "sender": "王老师", "role": "teacher", "timestamp": "2026-12-07T15:55:00+08:00", "content": "【数据结构】本周答疑时间改为周五下午。"},
+  {"id": "msg_009", "sender": "李老师", "role": "teacher", "timestamp": "2026-12-08T12:00:00+08:00", "content": "【操作系统】实验二截止时间延长到12月10日20:00。"},
+  {"id": "msg_010", "sender": "张老师", "role": "teacher", "timestamp": "2026-12-09T10:15:00+08:00", "content": "【英语】听写范围调整为Unit 5重点词组。"}
+]

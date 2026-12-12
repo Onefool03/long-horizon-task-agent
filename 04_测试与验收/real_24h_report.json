@@ -1,0 +1,22 @@
+{
+  "mode": "REAL_WALL_CLOCK",
+  "started_at": "2026-12-02T15:17:04+08:00",
+  "finished_at": "2026-12-02T15:17:46+08:00",
+  "target_hours": 0.01,
+  "actual_elapsed_seconds": 42.7,
+  "actual_elapsed_hours": 0.012,
+  "completed_24h": false,
+  "service_exit_code": 1,
+  "service_exit_code_note": "Windows 下 terminate() 通常返回 1，不代表服务异常",
+  "startup_latency_seconds": 2.57,
+  "health_ready": true,
+  "heartbeat_file": "data/real_24h_heartbeat.jsonl",
+  "heartbeat_count": 4,
+  "service_log": "data/real_24h_service.log",
+  "total_executions": 0,
+  "success_executions": 0,
+  "failed_executions": 0,
+  "success_rate": 0,
+  "archive_completeness": 0,
+  "note": "本文件仅在真实连续运行脚本执行结束后生成；加速时钟模拟证据另见 simulated_24h_heartbeat.jsonl。"
+}

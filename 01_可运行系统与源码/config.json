@@ -1,0 +1,19 @@
+{
+  "db_path": "data/app.db",
+  "timezone": "Asia/Shanghai",
+  "scan_interval_seconds": 10,
+  "process_interval_seconds": 2,
+  "heartbeat_interval_seconds": 60,
+  "misfire_grace_seconds": 600,
+  "max_workers": 4,
+  "conversation_context_limit": 12,
+  "data_dir": "data",
+  "access_sync_enabled": true,
+  "access_sync_path": "F:/毕业设计/交付/02_数据库与配置/Access版/考研英语单词任务_归档数据库.accdb",
+  "llm": {
+    "mode": "local",
+    "api_base": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "timeout_seconds": 20
+  }
+}

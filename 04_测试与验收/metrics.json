@@ -1,0 +1,15 @@
+{
+  "in_process_startup_latency_ms": 760,
+  "startup_latency_source": "验收脚本进程内初始化（含建表、恢复、4 个任务创建）",
+  "total_tasks": 4,
+  "total_executions": 362,
+  "success_executions": 361,
+  "failed_executions": 1,
+  "success_rate": 0.9972,
+  "archive_completeness": 1.0,
+  "average_duration_ms": 5.73,
+  "conversations": 4,
+  "messages": 361,
+  "simulation_window": "2026-12-12 ~ 2027-03-11",
+  "simulation_days": 90
+}

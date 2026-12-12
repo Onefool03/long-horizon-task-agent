@@ -1,0 +1,666 @@
+{
+  "generated_at": "2026-12-12T15:26:40+08:00",
+  "intervals_days": [
+    1,
+    2,
+    4,
+    7,
+    15,
+    30
+  ],
+  "max_reviews_per_word": 6,
+  "bank_size": 572,
+  "words_entered_plan": 572,
+  "words_graduated": 310,
+  "stage_distribution": [
+    {
+      "stage": 5,
+      "status": "learning",
+      "count": 262
+    },
+    {
+      "stage": 6,
+      "status": "done",
+      "count": 310
+    }
+  ],
+  "english_executions": 90,
+  "new_words_total": 572,
+  "reviews_total": 3170,
+  "peak_reviews_in_a_day": 50,
+  "days_with_backlog": 0,
+  "bank_exhausted_on_day": 59,
+  "daily": [
+    {
+      "scheduled_at": "2026-12-12T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 0,
+      "backlog": 0,
+      "learned_total": 0
+    },
+    {
+      "scheduled_at": "2026-12-13T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 10,
+      "backlog": 0,
+      "learned_total": 10
+    },
+    {
+      "scheduled_at": "2026-12-14T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 10,
+      "backlog": 0,
+      "learned_total": 20
+    },
+    {
+      "scheduled_at": "2026-12-15T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 30
+    },
+    {
+      "scheduled_at": "2026-12-16T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 40
+    },
+    {
+      "scheduled_at": "2026-12-17T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 50
+    },
+    {
+      "scheduled_at": "2026-12-18T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 60
+    },
+    {
+      "scheduled_at": "2026-12-19T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 70
+    },
+    {
+      "scheduled_at": "2026-12-20T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 80
+    },
+    {
+      "scheduled_at": "2026-12-21T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 90
+    },
+    {
+      "scheduled_at": "2026-12-22T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 100
+    },
+    {
+      "scheduled_at": "2026-12-23T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 110
+    },
+    {
+      "scheduled_at": "2026-12-24T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 120
+    },
+    {
+      "scheduled_at": "2026-12-25T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 130
+    },
+    {
+      "scheduled_at": "2026-12-26T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 140
+    },
+    {
+      "scheduled_at": "2026-12-27T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 150
+    },
+    {
+      "scheduled_at": "2026-12-28T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 160
+    },
+    {
+      "scheduled_at": "2026-12-29T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 170
+    },
+    {
+      "scheduled_at": "2026-12-30T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 180
+    },
+    {
+      "scheduled_at": "2026-12-31T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 190
+    },
+    {
+      "scheduled_at": "2027-01-01T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 200
+    },
+    {
+      "scheduled_at": "2027-01-02T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 210
+    },
+    {
+      "scheduled_at": "2027-01-03T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 220
+    },
+    {
+      "scheduled_at": "2027-01-04T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 230
+    },
+    {
+      "scheduled_at": "2027-01-05T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 240
+    },
+    {
+      "scheduled_at": "2027-01-06T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 250
+    },
+    {
+      "scheduled_at": "2027-01-07T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 260
+    },
+    {
+      "scheduled_at": "2027-01-08T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 270
+    },
+    {
+      "scheduled_at": "2027-01-09T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 280
+    },
+    {
+      "scheduled_at": "2027-01-10T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 290
+    },
+    {
+      "scheduled_at": "2027-01-11T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 300
+    },
+    {
+      "scheduled_at": "2027-01-12T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 310
+    },
+    {
+      "scheduled_at": "2027-01-13T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 320
+    },
+    {
+      "scheduled_at": "2027-01-14T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 330
+    },
+    {
+      "scheduled_at": "2027-01-15T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 340
+    },
+    {
+      "scheduled_at": "2027-01-16T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 350
+    },
+    {
+      "scheduled_at": "2027-01-17T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 360
+    },
+    {
+      "scheduled_at": "2027-01-18T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 370
+    },
+    {
+      "scheduled_at": "2027-01-19T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 380
+    },
+    {
+      "scheduled_at": "2027-01-20T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 390
+    },
+    {
+      "scheduled_at": "2027-01-21T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 400
+    },
+    {
+      "scheduled_at": "2027-01-22T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 410
+    },
+    {
+      "scheduled_at": "2027-01-23T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 420
+    },
+    {
+      "scheduled_at": "2027-01-24T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 430
+    },
+    {
+      "scheduled_at": "2027-01-25T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 440
+    },
+    {
+      "scheduled_at": "2027-01-26T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 450
+    },
+    {
+      "scheduled_at": "2027-01-27T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 460
+    },
+    {
+      "scheduled_at": "2027-01-28T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 470
+    },
+    {
+      "scheduled_at": "2027-01-29T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 480
+    },
+    {
+      "scheduled_at": "2027-01-30T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 490
+    },
+    {
+      "scheduled_at": "2027-01-31T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 500
+    },
+    {
+      "scheduled_at": "2027-02-01T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 510
+    },
+    {
+      "scheduled_at": "2027-02-02T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 520
+    },
+    {
+      "scheduled_at": "2027-02-03T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 530
+    },
+    {
+      "scheduled_at": "2027-02-04T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 540
+    },
+    {
+      "scheduled_at": "2027-02-05T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 550
+    },
+    {
+      "scheduled_at": "2027-02-06T21:00:00+08:00",
+      "new_word_count": 10,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 560
+    },
+    {
+      "scheduled_at": "2027-02-07T21:00:00+08:00",
+      "new_word_count": 2,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 570
+    },
+    {
+      "scheduled_at": "2027-02-08T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 42,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-09T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 50,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-10T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 42,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-11T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-12T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-13T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 40,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-14T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 32,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-15T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-16T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-17T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-18T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-19T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-20T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 30,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-21T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 22,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-22T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-23T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-24T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-25T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-26T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-27T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-02-28T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-01T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-02T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-03T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-04T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-05T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-06T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-07T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 20,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-08T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 12,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-09T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 10,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-10T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 10,
+      "backlog": 0,
+      "learned_total": 572
+    },
+    {
+      "scheduled_at": "2027-03-11T21:00:00+08:00",
+      "new_word_count": 0,
+      "review_count": 10,
+      "backlog": 0,
+      "learned_total": 572
+    }
+  ],
+  "passed": true
+}
