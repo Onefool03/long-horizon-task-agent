@@ -5,7 +5,7 @@
    ============================================================ */
 
 :root {
-  --font: "Noto Sans SC", "Source Han Sans SC", sans-serif;
+  --font: "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
 
   --r-34: 34px;
   --r-28: 28px;

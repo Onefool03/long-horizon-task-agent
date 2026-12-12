@@ -9,7 +9,7 @@
   "conversation_context_limit": 12,
   "data_dir": "data",
   "access_sync_enabled": true,
-  "access_sync_path": "F:/毕业设计/交付/02_数据库与配置/Access版/考研英语单词任务_归档数据库.accdb",
+  "access_sync_path": "../02_数据库与配置/Access版/考研英语单词任务_归档数据库.accdb",
   "llm": {
     "mode": "local",
     "api_base": "https://api.deepseek.com/v1",

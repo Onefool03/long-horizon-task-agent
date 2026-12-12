@@ -223,6 +223,8 @@ def sync_after_execution(db=None) -> Dict[str, Any]:
     accdb = CONFIG.get("access_sync_path") or ""
     if not accdb:
         return {"ok": False, "reason": "未配置 access_sync_path"}
+    # 相对路径解析到项目根目录，保证整个交付文件夹换位置后仍能同步
+    accdb = str(resolve_path(accdb))
 
     sqlite_path = str(resolve_path(CONFIG.get("db_path", "data/app.db")))
     try:
