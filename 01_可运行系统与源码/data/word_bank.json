@@ -6862,5 +6862,1445 @@
       "内在的"
     ],
     "priority": 1
+  },
+  {
+    "word": "abate",
+    "meaning": "v. 减弱；减轻",
+    "example": "The storm began to abate after midnight.",
+    "priority": 1,
+    "options": [
+      "减弱",
+      "地区",
+      "类比",
+      "有效的"
+    ]
+  },
+  {
+    "word": "abolish",
+    "meaning": "v. 废除；取消",
+    "example": "The committee voted to abolish the outdated rule.",
+    "priority": 1,
+    "options": [
+      "废除",
+      "相互的",
+      "推断",
+      "理性的"
+    ]
+  },
+  {
+    "word": "abrupt",
+    "meaning": "adj. 突然的；唐突的",
+    "example": "The meeting came to an abrupt end.",
+    "priority": 1,
+    "options": [
+      "突然的",
+      "自治",
+      "组成部分",
+      "特征 v. 以…为特色"
+    ]
+  },
+  {
+    "word": "absurd",
+    "meaning": "adj. 荒谬的；荒唐的",
+    "example": "It is absurd to blame the weather for the delay.",
+    "priority": 1,
+    "options": [
+      "荒谬的",
+      "拥抱",
+      "考虑",
+      "可信的"
+    ]
+  },
+  {
+    "word": "abundance",
+    "meaning": "n. 丰富；充裕",
+    "example": "The region has an abundance of natural resources.",
+    "priority": 1,
+    "options": [
+      "丰富",
+      "保持",
+      "比较",
+      "优化"
+    ]
+  },
+  {
+    "word": "accrue",
+    "meaning": "v. 积累；产生（利息等）",
+    "example": "Interest will accrue on the unpaid balance.",
+    "priority": 1,
+    "options": [
+      "积累",
+      "人造的",
+      "相等的 n. 等价物",
+      "承认"
+    ]
+  },
+  {
+    "word": "adjacent",
+    "meaning": "adj. 相邻的；毗邻的",
+    "example": "The library is adjacent to the science building.",
+    "priority": 1,
+    "options": [
+      "相邻的",
+      "授权",
+      "统一的 n. 制服",
+      "识别"
+    ]
+  },
+  {
+    "word": "admonish",
+    "meaning": "v. 劝告；警告",
+    "example": "The teacher admonished him for being late.",
+    "priority": 1,
+    "options": [
+      "劝告",
+      "合作",
+      "援引",
+      "程序"
+    ]
+  },
+  {
+    "word": "affirm",
+    "meaning": "v. 断言；确认",
+    "example": "The court affirmed the original decision.",
+    "priority": 1,
+    "options": [
+      "断言",
+      "增加",
+      "认出",
+      "截止时间"
+    ]
+  },
+  {
+    "word": "afflict",
+    "meaning": "v. 折磨；使痛苦",
+    "example": "Drought continues to afflict the region.",
+    "priority": 1,
+    "options": [
+      "折磨",
+      "处理",
+      "/n. 下降",
+      "促进"
+    ]
+  },
+  {
+    "word": "agenda",
+    "meaning": "n. 议程；待议事项",
+    "example": "Several items were added to the agenda.",
+    "priority": 1,
+    "options": [
+      "议程",
+      "选票",
+      "迅速发展",
+      "处理"
+    ]
+  },
+  {
+    "word": "aggregate",
+    "meaning": "n. 总计；集合体 v. 汇总",
+    "example": "The aggregate cost of the project is rising.",
+    "priority": 1,
+    "options": [
+      "总计",
+      "机会",
+      "执行",
+      "设想"
+    ]
+  },
+  {
+    "word": "alienate",
+    "meaning": "v. 使疏远；离间",
+    "example": "The new policy alienated many supporters.",
+    "priority": 1,
+    "options": [
+      "使疏远",
+      "抵抗",
+      "区别",
+      "主要的 n. 专业"
+    ]
+  },
+  {
+    "word": "allege",
+    "meaning": "v. 声称；指控（未经证实）",
+    "example": "The report alleges that the data were altered.",
+    "priority": 1,
+    "options": [
+      "声称",
+      "丰富",
+      "批准",
+      "限制"
+    ]
+  },
+  {
+    "word": "analogy",
+    "meaning": "n. 类比；类推",
+    "example": "He explained the algorithm by analogy with a library.",
+    "priority": 1,
+    "options": [
+      "类比",
+      "招手",
+      "人口普查",
+      "框架"
+    ]
+  },
+  {
+    "word": "annex",
+    "meaning": "v. 并入；附加",
+    "example": "The university annexed the nearby research center.",
+    "priority": 1,
+    "options": [
+      "并入",
+      "宣布",
+      "目标 v. 瞄准",
+      "广泛的"
+    ]
+  },
+  {
+    "word": "anomaly",
+    "meaning": "n. 异常；反常现象",
+    "example": "The sensor recorded an anomalous spike.",
+    "priority": 1,
+    "options": [
+      "异常",
+      "不利的",
+      "部署",
+      "考虑"
+    ]
+  },
+  {
+    "word": "antipathy",
+    "meaning": "n. 厌恶；反感",
+    "example": "She showed a strong antipathy to rigid schedules.",
+    "priority": 1,
+    "options": [
+      "厌恶",
+      "使困惑",
+      "缺乏",
+      "根本的"
+    ]
+  },
+  {
+    "word": "apparatus",
+    "meaning": "n. 仪器；装置；机构",
+    "example": "The laboratory installed new measuring apparatus.",
+    "priority": 1,
+    "options": [
+      "仪器",
+      "核心 adj. 核心的",
+      "由…组成",
+      "完成"
+    ]
+  },
+  {
+    "word": "appraisal",
+    "meaning": "n. 评估；鉴定",
+    "example": "An independent appraisal of the system was published.",
+    "priority": 1,
+    "options": [
+      "评估",
+      "特别的",
+      "杰出的",
+      "负担得起"
+    ]
+  },
+  {
+    "word": "apprehend",
+    "meaning": "v. 忧虑；理解；逮捕",
+    "example": "Police apprehended the suspect at the station.",
+    "priority": 1,
+    "options": [
+      "忧虑",
+      "独特的",
+      "/n. 逆转",
+      "反映"
+    ]
+  },
+  {
+    "word": "apt",
+    "meaning": "adj. 恰当的；有…倾向的",
+    "example": "This is an apt description of the problem.",
+    "priority": 1,
+    "options": [
+      "恰当的",
+      "移除",
+      "消耗",
+      "触发 n. 触发器"
+    ]
+  },
+  {
+    "word": "arbitration",
+    "meaning": "n. 仲裁；调解",
+    "example": "The dispute was settled through arbitration.",
+    "priority": 1,
+    "options": [
+      "仲裁",
+      "恰当的",
+      "精确的",
+      "出现"
+    ]
+  },
+  {
+    "word": "ardent",
+    "meaning": "adj. 热情的；热烈的",
+    "example": "He is an ardent supporter of open science.",
+    "priority": 1,
+    "options": [
+      "热情的",
+      "上下文",
+      "趋势",
+      "策略"
+    ]
+  },
+  {
+    "word": "articulate",
+    "meaning": "adj. 表达清晰的 v. 清晰表达",
+    "example": "She articulated the plan in simple terms.",
+    "priority": 1,
+    "options": [
+      "表达清晰的 v. 清晰表达",
+      "遗产",
+      "支配",
+      "当代的"
+    ]
+  },
+  {
+    "word": "ascend",
+    "meaning": "v. 上升；攀登",
+    "example": "Temperatures ascend rapidly in July.",
+    "priority": 1,
+    "options": [
+      "上升",
+      "上下文",
+      "范围",
+      "使困惑"
+    ]
+  },
+  {
+    "word": "ascertain",
+    "meaning": "v. 查明；确定",
+    "example": "We need to ascertain the exact cause of the failure.",
+    "priority": 1,
+    "options": [
+      "查明",
+      "有雄心的",
+      "感知",
+      "乐观的"
+    ]
+  },
+  {
+    "word": "ascribe",
+    "meaning": "v. 把…归因于",
+    "example": "He ascribed his success to careful planning.",
+    "priority": 1,
+    "options": [
+      "把…归因于",
+      "/n. 监控",
+      "内在的",
+      "依靠"
+    ]
+  },
+  {
+    "word": "aspire",
+    "meaning": "v. 渴望；有志于",
+    "example": "Many students aspire to work in artificial intelligence.",
+    "priority": 1,
+    "options": [
+      "渴望",
+      "高效的",
+      "归因于 n. 属性",
+      "固有的"
+    ]
+  },
+  {
+    "word": "assent",
+    "meaning": "n./v. 同意；赞成",
+    "example": "The council gave its assent to the proposal.",
+    "priority": 1,
+    "options": [
+      "/v. 同意",
+      "积累",
+      "推断",
+      "感知"
+    ]
+  },
+  {
+    "word": "assert",
+    "meaning": "v. 断言；主张",
+    "example": "The author asserts that the data are reliable.",
+    "priority": 1,
+    "options": [
+      "断言",
+      "编年史 v. 记载",
+      "含义",
+      "总计"
+    ]
+  },
+  {
+    "word": "assimilate",
+    "meaning": "v. 吸收；同化",
+    "example": "It takes time to assimilate new concepts.",
+    "priority": 1,
+    "options": [
+      "吸收",
+      "使能够",
+      "使迷惑",
+      "认为"
+    ]
+  },
+  {
+    "word": "audit",
+    "meaning": "n./v. 审计；核查",
+    "example": "The annual audit found no irregularities.",
+    "priority": 1,
+    "options": [
+      "/v. 审计",
+      "虚拟的",
+      "声称",
+      "现象"
+    ]
+  },
+  {
+    "word": "augment",
+    "meaning": "v. 增加；扩充",
+    "example": "Additional examples augment the training set.",
+    "priority": 1,
+    "options": [
+      "增加",
+      "使最大化",
+      "机构 v. 设立",
+      "反对"
+    ]
+  },
+  {
+    "word": "auspicious",
+    "meaning": "adj. 吉利的；有利的",
+    "example": "The launch got off to an auspicious start.",
+    "priority": 1,
+    "options": [
+      "吉利的",
+      "绝对的",
+      "具体的",
+      "核心 adj. 核心的"
+    ]
+  },
+  {
+    "word": "austerity",
+    "meaning": "n. 紧缩；朴素",
+    "example": "The government introduced a period of austerity.",
+    "priority": 1,
+    "options": [
+      "紧缩",
+      "意识到的",
+      "利用",
+      "稳定的"
+    ]
+  },
+  {
+    "word": "autonomy",
+    "meaning": "n. 自治；自主权",
+    "example": "The team was given autonomy over its schedule.",
+    "priority": 1,
+    "options": [
+      "自治",
+      "构想",
+      "根除",
+      "查明"
+    ]
+  },
+  {
+    "word": "avert",
+    "meaning": "v. 避免；转移（目光）",
+    "example": "Regular backups avert the risk of data loss.",
+    "priority": 1,
+    "options": [
+      "避免",
+      "密谋",
+      "识别",
+      "自由的"
+    ]
+  },
+  {
+    "word": "baffle",
+    "meaning": "v. 使困惑；难倒",
+    "example": "The sudden change baffled the researchers.",
+    "priority": 1,
+    "options": [
+      "使困惑",
+      "可变的 n. 变量",
+      "纪念",
+      "减少"
+    ]
+  },
+  {
+    "word": "ballot",
+    "meaning": "n. 选票；投票",
+    "example": "The proposal was approved by ballot.",
+    "priority": 1,
+    "options": [
+      "选票",
+      "扣紧",
+      "干预",
+      "精炼"
+    ]
+  },
+  {
+    "word": "banish",
+    "meaning": "v. 放逐；消除",
+    "example": "The decision banished all doubts about the schedule.",
+    "priority": 1,
+    "options": [
+      "放逐",
+      "足够的",
+      "支持",
+      "相邻的"
+    ]
+  },
+  {
+    "word": "barren",
+    "meaning": "adj. 贫瘠的；不毛的",
+    "example": "The soil is too barren for crops.",
+    "priority": 1,
+    "options": [
+      "贫瘠的",
+      "忽视",
+      "紧缩",
+      "不可避免的"
+    ]
+  },
+  {
+    "word": "bastion",
+    "meaning": "n. 堡垒；据点",
+    "example": "The lab is a bastion of basic research.",
+    "priority": 1,
+    "options": [
+      "堡垒",
+      "吸收",
+      "账户",
+      "必要的"
+    ]
+  },
+  {
+    "word": "beckon",
+    "meaning": "v. 招手；吸引",
+    "example": "New opportunities beckon graduates in AI.",
+    "priority": 1,
+    "options": [
+      "招手",
+      "诚信",
+      "范围",
+      "提供"
+    ]
+  },
+  {
+    "word": "benevolent",
+    "meaning": "adj. 仁慈的；善意的",
+    "example": "The foundation made a benevolent donation.",
+    "priority": 1,
+    "options": [
+      "仁慈的",
+      "才能",
+      "因此",
+      "禁止"
+    ]
+  },
+  {
+    "word": "bewilder",
+    "meaning": "v. 使迷惑；使不知所措",
+    "example": "The complex rules bewildered new users.",
+    "priority": 1,
+    "options": [
+      "使迷惑",
+      "不足的",
+      "地区",
+      "去重"
+    ]
+  },
+  {
+    "word": "blatant",
+    "meaning": "adj. 公然的；明显的",
+    "example": "The error was a blatant violation of the spec.",
+    "priority": 1,
+    "options": [
+      "公然的",
+      "/v. 进入",
+      "分配",
+      "承认"
+    ]
+  },
+  {
+    "word": "bleak",
+    "meaning": "adj. 荒凉的；黯淡的",
+    "example": "The economic outlook remains bleak.",
+    "priority": 1,
+    "options": [
+      "荒凉的",
+      "公然的",
+      "灵活的",
+      "相当大的"
+    ]
+  },
+  {
+    "word": "bolster",
+    "meaning": "v. 支持；增强",
+    "example": "The new evidence bolsters the hypothesis.",
+    "priority": 1,
+    "options": [
+      "支持",
+      "十年",
+      "不情愿的",
+      "进行中的"
+    ]
+  },
+  {
+    "word": "brink",
+    "meaning": "n. 边缘；临界点",
+    "example": "The system stood on the brink of failure.",
+    "priority": 1,
+    "options": [
+      "边缘",
+      "优点",
+      "占据",
+      "复杂的"
+    ]
+  },
+  {
+    "word": "brittle",
+    "meaning": "adj. 易碎的；脆弱的",
+    "example": "The old glass is extremely brittle.",
+    "priority": 1,
+    "options": [
+      "易碎的",
+      "招手",
+      "修改",
+      "停滞的"
+    ]
+  },
+  {
+    "word": "bureaucracy",
+    "meaning": "n. 官僚机构；繁文缛节",
+    "example": "Excessive bureaucracy slowed the approval.",
+    "priority": 1,
+    "options": [
+      "官僚机构",
+      "调查",
+      "人口普查",
+      "不情愿的"
+    ]
+  },
+  {
+    "word": "burgeon",
+    "meaning": "v. 迅速发展；激增",
+    "example": "Online learning platforms burgeon after 2020.",
+    "priority": 1,
+    "options": [
+      "迅速发展",
+      "断言",
+      "潜在的 n. 潜力",
+      "上升"
+    ]
+  },
+  {
+    "word": "bypass",
+    "meaning": "v. 绕过；回避",
+    "example": "The script bypasses the broken dependency.",
+    "priority": 1,
+    "options": [
+      "绕过",
+      "灵活的",
+      "意识到的",
+      "声称"
+    ]
+  },
+  {
+    "word": "calibrate",
+    "meaning": "v. 校准；标定",
+    "example": "Technicians calibrate the sensors every month.",
+    "priority": 1,
+    "options": [
+      "校准",
+      "减少",
+      "使困惑",
+      "追踪 n. 痕迹"
+    ]
+  },
+  {
+    "word": "candid",
+    "meaning": "adj. 坦率的；直言不讳的",
+    "example": "She gave a candid assessment of the prototype.",
+    "priority": 1,
+    "options": [
+      "坦率的",
+      "诚信",
+      "控制",
+      "转移"
+    ]
+  },
+  {
+    "word": "captivate",
+    "meaning": "v. 迷住；吸引",
+    "example": "The demo captivated the audience.",
+    "priority": 1,
+    "options": [
+      "迷住",
+      "坦率的",
+      "偏离",
+      "占据"
+    ]
+  },
+  {
+    "word": "categorical",
+    "meaning": "adj. 明确的；绝对的",
+    "example": "The manager gave a categorical refusal.",
+    "priority": 1,
+    "options": [
+      "明确的",
+      "固有的",
+      "扣除",
+      "结合"
+    ]
+  },
+  {
+    "word": "cater",
+    "meaning": "v. 迎合；提供饮食",
+    "example": "The platform caters to long-term task scheduling.",
+    "priority": 1,
+    "options": [
+      "迎合",
+      "负责的",
+      "否认",
+      "典型的"
+    ]
+  },
+  {
+    "word": "caustic",
+    "meaning": "adj. 腐蚀性的；尖刻的",
+    "example": "The critique was caustic but accurate.",
+    "priority": 1,
+    "options": [
+      "腐蚀性的",
+      "/v. 过程",
+      "杰出的",
+      "策略"
+    ]
+  },
+  {
+    "word": "censor",
+    "meaning": "v. 审查；删改",
+    "example": "The report was censored before publication.",
+    "priority": 1,
+    "options": [
+      "审查",
+      "明显的",
+      "乐观的",
+      "判罪"
+    ]
+  },
+  {
+    "word": "census",
+    "meaning": "n. 人口普查；统计",
+    "example": "The census provides reliable demographic data.",
+    "priority": 1,
+    "options": [
+      "人口普查",
+      "企业",
+      "停止",
+      "特征 v. 以…为特色"
+    ]
+  },
+  {
+    "word": "certify",
+    "meaning": "v. 证明；认证",
+    "example": "The lab certified the instrument as accurate.",
+    "priority": 1,
+    "options": [
+      "证明",
+      "恢复",
+      "指责",
+      "探索"
+    ]
+  },
+  {
+    "word": "chronic",
+    "meaning": "adj. 慢性的；长期的",
+    "example": "The system had a chronic memory leak.",
+    "priority": 1,
+    "options": [
+      "慢性的",
+      "紧张",
+      "/n. 制造",
+      "有效的"
+    ]
+  },
+  {
+    "word": "chronicle",
+    "meaning": "n. 编年史 v. 记载",
+    "example": "The diary chronicles daily life at the lab.",
+    "priority": 1,
+    "options": [
+      "编年史 v. 记载",
+      "有益的",
+      "随后的",
+      "具体的"
+    ]
+  },
+  {
+    "word": "clasp",
+    "meaning": "v. 扣紧；握紧",
+    "example": "He clasped the notebook tightly.",
+    "priority": 1,
+    "options": [
+      "扣紧",
+      "抵消",
+      "统一的 n. 制服",
+      "利用"
+    ]
+  },
+  {
+    "word": "cohesive",
+    "meaning": "adj. 有凝聚力的；连贯的",
+    "example": "The report presents a cohesive argument.",
+    "priority": 1,
+    "options": [
+      "有凝聚力的",
+      "不断的",
+      "积极进取的",
+      "因此"
+    ]
+  },
+  {
+    "word": "coincide",
+    "meaning": "v. 同时发生；一致",
+    "example": "The two deadlines coincide on Friday.",
+    "priority": 1,
+    "options": [
+      "同时发生",
+      "因此",
+      "集中",
+      "确保"
+    ]
+  },
+  {
+    "word": "collaborate",
+    "meaning": "v. 合作；协作",
+    "example": "The two teams collaborate on the dataset.",
+    "priority": 1,
+    "options": [
+      "合作",
+      "追求",
+      "灵活的",
+      "大量的"
+    ]
+  },
+  {
+    "word": "collateral",
+    "meaning": "adj. 附带的；抵押的",
+    "example": "The upgrade had collateral benefits.",
+    "priority": 1,
+    "options": [
+      "附带的",
+      "恶化",
+      "应对",
+      "贡献"
+    ]
+  },
+  {
+    "word": "commemorate",
+    "meaning": "v. 纪念；庆祝",
+    "example": "The event commemorates the founding of the lab.",
+    "priority": 1,
+    "options": [
+      "纪念",
+      "经典的 n. 经典作品",
+      "精炼",
+      "不可避免的"
+    ]
+  },
+  {
+    "word": "compel",
+    "meaning": "v. 迫使；强迫",
+    "example": "The deadline compelled us to simplify the design.",
+    "priority": 1,
+    "options": [
+      "迫使",
+      "可接近的",
+      "维持",
+      "核心 adj. 核心的"
+    ]
+  },
+  {
+    "word": "compile",
+    "meaning": "v. 汇编；编译",
+    "example": "We compiled the results into one table.",
+    "priority": 1,
+    "options": [
+      "汇编",
+      "并入",
+      "具体的",
+      "边缘"
+    ]
+  },
+  {
+    "word": "comprehend",
+    "meaning": "v. 理解；包含",
+    "example": "Few users comprehend the full scheduling logic.",
+    "priority": 1,
+    "options": [
+      "理解",
+      "阻碍",
+      "断言",
+      "工业"
+    ]
+  },
+  {
+    "word": "concede",
+    "meaning": "v. 承认；让步",
+    "example": "He conceded that the test was incomplete.",
+    "priority": 1,
+    "options": [
+      "承认",
+      "顺序",
+      "合并",
+      "建立"
+    ]
+  },
+  {
+    "word": "conceive",
+    "meaning": "v. 构想；设想",
+    "example": "She conceived the idea during a seminar.",
+    "priority": 1,
+    "options": [
+      "构想",
+      "没收",
+      "加强",
+      "证明…正当"
+    ]
+  },
+  {
+    "word": "concise",
+    "meaning": "adj. 简明的；简洁的",
+    "example": "Please keep the summary concise.",
+    "priority": 1,
+    "options": [
+      "简明的",
+      "相似的",
+      "同时的",
+      "有意义的"
+    ]
+  },
+  {
+    "word": "condone",
+    "meaning": "v. 纵容；宽恕",
+    "example": "The policy does not condone data fabrication.",
+    "priority": 1,
+    "options": [
+      "纵容",
+      "卓越的",
+      "遵守",
+      "扣除"
+    ]
+  },
+  {
+    "word": "confer",
+    "meaning": "v. 商议；授予",
+    "example": "The committee conferred the award on her.",
+    "priority": 1,
+    "options": [
+      "商议",
+      "需要",
+      "/n. 复习",
+      "定义"
+    ]
+  },
+  {
+    "word": "confiscate",
+    "meaning": "v. 没收；充公",
+    "example": "Customs confiscated the undeclared equipment.",
+    "priority": 1,
+    "options": [
+      "没收",
+      "仁慈的",
+      "充足的",
+      "焦虑"
+    ]
+  },
+  {
+    "word": "conjecture",
+    "meaning": "n./v. 推测；猜想",
+    "example": "Without evidence, this remains mere conjecture.",
+    "priority": 1,
+    "options": [
+      "/v. 推测",
+      "过量 adj. 过量的",
+      "缺陷",
+      "忽视"
+    ]
+  },
+  {
+    "word": "conjunction",
+    "meaning": "n. 结合；连词",
+    "example": "The report was written in conjunction with the team.",
+    "priority": 1,
+    "options": [
+      "结合",
+      "争论",
+      "目标 adj. 客观的",
+      "隔离"
+    ]
+  },
+  {
+    "word": "connotation",
+    "meaning": "n. 含义；言外之意",
+    "example": "The word has a negative connotation in this context.",
+    "priority": 1,
+    "options": [
+      "含义",
+      "分类",
+      "保护",
+      "例子"
+    ]
+  },
+  {
+    "word": "conquest",
+    "meaning": "n. 征服；攻克",
+    "example": "The conquest of the summit took two days.",
+    "priority": 1,
+    "options": [
+      "征服",
+      "汇编",
+      "竞争",
+      "典型的"
+    ]
+  },
+  {
+    "word": "conscience",
+    "meaning": "n. 良心；良知",
+    "example": "His conscience would not allow him to falsify results.",
+    "priority": 1,
+    "options": [
+      "良心",
+      "转变",
+      "扩散的",
+      "捕获"
+    ]
+  },
+  {
+    "word": "consensus",
+    "meaning": "n. 共识；一致意见",
+    "example": "The panel reached a consensus after discussion.",
+    "priority": 1,
+    "options": [
+      "共识",
+      "明显的",
+      "评估",
+      "打算"
+    ]
+  },
+  {
+    "word": "consolidate",
+    "meaning": "v. 巩固；合并",
+    "example": "The company consolidated its three databases.",
+    "priority": 1,
+    "options": [
+      "巩固",
+      "防御",
+      "培养",
+      "门槛"
+    ]
+  },
+  {
+    "word": "conspicuous",
+    "meaning": "adj. 显眼的；引人注目的",
+    "example": "The error was conspicuous in the final chart.",
+    "priority": 1,
+    "options": [
+      "显眼的",
+      "完成",
+      "移除",
+      "迅速发展"
+    ]
+  },
+  {
+    "word": "conspire",
+    "meaning": "v. 密谋；共同促成",
+    "example": "Circumstances conspired to delay the launch.",
+    "priority": 1,
+    "options": [
+      "密谋",
+      "潜在的 n. 潜力",
+      "促进",
+      "道德的"
+    ]
+  },
+  {
+    "word": "contemplate",
+    "meaning": "v. 考虑；凝视",
+    "example": "We contemplate a wider rollout next term.",
+    "priority": 1,
+    "options": [
+      "考虑",
+      "边缘",
+      "依赖",
+      "控制"
+    ]
+  },
+  {
+    "word": "contend",
+    "meaning": "v. 竞争；主张",
+    "example": "Two methods contend for the same resource.",
+    "priority": 1,
+    "options": [
+      "竞争",
+      "断言",
+      "培养",
+      "合并"
+    ]
+  },
+  {
+    "word": "contingent",
+    "meaning": "adj. 视…而定的；偶然的",
+    "example": "The schedule is contingent on the weather.",
+    "priority": 1,
+    "options": [
+      "视…而定的",
+      "任意的",
+      "改善",
+      "公然的"
+    ]
+  },
+  {
+    "word": "contrive",
+    "meaning": "v. 设法做到；策划",
+    "example": "They contrived a clever workaround.",
+    "priority": 1,
+    "options": [
+      "设法做到",
+      "使成为",
+      "/n. 监控",
+      "可取的"
+    ]
+  },
+  {
+    "word": "converge",
+    "meaning": "v. 汇聚；趋同",
+    "example": "The two trends converge in the final quarter.",
+    "priority": 1,
+    "options": [
+      "汇聚",
+      "明确的",
+      "开发",
+      "/n. 制造"
+    ]
+  },
+  {
+    "word": "convict",
+    "meaning": "v. 判罪；证明有罪",
+    "example": "The court convicted him of fraud.",
+    "priority": 1,
+    "options": [
+      "判罪",
+      "精心制作的 v. 详述",
+      "证实",
+      "/v. 审计"
+    ]
+  },
+  {
+    "word": "corroborate",
+    "meaning": "v. 证实；确证",
+    "example": "Independent logs corroborate the finding.",
+    "priority": 1,
+    "options": [
+      "证实",
+      "企业",
+      "居住",
+      "使最大化"
+    ]
+  },
+  {
+    "word": "counsel",
+    "meaning": "n./v. 建议；咨询",
+    "example": "The adviser counseled patience.",
+    "priority": 1,
+    "options": [
+      "/v. 建议",
+      "/v. 补救",
+      "模糊的 v. 使模糊",
+      "因素"
+    ]
+  },
+  {
+    "word": "counterpart",
+    "meaning": "n. 对应的人或物",
+    "example": "The Access archive has a SQLite counterpart.",
+    "priority": 1,
+    "options": [
+      "对应的人或物",
+      "迁移",
+      "履行",
+      "压制"
+    ]
+  },
+  {
+    "word": "covet",
+    "meaning": "v. 垂涎；渴望",
+    "example": "The startup covets a share of the market.",
+    "priority": 1,
+    "options": [
+      "垂涎",
+      "附带的",
+      "随后的",
+      "幸存"
+    ]
+  },
+  {
+    "word": "credible",
+    "meaning": "adj. 可信的；可靠的",
+    "example": "Only credible sources enter the archive.",
+    "priority": 1,
+    "options": [
+      "可信的",
+      "巨大的",
+      "并入",
+      "缺乏的"
+    ]
+  },
+  {
+    "word": "crumble",
+    "meaning": "v. 崩塌；瓦解",
+    "example": "The old argument crumbled under scrutiny.",
+    "priority": 1,
+    "options": [
+      "崩塌",
+      "禁止",
+      "承认",
+      "有雄心的"
+    ]
+  },
+  {
+    "word": "cumulative",
+    "meaning": "adj. 累积的；渐增的",
+    "example": "Cumulative errors can distort the forecast.",
+    "priority": 1,
+    "options": [
+      "累积的",
+      "容纳",
+      "识别",
+      "吸收"
+    ]
+  },
+  {
+    "word": "daunt",
+    "meaning": "v. 使气馁；使畏惧",
+    "example": "A tight deadline did not daunt the team.",
+    "priority": 1,
+    "options": [
+      "使气馁",
+      "保护",
+      "干预",
+      "/n. 导出"
+    ]
+  },
+  {
+    "word": "decipher",
+    "meaning": "v. 破译；解读",
+    "example": "Researchers deciphered the encoded log.",
+    "priority": 1,
+    "options": [
+      "破译",
+      "有能力的",
+      "表达清晰的 v. 清晰表达",
+      "阻碍"
+    ]
+  },
+  {
+    "word": "decisive",
+    "meaning": "adj. 决定性的；果断的",
+    "example": "The test provided decisive evidence.",
+    "priority": 1,
+    "options": [
+      "决定性的",
+      "迅速发展",
+      "使成为",
+      "因素"
+    ]
+  },
+  {
+    "word": "deduct",
+    "meaning": "v. 扣除；推断",
+    "example": "The system deducts the setup time from the total.",
+    "priority": 1,
+    "options": [
+      "扣除",
+      "腐败的 v. 腐蚀",
+      "工业",
+      "学术的"
+    ]
+  },
+  {
+    "word": "deem",
+    "meaning": "v. 认为；视为",
+    "example": "The record is deemed complete.",
+    "priority": 1,
+    "options": [
+      "认为",
+      "/v. 冲突",
+      "人口普查",
+      "源自"
+    ]
+  },
+  {
+    "word": "deficient",
+    "meaning": "adj. 不足的；有缺陷的",
+    "example": "The report was deficient in detail.",
+    "priority": 1,
+    "options": [
+      "不足的",
+      "有益的",
+      "计算",
+      "/v. 影响"
+    ]
+  },
+  {
+    "word": "deflect",
+    "meaning": "v. 使偏转；转移",
+    "example": "The shield deflected the impact.",
+    "priority": 1,
+    "options": [
+      "使偏转",
+      "合并",
+      "迷住",
+      "汇编"
+    ]
+  },
+  {
+    "word": "degrade",
+    "meaning": "v. 降低；退化",
+    "example": "Repeated retries degrade performance.",
+    "priority": 1,
+    "options": [
+      "降低",
+      "脆弱的",
+      "使疏远",
+      "完全相同的"
+    ]
+  },
+  {
+    "word": "delude",
+    "meaning": "v. 欺骗；误导",
+    "example": "Do not delude users with invented data.",
+    "priority": 1,
+    "options": [
+      "欺骗",
+      "情况",
+      "管理",
+      "摘要"
+    ]
+  },
+  {
+    "word": "denounce",
+    "meaning": "v. 谴责；告发",
+    "example": "The paper denounces misleading metrics.",
+    "priority": 1,
+    "options": [
+      "谴责",
+      "发展",
+      "/v. 益处",
+      "地位"
+    ]
+  },
+  {
+    "word": "deplete",
+    "meaning": "v. 耗尽；使枯竭",
+    "example": "Long runs deplete the battery quickly.",
+    "priority": 1,
+    "options": [
+      "耗尽",
+      "根本的",
+      "目击者 v. 目睹",
+      "边缘"
+    ]
+  },
+  {
+    "word": "deploy",
+    "meaning": "v. 部署；调配",
+    "example": "The team deployed the service on a local machine.",
+    "priority": 1,
+    "options": [
+      "部署",
+      "使偏转",
+      "开始",
+      "严格的"
+    ]
+  },
+  {
+    "word": "deter",
+    "meaning": "v. 阻止；威慑",
+    "example": "Strict idempotency deters duplicate execution.",
+    "priority": 1,
+    "options": [
+      "阻止",
+      "查明",
+      "合作",
+      "关键的"
+    ]
+  },
+  {
+    "word": "devise",
+    "meaning": "v. 设计；想出",
+    "example": "We devised a simple recovery mechanism.",
+    "priority": 1,
+    "options": [
+      "设计",
+      "探索",
+      "相邻的",
+      "暂停"
+    ]
+  },
+  {
+    "word": "diagnose",
+    "meaning": "v. 诊断；判断",
+    "example": "Logs help diagnose intermittent failures.",
+    "priority": 1,
+    "options": [
+      "诊断",
+      "因素",
+      "保留",
+      "卓越的"
+    ]
+  },
+  {
+    "word": "diffuse",
+    "meaning": "adj. 扩散的；冗长的 v. 扩散",
+    "example": "The update diffused across all nodes.",
+    "priority": 1,
+    "options": [
+      "扩散的",
+      "含义",
+      "/n. 归档",
+      "否则"
+    ]
+  },
+  {
+    "word": "dilute",
+    "meaning": "v. 稀释；削弱",
+    "example": "Too many options dilute the main message.",
+    "priority": 1,
+    "options": [
+      "稀释",
+      "拥抱",
+      "转移",
+      "扣除"
+    ]
+  },
+  {
+    "word": "discern",
+    "meaning": "v. 辨别；看出",
+    "example": "Users can discern simulated data from real data.",
+    "priority": 1,
+    "options": [
+      "辨别",
+      "推测",
+      "大量的",
+      "明显的"
+    ]
   }
 ]

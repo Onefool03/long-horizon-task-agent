@@ -1,4 +1,4 @@
-"""时区与重复计划计算：默认 Asia/Shanghai，支持一次性/天/周/月。"""
+"""时区与重复计划计算：默认 Asia/Shanghai，支持一次性/每小时/天/周/月。"""
 from __future__ import annotations
 
 import calendar
@@ -78,6 +78,20 @@ def compute_next_run(task: dict, after: datetime | str) -> Optional[datetime]:
             d += timedelta(days=1)
         return None
 
+    if repeat == "hourly":
+        # time_of_day 的“时”仅作创建时的默认值，实际按“分”每小时重复。
+        # 例如 time_of_day=08:00、now=08:31 => 下一次 09:00。
+        minute = int(hhmm.split(":")[1]) if ":" in hhmm else 0
+        candidate = after_dt.replace(minute=minute, second=0, microsecond=0)
+        if candidate <= after_dt:
+            candidate += timedelta(hours=1)
+        earliest = combine(start, hhmm)
+        if candidate < earliest:
+            candidate = earliest
+        if candidate.date() > end:
+            return None
+        return candidate
+
     if repeat == "weekly":
         weekdays = parse_weekdays(task.get("weekdays", ""))
         if not weekdays:
@@ -112,6 +126,9 @@ def describe_repeat(task: dict) -> str:
         return "一次性"
     if repeat == "daily":
         return "每天"
+    if repeat == "hourly":
+        minute = int(str(task.get("time_of_day") or "00:00").split(":")[1])
+        return "每小时" if minute == 0 else f"每小时第{minute:02d}分"
     if repeat == "weekly":
         names = ["一", "二", "三", "四", "五", "六", "日"]
         days = parse_weekdays(task.get("weekdays", ""))

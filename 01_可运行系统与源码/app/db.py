@@ -140,6 +140,53 @@ CREATE TABLE IF NOT EXISTS word_review_schedule (
 CREATE INDEX IF NOT EXISTS idx_wrs_due ON word_review_schedule(task_id, status, next_review_on);
 CREATE INDEX IF NOT EXISTS idx_wrs_word ON word_review_schedule(task_id, word);
 
+-- ===== 英语单词交互练习：词库选择、作答反馈与学习会话 =====
+-- 首次执行「英语单词」时选择本地 Access 词库并持久化；之后按该词库进行新学与复习。
+CREATE TABLE IF NOT EXISTS word_study_profile (
+    task_id TEXT PRIMARY KEY,
+    bank_table TEXT NOT NULL,
+    bank_file TEXT NOT NULL DEFAULT '',
+    selected_at TEXT NOT NULL,
+    daily_new_count INTEGER NOT NULL DEFAULT 10,
+    daily_review_limit INTEGER NOT NULL DEFAULT 120,
+    intervals_json TEXT NOT NULL DEFAULT '[1,2,4,7,15,30]',
+    updated_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS word_study_feedback (
+    id TEXT PRIMARY KEY,
+    task_id TEXT NOT NULL,
+    bank_table TEXT NOT NULL DEFAULT '',
+    word TEXT NOT NULL,
+    mode TEXT NOT NULL DEFAULT 'new',
+    result TEXT NOT NULL,
+    stage INTEGER NOT NULL DEFAULT 0,
+    next_review_on TEXT,
+    created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_wsf_task_time ON word_study_feedback(task_id, created_at);
+CREATE TABLE IF NOT EXISTS word_study_sessions (
+    id TEXT PRIMARY KEY,
+    task_id TEXT NOT NULL,
+    bank_table TEXT NOT NULL,
+    session_date TEXT NOT NULL,
+    new_count INTEGER NOT NULL DEFAULT 0,
+    review_count INTEGER NOT NULL DEFAULT 0,
+    known_count INTEGER NOT NULL DEFAULT 0,
+    unknown_count INTEGER NOT NULL DEFAULT 0,
+    created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_wss_task_date ON word_study_sessions(task_id, session_date);
+CREATE TABLE IF NOT EXISTS word_quiz_results (
+    id TEXT PRIMARY KEY,
+    task_id TEXT NOT NULL,
+    week_start TEXT NOT NULL,
+    word TEXT NOT NULL,
+    mode TEXT NOT NULL DEFAULT 'review',
+    correct INTEGER NOT NULL DEFAULT 0,
+    created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_wqr_week ON word_quiz_results(task_id, week_start);
+
 -- ===== 分任务类型的结构化结果表 =====
 -- 设计：results.payload_json 保存完整原始结果（不可变归档），下列专表是同一份结果的结构化投影，
 -- 便于按城市/日期、来源 URL、月日等维度直接检索与导出；两者由执行器在同一事务内写入。
@@ -205,6 +252,28 @@ CREATE TABLE IF NOT EXISTS processed_messages (
     processed_at TEXT NOT NULL,
     UNIQUE(task_id, source_message_id)
 );
+
+-- 每日待办提醒：技能采集到的待办事项与用户勾选状态（跨执行保留完成状态）
+CREATE TABLE IF NOT EXISTS todo_items (
+    id TEXT PRIMARY KEY,
+    task_id TEXT NOT NULL,
+    execution_id TEXT NOT NULL,
+    source_key TEXT NOT NULL,
+    app TEXT NOT NULL DEFAULT '',
+    app_label TEXT NOT NULL DEFAULT '',
+    account TEXT NOT NULL DEFAULT '',
+    scope TEXT NOT NULL DEFAULT '',
+    sender TEXT NOT NULL DEFAULT '',
+    message_timestamp TEXT NOT NULL DEFAULT '',
+    kind TEXT NOT NULL DEFAULT 'todo',
+    content TEXT NOT NULL DEFAULT '',
+    due TEXT NOT NULL DEFAULT '',
+    status TEXT NOT NULL DEFAULT 'pending',
+    created_at TEXT NOT NULL,
+    updated_at TEXT NOT NULL,
+    UNIQUE(task_id, source_key)
+);
+CREATE INDEX IF NOT EXISTS idx_todo_items_task ON todo_items(task_id, status);
 
 CREATE TABLE IF NOT EXISTS error_logs (
     id TEXT PRIMARY KEY,

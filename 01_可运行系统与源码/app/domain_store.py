@@ -44,9 +44,9 @@ def _save_weather(db: Database, task_id: str, execution_id: str, data: Dict[str,
             str(data.get("city", "")),
             str(data.get("date", "")),
             str(data.get("condition", "")),
-            _int(data.get("temp_min")),
-            _int(data.get("temp_max")),
-            _int(data.get("precipitation_mm")) or 0,
+            _temp_int(data.get("temp_min")),
+            _temp_int(data.get("temp_max")),
+            _temp_int(data.get("precipitation_mm")) or 0,
             _int(data.get("humidity")),
             str(data.get("wind", "")),
             str(data.get("update_time", "")),
@@ -107,6 +107,16 @@ def _int(value: Any):
         return None
     try:
         return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def _temp_int(value: Any):
+    """温度/降水量四舍五入到整数（weather_daily 的温度、降水列是 INTEGER）。"""
+    if value is None or value == "":
+        return None
+    try:
+        return int(round(float(value)))
     except (TypeError, ValueError):
         return None
 

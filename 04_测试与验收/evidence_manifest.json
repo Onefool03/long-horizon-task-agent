@@ -1,39 +1,43 @@
 [
   {
     "path": "04_测试与验收/acceptance_records.json",
-    "sha256": "0eed32c076a10d2a"
+    "sha256": "f024097874d560aa"
   },
   {
     "path": "04_测试与验收/ebbinghaus_review.json",
-    "sha256": "a19f074f3db71d85"
+    "sha256": "22c47b761d6b34aa"
   },
   {
     "path": "04_测试与验收/execution_records_acceptance.json",
-    "sha256": "bf097b5090b9d58d"
+    "sha256": "227a93b249361a7b"
   },
   {
     "path": "04_测试与验收/execution_records_sample.json",
-    "sha256": "f1de584139db9b73"
+    "sha256": "5b6d6c9566d522be"
   },
   {
     "path": "04_测试与验收/metrics.json",
-    "sha256": "2f71d295c1688bf7"
+    "sha256": "411ad1f4a88fbafe"
   },
   {
     "path": "04_测试与验收/one_year_simulation.json",
-    "sha256": "b5e6f5cef2631699"
+    "sha256": "fe6a6e93ecc9084f"
   },
   {
     "path": "04_测试与验收/real_24h_report.json",
-    "sha256": "0869a85182d9aaca"
+    "sha256": "83a16a76f238a3da"
+  },
+  {
+    "path": "04_测试与验收/real_run_heartbeat.jsonl",
+    "sha256": "71ea604978839226"
   },
   {
     "path": "04_测试与验收/real_run_notice.md",
-    "sha256": "56d6bcaaf5f862d7"
+    "sha256": "cc818285c7b99da0"
   },
   {
     "path": "04_测试与验收/real_run_smoke.json",
-    "sha256": "0869a85182d9aaca"
+    "sha256": "83a16a76f238a3da"
   },
   {
     "path": "04_测试与验收/restart_recovery_test.json",
@@ -41,58 +45,54 @@
   },
   {
     "path": "04_测试与验收/schedule_records.csv",
-    "sha256": "0acea9bf8e0a425c"
-  },
-  {
-    "path": "04_测试与验收/simulated_24h_heartbeat.jsonl",
-    "sha256": "d819580f19f83314"
+    "sha256": "dd8400e761b74806"
   },
   {
     "path": "04_测试与验收/test_report.md",
-    "sha256": "ce20a52164a3b31e"
+    "sha256": "825c4fe0ab59fceb"
   },
   {
     "path": "03_样例与演示/samples_index.json",
-    "sha256": "f8a9370224aa5bca"
+    "sha256": "dcbdad8046404850"
   },
   {
     "path": "03_样例与演示/历史样例_01.md",
-    "sha256": "9f7e3c020feea42a"
+    "sha256": "10958a9ef9305c50"
   },
   {
     "path": "03_样例与演示/历史样例_02.md",
-    "sha256": "5d24575642c8b2dc"
+    "sha256": "726cc40aecdc19d7"
   },
   {
     "path": "03_样例与演示/天气样例_01.md",
-    "sha256": "071930ec4818dba9"
+    "sha256": "69b2daba981ef924"
   },
   {
     "path": "03_样例与演示/天气样例_02.md",
-    "sha256": "75302af7fa8312dc"
+    "sha256": "6e59844a548666e2"
   },
   {
     "path": "03_样例与演示/执行记录样例.md",
-    "sha256": "97e7109201d781a1"
+    "sha256": "03e2da2314f64bdb"
   },
   {
     "path": "03_样例与演示/新闻样例_01.md",
-    "sha256": "98d820f10e348639"
+    "sha256": "ae695257c16fac3b"
   },
   {
     "path": "03_样例与演示/新闻样例_02.md",
-    "sha256": "1669df30368e3331"
+    "sha256": "05441d6694901105"
   },
   {
     "path": "03_样例与演示/演示操作脚本.md",
-    "sha256": "dbf854a1961f5d0f"
+    "sha256": "852b220cf28932e7"
   },
   {
     "path": "03_样例与演示/英语样例_01.md",
-    "sha256": "6d006f8c03f20490"
+    "sha256": "bedc5b85218348d5"
   },
   {
     "path": "03_样例与演示/英语样例_02.md",
-    "sha256": "6e6fe2e0759e975e"
+    "sha256": "c75af3f3eeeeb68b"
   }
 ]

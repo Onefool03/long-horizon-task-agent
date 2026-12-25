@@ -5,6 +5,7 @@
   "process_interval_seconds": 2,
   "heartbeat_interval_seconds": 60,
   "misfire_grace_seconds": 600,
+  "hourly_catchup_limit": 24,
   "max_workers": 4,
   "conversation_context_limit": 12,
   "data_dir": "data",

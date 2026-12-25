@@ -61,8 +61,8 @@ def normalize_task_payload(payload: Dict[str, Any], existing: Optional[dict] = N
 
     if not result["name"]:
         raise ValueError("任务名称不能为空")
-    if result["repeat_type"] not in {"once", "daily", "weekly", "monthly"}:
-        raise ValueError("repeat_type 必须为 once/daily/weekly/monthly")
+    if result["repeat_type"] not in {"once", "hourly", "daily", "weekly", "monthly"}:
+        raise ValueError("repeat_type 必须为 once/hourly/daily/weekly/monthly")
     if result["conversation_mode"] not in {"fixed", "new"}:
         raise ValueError("conversation_mode 必须为 fixed/new")
     if result["misfire_policy"] not in {"skip", "merge", "manual"}:
@@ -84,6 +84,17 @@ def normalize_task_payload(payload: Dict[str, Any], existing: Optional[dict] = N
     source_cfg = _json(payload.get("source_config") if "source_config" in payload else (existing or {}).get("source_config"), source_default)
     merged_source = dict(source_default)
     merged_source.update(source_cfg)
+    if task_type == "exchange":
+        # 人民币基准固定不可变：即使外部请求传入其他 base，也强制回写 CNY
+        merged_source["base"] = "CNY"
+    if task_type == "sports":
+        # 仅允许已接入真实接口的联赛，非法值过滤后回退默认列表
+        valid_leagues = ("eng.1", "esp.1", "nba", "chn.1")
+        raw_leagues = merged_source.get("leagues")
+        if isinstance(raw_leagues, str):
+            raw_leagues = [s.strip() for s in raw_leagues.replace("，", ",").split(",") if s.strip()]
+        leagues = [str(c).strip().lower() for c in (raw_leagues or []) if str(c).strip().lower() in valid_leagues]
+        merged_source["leagues"] = list(dict.fromkeys(leagues)) or list(valid_leagues)
     result["source_config"] = json.dumps(merged_source, ensure_ascii=False)
     if result["conversation_mode"] == "new":
         result["conversation_id"] = None

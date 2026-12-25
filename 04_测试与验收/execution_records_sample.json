@@ -1,44 +1,44 @@
 [
   {
-    "id": "rec_c2620561a3fb",
-    "execution_id": "exec_d742020a4bab",
-    "task_id": "task_23fbf4f12080",
-    "task_name": "考研英语每日10词（艾宾浩斯复习）",
+    "id": "rec_6ad64060cef0",
+    "execution_id": "exec_cf81b774c8a5",
+    "task_id": "task_b0a83a53cc59",
+    "task_name": "英语单词",
     "task_type": "english",
-    "scheduled_at": "2027-03-11T21:00:00+08:00",
-    "started_at": "2026-12-12T15:25:44+08:00",
-    "finished_at": "2026-12-12T15:25:44+08:00",
-    "duration_ms": 14,
+    "scheduled_at": "2026-12-24T10:02:41+08:00",
+    "started_at": "2026-12-24T10:02:41+08:00",
+    "finished_at": "2026-12-24T10:02:41+08:00",
+    "duration_ms": 17,
     "status": "success",
     "attempt": 1,
     "trigger_source": "schedule",
-    "conversation_id": "conv_f8e5f6d055df",
-    "input_text": "schema_version 1 captured_at 2026-12-12T15:25:44+08:00 task_snapshot id task_23fbf4f12080 name 考研英语每日10词（艾宾浩斯复习） type english instruction # 角色\n你是「考研英语每日词汇教练」，熟悉考研英语大纲词汇（约 5500 词）与近 20 年真题高频词。\n\n# 任务\n为 {date} 生成当日学习材料：新学 10 个单词，并完成当日到期的艾宾浩斯复习。\n\n# 每日数量\n- 新学：严格 10 个\n- 复习：当日到期词全部复习（单日上限 40 个，超出的顺延并在结果中说明）\n\n# 艾宾浩斯复习节点\n- 新词当天记为新学，之后在第 1、2、4、7、15、30 天各复习一次，共 6 次\n- 每次复习完成后，下一次复习日 = 本次复习日 + 对应间隔\n- 完成 6 次复习即视为已掌握，不再进入复习队列\n\n# 输入数据（由系统注入，均来自真实记录）\n- date：当天日期\n- new_words：今日新词，含 word / meaning / example / quiz\n- review_words：今日到期复习词，含 stage（第几次复习）、first_learned_on、due_on、late_days\n- intervals：复习间隔天数\n- 字段缺失时按空处理并如实注明，不得虚构\n\n# 输出要求\n1. 新词逐条给出：拼写、音标（不确定写「音标待核」）、词性、考研义项、常见搭配、例句及译文、不超过 30 字的记忆提示\n2. 复习词逐条给出：拼写、首学日期、当前是第几次复习、词义自测提示，答案统一放在「复习答案」区\n3. 不推送任何已学单词；新词与复习词不得重复\n4. 只输出今日内容，不写前言与总结 source_config source word_bank source_file data/word_bank.json mode ebbinghaus new_word_count 10 review_limit 120 intervals 1 2 4 7 15 30 quiz True time_of_day 21:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-12 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_f8e5f6d055df delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction # 角色\n你是「考研英语每日词汇教练」，熟悉考研英语大纲词汇（约 5500 词）与近 20 年真题高频词。\n\n# 任务\n为 {date} 生成当日学习材料：新学 10 个单词，并完成当日到期的艾宾浩斯复习。\n\n# 每日数量\n- 新学：严格 10 个\n- 复习：当日到期词全部复习（单日上限 40 个，超出的顺延并在结果中说明）\n\n# 艾宾浩斯复习节点\n- 新词当天记为新学，之后在第 1、2、4、7、15、30 天各复习一次，共 6 次\n- 每次复习完成后，下一次复习日 = 本次复习日 + 对应间隔\n- 完成 6 次复习即视为已掌握，不再进入复习队列\n\n# 输入数据（由系统注入，均来自真实记录）\n- date：当天日期\n- new_words：今日新词，含 word / meaning / example / quiz\n- review_words：今日到期复习词，含 stage（第几次复习）、first_learned_on、due_on、late_days\n- intervals：复习间隔天数\n- 字段缺失时按空处理并如实注明，不得虚构\n\n# 输出要求\n1. 新词逐条给出：拼写、音标（不确定写「音标待核」）、词性、考研义项、常见搭配、例句及译文、不超过 30 字的记忆提示\n2. 复习词逐条给出：拼写、首学日期、当前是第几次复习、词义自测提示，答案统一放在「复习答案」区\n3. 不推送任何已学单词；新词与复习词不得重复\n4. 只输出今日内容，不写前言与总结 source_config source word_bank source_file data/word_bank.json mode ebbinghaus new_word_count 10 review_limit 120 intervals 1 2 4 7 15 30 quiz True timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2027-03-11T21:00:00+08:00 attempt 1 trigger_source schedule timezone Asia/Shanghai metadata task_name 考研英语每日10词（艾宾浩斯复习） task_type english",
-    "output_text": "考研英语每日学习（2027-03-11） 新学 0 词 / 复习 10 词  ## 考研英语每日学习（2027-03-11）\n\n- 任务：考研英语每日10词（艾宾浩斯复习）（英语单词）\n- 计划时刻：2027-03-11T21:00:00+08:00\n\n今日新学 **0** 词 ｜ 今日复习 **10** 词（艾宾浩斯记忆曲线）\n\n- 复习间隔（天）：1 / 2 / 4 / 7 / 15 / 30\n- 词库进度：已进入计划 572 / 572 词\n\n### 一、今日新学\n\n- 词库中已无未学单词，今日只做复习。\n\n### 二、今日复习（艾宾浩斯）\n\n**1. initial**（第 6 次复习，首学 2027-01-11）\n\n- 释义：adj. 最初的 n. 首字母\n- 例句：The initial results were promising.\n- 下次复习：已完成全部复习\n\n**2. initiative**（第 6 次复习，首学 2027-01-11）\n\n- 释义：n. 主动性；倡议\n- 例句：She took the initiative to help.\n- 下次复习：已完成全部复习\n\n**3. inspect**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 检查；视察\n- 例句：Officials inspected the factory.\n- 下次复习：已完成全部复习\n\n**4. inspire**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 激励；启发\n- 例句：His story inspired many students.\n- 下次复习：已完成全部复习\n\n**5. install**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 安装；任命\n- 例句：We installed the software yesterday.\n- 下次复习：已完成全部复习\n\n**6. institute**（第 6 次复习，首学 2027-01-11）\n\n- 释义：n. 机构 v. 设立\n- 例句：The institute funds basic research.\n- 下次复习：已完成全部复习\n\n**7. integrate**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 整合；融入\n- 例句：The system integrates several tools.\n- 下次复习：已完成全部复习\n\n**8. integrity**（第 6 次复习，首学 2027-01-11）\n\n- 释义：n. 诚信；完整\n- 例句：He is a man of integrity.\n- 下次复习：已完成全部复习\n\n**9. intense**（第 6 次复习，首学 2027-01-11）\n\n- 释义：adj. 强烈的；紧张的\n- 例句：There was intense competition.\n- 下次复习：已完成全部复习\n\n**10. interact**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 互动；相互作用\n- 例句：Students interact in small groups.\n- 下次复习：已完成全部复习\n\n### 数据不足说明\n\n- 词库中的单词已全部进入学习计划，新词名额为 0。\n\n---\n\n- 内容生成引擎：本地模板（仅整理已取得数据）\n- 来源数量：1\n\n> 提示词已记录于任务的 instruction 字段；当前为本地模板引擎，未调用大模型执行该提示词。设置 LLM_MODE=api 并提供 LLM_API_KEY 后将按提示词生成。\n 考研英语词库",
+    "conversation_id": "conv_2d6c857f7124",
+    "input_text": "schema_version 1 captured_at 2026-12-24T10:02:41+08:00 task_snapshot id task_b0a83a53cc59 name 英语单词 type english instruction # 角色\n你是「考研英语每日词汇教练」，熟悉考研英语大纲词汇（约 5500 词）与近 20 年真题高频词。\n\n# 任务\n为 {date} 生成当日学习材料：新学 10 个单词，并完成当日到期的艾宾浩斯复习。\n\n# 每日数量\n- 新学：严格 10 个\n- 复习：当日到期词全部复习（单日上限 40 个，超出的顺延并在结果中说明）\n\n# 艾宾浩斯复习节点\n- 新词当天记为新学，之后在第 1、2、4、7、15、30 天各复习一次，共 6 次\n- 每次复习完成后，下一次复习日 = 本次复习日 + 对应间隔\n- 完成 6 次复习即视为已掌握，不再进入复习队列\n\n# 输入数据（由系统注入，均来自真实记录）\n- date：当天日期\n- new_words：今日新词，含 word / meaning / example / quiz\n- review_words：今日到期复习词，含 stage（第几次复习）、first_learned_on、due_on、late_days\n- intervals：复习间隔天数\n- 字段缺失时按空处理并如实注明，不得虚构\n\n# 输出要求\n1. 新词逐条给出：拼写、音标（不确定写「音标待核」）、词性、考研义项、常见搭配、例句及译文、不超过 30 字的记忆提示\n2. 复习词逐条给出：拼写、首学日期、当前是第几次复习、词义自测提示，答案统一放在「复习答案」区\n3. 不推送任何已学单词；新词与复习词不得重复\n4. 只输出今日内容，不写前言与总结 source_config source word_bank source_file data/word_bank.json mode ebbinghaus new_word_count 10 review_limit 120 intervals 1 2 4 7 15 30 quiz True time_of_day 21:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-24 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_2d6c857f7124 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction # 角色\n你是「考研英语每日词汇教练」，熟悉考研英语大纲词汇（约 5500 词）与近 20 年真题高频词。\n\n# 任务\n为 {date} 生成当日学习材料：新学 10 个单词，并完成当日到期的艾宾浩斯复习。\n\n# 每日数量\n- 新学：严格 10 个\n- 复习：当日到期词全部复习（单日上限 40 个，超出的顺延并在结果中说明）\n\n# 艾宾浩斯复习节点\n- 新词当天记为新学，之后在第 1、2、4、7、15、30 天各复习一次，共 6 次\n- 每次复习完成后，下一次复习日 = 本次复习日 + 对应间隔\n- 完成 6 次复习即视为已掌握，不再进入复习队列\n\n# 输入数据（由系统注入，均来自真实记录）\n- date：当天日期\n- new_words：今日新词，含 word / meaning / example / quiz\n- review_words：今日到期复习词，含 stage（第几次复习）、first_learned_on、due_on、late_days\n- intervals：复习间隔天数\n- 字段缺失时按空处理并如实注明，不得虚构\n\n# 输出要求\n1. 新词逐条给出：拼写、音标（不确定写「音标待核」）、词性、考研义项、常见搭配、例句及译文、不超过 30 字的记忆提示\n2. 复习词逐条给出：拼写、首学日期、当前是第几次复习、词义自测提示，答案统一放在「复习答案」区\n3. 不推送任何已学单词；新词与复习词不得重复\n4. 只输出今日内容，不写前言与总结 source_config source word_bank source_file data/word_bank.json mode ebbinghaus new_word_count 10 review_limit 120 intervals 1 2 4 7 15 30 quiz True timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2026-12-24T10:02:41+08:00 attempt 1 trigger_source manual timezone Asia/Shanghai metadata manual True task_name 英语单词 task_type english",
+    "output_text": "考研英语每日学习（2026-12-24） 新学 10 词 / 复习 0 词  ## 考研英语每日学习（2026-12-24）\n\n- 任务：英语单词\n- 计划时刻：2026-12-24 10:02:41\n\n今日新学 **10** 词 ｜ 今日复习 **0** 词（艾宾浩斯记忆曲线）\n\n- 复习间隔（天）：1 / 2 / 4 / 7 / 15 / 30\n- 词库进度：已进入计划 20 / 692 词\n\n### 一、今日新学\n\n**1. ambiguous**\n\n- 释义：adj. 模棱两可的\n- 例句：His answer was deliberately ambiguous.\n- 小测：请选择 ambiguous 的正确释义：\n  - 模棱两可的\n  - 明确的\n  - 详细的\n  - 简短的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**2. analyze**\n\n- 释义：v. 分析\n- 例句：We analyzed the data in detail.\n- 小测：请选择 analyze 的正确释义：\n  - 分析\n  - 忽略\n  - 编造\n  - 复制\n- 下次复习：2026-12-25（第 1 次复习）\n\n**3. anticipate**\n\n- 释义：v. 预料；期待\n- 例句：We anticipate a rise in demand.\n- 小测：请选择 anticipate 的正确释义：\n  - 预料\n  - 忽视\n  - 否认\n  - 后悔\n- 下次复习：2026-12-25（第 1 次复习）\n\n**4. apparent**\n\n- 释义：adj. 明显的；表面的\n- 例句：It became apparent that he was right.\n- 小测：请选择 apparent 的正确释义：\n  - 明显的\n  - 隐藏的\n  - 可疑的\n  - 偶然的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**5. appeal**\n\n- 释义：v./n. 呼吁；吸引力\n- 例句：The campaign appeals to young people.\n- 小测：请选择 appeal 的正确释义：\n  - 吸引力\n  - 排斥\n  - 警告\n  - 命令\n- 下次复习：2026-12-25（第 1 次复习）\n\n**6. appreciate**\n\n- 释义：v. 欣赏；理解；感激\n- 例句：I appreciate your help very much.\n- 小测：请选择 appreciate 的正确释义：\n  - 感激\n  - 抱怨\n  - 忽略\n  - 批评\n- 下次复习：2026-12-25（第 1 次复习）\n\n**7. appropriate**\n\n- 释义：adj. 适当的；合适的\n- 例句：Please wear appropriate clothing.\n- 小测：请选择 appropriate 的正确释义：\n  - 适当的\n  - 不合适的\n  - 过时的\n  - 奢侈的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**8. approve**\n\n- 释义：v. 批准；赞成\n- 例句：The committee approved the proposal.\n- 小测：请选择 approve 的正确释义：\n  - 批准\n  - 否决\n  - 推迟\n  - 修改\n- 下次复习：2026-12-25（第 1 次复习）\n\n**9. arbitrary**\n\n- 释义：adj. 任意的；武断的\n- 例句：The decision seemed completely arbitrary.\n- 小测：请选择 arbitrary 的正确释义：\n  - 任意的\n  - 合理的\n  - 谨慎的\n  - 系统的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**10. assess**\n\n- 释义：v. 评估；评定\n- 例句：Teachers assess students' progress.\n- 小测：请选择 assess 的正确释义：\n  - 评估\n  - 忽略\n  - 猜测\n  - 隐瞒\n- 下次复习：2026-12-25（第 1 次复习）\n\n### 二、今日复习（艾宾浩斯）\n\n- 今日无到期复习词。\n\n---\n\n*数据来源：1 条，结果可核对* 考研英语词库 anticipate apparent appreciate appropriate appeal ambiguous analyze approve assess arbitrary",
     "error_type": "",
     "error_message": "",
     "error_traceback": "",
     "engine": "local_template",
     "source_count": 1,
     "result_count": 1,
-    "learning_count": 0,
-    "auto_summary": "新学 0 词 / 复习 10 词",
-    "summary": "新学 0 词 / 复习 10 词",
+    "learning_count": 10,
+    "auto_summary": "新学 10 词 / 复习 0 词",
+    "summary": "新学 10 词 / 复习 0 词",
     "summary_source": "auto",
     "notes": "",
-    "search_text": "考研英语每日10词（艾宾浩斯复习） english success schedule schema_version 1 captured_at 2026-12-12T15:25:44+08:00 task_snapshot id task_23fbf4f12080 name 考研英语每日10词（艾宾浩斯复习） type english instruction # 角色\n你是「考研英语每日词汇教练」，熟悉考研英语大纲词汇（约 5500 词）与近 20 年真题高频词。\n\n# 任务\n为 {date} 生成当日学习材料：新学 10 个单词，并完成当日到期的艾宾浩斯复习。\n\n# 每日数量\n- 新学：严格 10 个\n- 复习：当日到期词全部复习（单日上限 40 个，超出的顺延并在结果中说明）\n\n# 艾宾浩斯复习节点\n- 新词当天记为新学，之后在第 1、2、4、7、15、30 天各复习一次，共 6 次\n- 每次复习完成后，下一次复习日 = 本次复习日 + 对应间隔\n- 完成 6 次复习即视为已掌握，不再进入复习队列\n\n# 输入数据（由系统注入，均来自真实记录）\n- date：当天日期\n- new_words：今日新词，含 word / meaning / example / quiz\n- review_words：今日到期复习词，含 stage（第几次复习）、first_learned_on、due_on、late_days\n- intervals：复习间隔天数\n- 字段缺失时按空处理并如实注明，不得虚构\n\n# 输出要求\n1. 新词逐条给出：拼写、音标（不确定写「音标待核」）、词性、考研义项、常见搭配、例句及译文、不超过 30 字的记忆提示\n2. 复习词逐条给出：拼写、首学日期、当前是第几次复习、词义自测提示，答案统一放在「复习答案」区\n3. 不推送任何已学单词；新词与复习词不得重复\n4. 只输出今日内容，不写前言与总结 source_config source word_bank source_file data/word_bank.json mode ebbinghaus new_word_count 10 review_limit 120 intervals 1 2 4 7 15 30 quiz True time_of_day 21:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-12 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_f8e5f6d055df delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction # 角色\n你是「考研英语每日词汇教练」，熟悉考研英语大纲词汇（约 5500 词）与近 20 年真题高频词。\n\n# 任务\n为 {date} 生成当日学习材料：新学 10 个单词，并完成当日到期的艾宾浩斯复习。\n\n# 每日数量\n- 新学：严格 10 个\n- 复习：当日到期词全部复习（单日上限 40 个，超出的顺延并在结果中说明）\n\n# 艾宾浩斯复习节点\n- 新词当天记为新学，之后在第 1、2、4、7、15、30 天各复习一次，共 6 次\n- 每次复习完成后，下一次复习日 = 本次复习日 + 对应间隔\n- 完成 6 次复习即视为已掌握，不再进入复习队列\n\n# 输入数据（由系统注入，均来自真实记录）\n- date：当天日期\n- new_words：今日新词，含 word / meaning / example / quiz\n- review_words：今日到期复习词，含 stage（第几次复习）、first_learned_on、due_on、late_days\n- intervals：复习间隔天数\n- 字段缺失时按空处理并如实注明，不得虚构\n\n# 输出要求\n1. 新词逐条给出：拼写、音标（不确定写「音标待核」）、词性、考研义项、常见搭配、例句及译文、不超过 30 字的记忆提示\n2. 复习词逐条给出：拼写、首学日期、当前是第几次复习、词义自测提示，答案统一放在「复习答案」区\n3. 不推送任何已学单词；新词与复习词不得重复\n4. 只输出今日内容，不写前言与总结 source_config source word_bank source_file data/word_bank.json mode ebbinghaus new_word_count 10 review_limit 120 intervals 1 2 4 7 15 30 quiz True timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2027-03-11T21:00:00+08:00 attempt 1 trigger_source schedule timezone Asia/Shanghai metadata task_name 考研英语每日10词（艾宾浩斯复习） task_type english 考研英语每日学习（2027-03-11） 新学 0 词 / 复习 10 词  ## 考研英语每日学习（2027-03-11）\n\n- 任务：考研英语每日10词（艾宾浩斯复习）（英语单词）\n- 计划时刻：2027-03-11T21:00:00+08:00\n\n今日新学 **0** 词 ｜ 今日复习 **10** 词（艾宾浩斯记忆曲线）\n\n- 复习间隔（天）：1 / 2 / 4 / 7 / 15 / 30\n- 词库进度：已进入计划 572 / 572 词\n\n### 一、今日新学\n\n- 词库中已无未学单词，今日只做复习。\n\n### 二、今日复习（艾宾浩斯）\n\n**1. initial**（第 6 次复习，首学 2027-01-11）\n\n- 释义：adj. 最初的 n. 首字母\n- 例句：The initial results were promising.\n- 下次复习：已完成全部复习\n\n**2. initiative**（第 6 次复习，首学 2027-01-11）\n\n- 释义：n. 主动性；倡议\n- 例句：She took the initiative to help.\n- 下次复习：已完成全部复习\n\n**3. inspect**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 检查；视察\n- 例句：Officials inspected the factory.\n- 下次复习：已完成全部复习\n\n**4. inspire**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 激励；启发\n- 例句：His story inspired many students.\n- 下次复习：已完成全部复习\n\n**5. install**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 安装；任命\n- 例句：We installed the software yesterday.\n- 下次复习：已完成全部复习\n\n**6. institute**（第 6 次复习，首学 2027-01-11）\n\n- 释义：n. 机构 v. 设立\n- 例句：The institute funds basic research.\n- 下次复习：已完成全部复习\n\n**7. integrate**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 整合；融入\n- 例句：The system integrates several tools.\n- 下次复习：已完成全部复习\n\n**8. integrity**（第 6 次复习，首学 2027-01-11）\n\n- 释义：n. 诚信；完整\n- 例句：He is a man of integrity.\n- 下次复习：已完成全部复习\n\n**9. intense**（第 6 次复习，首学 2027-01-11）\n\n- 释义：adj. 强烈的；紧张的\n- 例句：There was intense competition.\n- 下次复习：已完成全部复习\n\n**10. interact**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 互动；相互作用\n- 例句：Students interact in small groups.\n- 下次复习：已完成全部复习\n\n### 数据不足说明\n\n- 词库中的单词已全部进入学习计划，新词名额为 0。\n\n---\n\n- 内容生成引擎：本地模板（仅整理已取得数据）\n- 来源数量：1\n\n> 提示词已记录于任务的 instruction 字段；当前为本地模板引擎，未调用大模型执行该提示词。设置 LLM_MODE=api 并提供 LLM_API_KEY 后将按提示词生成。\n 考研英语词库 新学 0 词 / 复习 10 词 新学 0 词 / 复习 10 词",
+    "search_text": "英语单词 english success schedule schema_version 1 captured_at 2026-12-24T10:02:41+08:00 task_snapshot id task_b0a83a53cc59 name 英语单词 type english instruction # 角色\n你是「考研英语每日词汇教练」，熟悉考研英语大纲词汇（约 5500 词）与近 20 年真题高频词。\n\n# 任务\n为 {date} 生成当日学习材料：新学 10 个单词，并完成当日到期的艾宾浩斯复习。\n\n# 每日数量\n- 新学：严格 10 个\n- 复习：当日到期词全部复习（单日上限 40 个，超出的顺延并在结果中说明）\n\n# 艾宾浩斯复习节点\n- 新词当天记为新学，之后在第 1、2、4、7、15、30 天各复习一次，共 6 次\n- 每次复习完成后，下一次复习日 = 本次复习日 + 对应间隔\n- 完成 6 次复习即视为已掌握，不再进入复习队列\n\n# 输入数据（由系统注入，均来自真实记录）\n- date：当天日期\n- new_words：今日新词，含 word / meaning / example / quiz\n- review_words：今日到期复习词，含 stage（第几次复习）、first_learned_on、due_on、late_days\n- intervals：复习间隔天数\n- 字段缺失时按空处理并如实注明，不得虚构\n\n# 输出要求\n1. 新词逐条给出：拼写、音标（不确定写「音标待核」）、词性、考研义项、常见搭配、例句及译文、不超过 30 字的记忆提示\n2. 复习词逐条给出：拼写、首学日期、当前是第几次复习、词义自测提示，答案统一放在「复习答案」区\n3. 不推送任何已学单词；新词与复习词不得重复\n4. 只输出今日内容，不写前言与总结 source_config source word_bank source_file data/word_bank.json mode ebbinghaus new_word_count 10 review_limit 120 intervals 1 2 4 7 15 30 quiz True time_of_day 21:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-24 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_2d6c857f7124 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction # 角色\n你是「考研英语每日词汇教练」，熟悉考研英语大纲词汇（约 5500 词）与近 20 年真题高频词。\n\n# 任务\n为 {date} 生成当日学习材料：新学 10 个单词，并完成当日到期的艾宾浩斯复习。\n\n# 每日数量\n- 新学：严格 10 个\n- 复习：当日到期词全部复习（单日上限 40 个，超出的顺延并在结果中说明）\n\n# 艾宾浩斯复习节点\n- 新词当天记为新学，之后在第 1、2、4、7、15、30 天各复习一次，共 6 次\n- 每次复习完成后，下一次复习日 = 本次复习日 + 对应间隔\n- 完成 6 次复习即视为已掌握，不再进入复习队列\n\n# 输入数据（由系统注入，均来自真实记录）\n- date：当天日期\n- new_words：今日新词，含 word / meaning / example / quiz\n- review_words：今日到期复习词，含 stage（第几次复习）、first_learned_on、due_on、late_days\n- intervals：复习间隔天数\n- 字段缺失时按空处理并如实注明，不得虚构\n\n# 输出要求\n1. 新词逐条给出：拼写、音标（不确定写「音标待核」）、词性、考研义项、常见搭配、例句及译文、不超过 30 字的记忆提示\n2. 复习词逐条给出：拼写、首学日期、当前是第几次复习、词义自测提示，答案统一放在「复习答案」区\n3. 不推送任何已学单词；新词与复习词不得重复\n4. 只输出今日内容，不写前言与总结 source_config source word_bank source_file data/word_bank.json mode ebbinghaus new_word_count 10 review_limit 120 intervals 1 2 4 7 15 30 quiz True timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2026-12-24T10:02:41+08:00 attempt 1 trigger_source manual timezone Asia/Shanghai metadata manual True task_name 英语单词 task_type english 考研英语每日学习（2026-12-24） 新学 10 词 / 复习 0 词  ## 考研英语每日学习（2026-12-24）\n\n- 任务：英语单词\n- 计划时刻：2026-12-24 10:02:41\n\n今日新学 **10** 词 ｜ 今日复习 **0** 词（艾宾浩斯记忆曲线）\n\n- 复习间隔（天）：1 / 2 / 4 / 7 / 15 / 30\n- 词库进度：已进入计划 20 / 692 词\n\n### 一、今日新学\n\n**1. ambiguous**\n\n- 释义：adj. 模棱两可的\n- 例句：His answer was deliberately ambiguous.\n- 小测：请选择 ambiguous 的正确释义：\n  - 模棱两可的\n  - 明确的\n  - 详细的\n  - 简短的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**2. analyze**\n\n- 释义：v. 分析\n- 例句：We analyzed the data in detail.\n- 小测：请选择 analyze 的正确释义：\n  - 分析\n  - 忽略\n  - 编造\n  - 复制\n- 下次复习：2026-12-25（第 1 次复习）\n\n**3. anticipate**\n\n- 释义：v. 预料；期待\n- 例句：We anticipate a rise in demand.\n- 小测：请选择 anticipate 的正确释义：\n  - 预料\n  - 忽视\n  - 否认\n  - 后悔\n- 下次复习：2026-12-25（第 1 次复习）\n\n**4. apparent**\n\n- 释义：adj. 明显的；表面的\n- 例句：It became apparent that he was right.\n- 小测：请选择 apparent 的正确释义：\n  - 明显的\n  - 隐藏的\n  - 可疑的\n  - 偶然的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**5. appeal**\n\n- 释义：v./n. 呼吁；吸引力\n- 例句：The campaign appeals to young people.\n- 小测：请选择 appeal 的正确释义：\n  - 吸引力\n  - 排斥\n  - 警告\n  - 命令\n- 下次复习：2026-12-25（第 1 次复习）\n\n**6. appreciate**\n\n- 释义：v. 欣赏；理解；感激\n- 例句：I appreciate your help very much.\n- 小测：请选择 appreciate 的正确释义：\n  - 感激\n  - 抱怨\n  - 忽略\n  - 批评\n- 下次复习：2026-12-25（第 1 次复习）\n\n**7. appropriate**\n\n- 释义：adj. 适当的；合适的\n- 例句：Please wear appropriate clothing.\n- 小测：请选择 appropriate 的正确释义：\n  - 适当的\n  - 不合适的\n  - 过时的\n  - 奢侈的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**8. approve**\n\n- 释义：v. 批准；赞成\n- 例句：The committee approved the proposal.\n- 小测：请选择 approve 的正确释义：\n  - 批准\n  - 否决\n  - 推迟\n  - 修改\n- 下次复习：2026-12-25（第 1 次复习）\n\n**9. arbitrary**\n\n- 释义：adj. 任意的；武断的\n- 例句：The decision seemed completely arbitrary.\n- 小测：请选择 arbitrary 的正确释义：\n  - 任意的\n  - 合理的\n  - 谨慎的\n  - 系统的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**10. assess**\n\n- 释义：v. 评估；评定\n- 例句：Teachers assess students' progress.\n- 小测：请选择 assess 的正确释义：\n  - 评估\n  - 忽略\n  - 猜测\n  - 隐瞒\n- 下次复习：2026-12-25（第 1 次复习）\n\n### 二、今日复习（艾宾浩斯）\n\n- 今日无到期复习词。\n\n---\n\n*数据来源：1 条，结果可核对* 考研英语词库 anticipate apparent appreciate appropriate appeal ambiguous analyze approve assess arbitrary 新学 10 词 / 复习 0 词 新学 10 词 / 复习 0 词",
     "schema_version": 1,
-    "created_at": "2026-12-12T15:25:44+08:00",
-    "updated_at": "2026-12-12T15:26:40+08:00",
+    "created_at": "2026-12-24T10:02:41+08:00",
+    "updated_at": "2026-12-24T10:02:43+08:00",
     "annotated_at": null,
     "annotated_by": "",
     "tag_count": 0,
     "input": {
       "schema_version": 1,
-      "captured_at": "2026-12-12T15:25:44+08:00",
+      "captured_at": "2026-12-24T10:02:41+08:00",
       "task_snapshot": {
-        "id": "task_23fbf4f12080",
-        "name": "考研英语每日10词（艾宾浩斯复习）",
+        "id": "task_b0a83a53cc59",
+        "name": "英语单词",
         "type": "english",
         "instruction": "# 角色\n你是「考研英语每日词汇教练」，熟悉考研英语大纲词汇（约 5500 词）与近 20 年真题高频词。\n\n# 任务\n为 {date} 生成当日学习材料：新学 10 个单词，并完成当日到期的艾宾浩斯复习。\n\n# 每日数量\n- 新学：严格 10 个\n- 复习：当日到期词全部复习（单日上限 40 个，超出的顺延并在结果中说明）\n\n# 艾宾浩斯复习节点\n- 新词当天记为新学，之后在第 1、2、4、7、15、30 天各复习一次，共 6 次\n- 每次复习完成后，下一次复习日 = 本次复习日 + 对应间隔\n- 完成 6 次复习即视为已掌握，不再进入复习队列\n\n# 输入数据（由系统注入，均来自真实记录）\n- date：当天日期\n- new_words：今日新词，含 word / meaning / example / quiz\n- review_words：今日到期复习词，含 stage（第几次复习）、first_learned_on、due_on、late_days\n- intervals：复习间隔天数\n- 字段缺失时按空处理并如实注明，不得虚构\n\n# 输出要求\n1. 新词逐条给出：拼写、音标（不确定写「音标待核」）、词性、考研义项、常见搭配、例句及译文、不超过 30 字的记忆提示\n2. 复习词逐条给出：拼写、首学日期、当前是第几次复习、词义自测提示，答案统一放在「复习答案」区\n3. 不推送任何已学单词；新词与复习词不得重复\n4. 只输出今日内容，不写前言与总结",
         "source_config": {
@@ -61,11 +61,11 @@
         "repeat_type": "daily",
         "weekdays": "",
         "month_day": 1,
-        "start_date": "2026-12-12",
+        "start_date": "2026-12-24",
         "end_date": "2099-12-31",
         "timezone": "Asia/Shanghai",
         "conversation_mode": "fixed",
-        "conversation_id": "conv_f8e5f6d055df",
+        "conversation_id": "conv_2d6c857f7124",
         "delivery": "conversation",
         "timeout_seconds": 30,
         "max_retries": 2,
@@ -95,136 +95,197 @@
         "misfire_policy": "merge"
       },
       "schedule": {
-        "scheduled_at": "2027-03-11T21:00:00+08:00",
+        "scheduled_at": "2026-12-24T10:02:41+08:00",
         "attempt": 1,
-        "trigger_source": "schedule",
+        "trigger_source": "manual",
         "timezone": "Asia/Shanghai",
         "metadata": {
-          "task_name": "考研英语每日10词（艾宾浩斯复习）",
+          "manual": true,
+          "task_name": "英语单词",
           "task_type": "english"
         }
       }
     },
     "output": {
       "result": {
-        "title": "考研英语每日学习（2027-03-11）",
+        "title": "考研英语每日学习（2026-12-24）",
         "data": {
-          "date": "2027-03-11",
-          "new_words": [],
-          "review_words": [
+          "date": "2026-12-24",
+          "new_words": [
             {
-              "word": "initial",
-              "meaning": "adj. 最初的 n. 首字母",
-              "example": "The initial results were promising.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "ambiguous",
+              "meaning": "adj. 模棱两可的",
+              "example": "His answer was deliberately ambiguous.",
+              "quiz": {
+                "question": "请选择 ambiguous 的正确释义：",
+                "options": [
+                  "模棱两可的",
+                  "明确的",
+                  "详细的",
+                  "简短的"
+                ],
+                "answer": "模棱两可的"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             },
             {
-              "word": "initiative",
-              "meaning": "n. 主动性；倡议",
-              "example": "She took the initiative to help.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "analyze",
+              "meaning": "v. 分析",
+              "example": "We analyzed the data in detail.",
+              "quiz": {
+                "question": "请选择 analyze 的正确释义：",
+                "options": [
+                  "分析",
+                  "忽略",
+                  "编造",
+                  "复制"
+                ],
+                "answer": "分析"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             },
             {
-              "word": "inspect",
-              "meaning": "v. 检查；视察",
-              "example": "Officials inspected the factory.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "anticipate",
+              "meaning": "v. 预料；期待",
+              "example": "We anticipate a rise in demand.",
+              "quiz": {
+                "question": "请选择 anticipate 的正确释义：",
+                "options": [
+                  "预料",
+                  "忽视",
+                  "否认",
+                  "后悔"
+                ],
+                "answer": "预料"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             },
             {
-              "word": "inspire",
-              "meaning": "v. 激励；启发",
-              "example": "His story inspired many students.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "apparent",
+              "meaning": "adj. 明显的；表面的",
+              "example": "It became apparent that he was right.",
+              "quiz": {
+                "question": "请选择 apparent 的正确释义：",
+                "options": [
+                  "明显的",
+                  "隐藏的",
+                  "可疑的",
+                  "偶然的"
+                ],
+                "answer": "明显的"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             },
             {
-              "word": "install",
-              "meaning": "v. 安装；任命",
-              "example": "We installed the software yesterday.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "appeal",
+              "meaning": "v./n. 呼吁；吸引力",
+              "example": "The campaign appeals to young people.",
+              "quiz": {
+                "question": "请选择 appeal 的正确释义：",
+                "options": [
+                  "吸引力",
+                  "排斥",
+                  "警告",
+                  "命令"
+                ],
+                "answer": "吸引力"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             },
             {
-              "word": "institute",
-              "meaning": "n. 机构 v. 设立",
-              "example": "The institute funds basic research.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "appreciate",
+              "meaning": "v. 欣赏；理解；感激",
+              "example": "I appreciate your help very much.",
+              "quiz": {
+                "question": "请选择 appreciate 的正确释义：",
+                "options": [
+                  "感激",
+                  "抱怨",
+                  "忽略",
+                  "批评"
+                ],
+                "answer": "感激"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             },
             {
-              "word": "integrate",
-              "meaning": "v. 整合；融入",
-              "example": "The system integrates several tools.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "appropriate",
+              "meaning": "adj. 适当的；合适的",
+              "example": "Please wear appropriate clothing.",
+              "quiz": {
+                "question": "请选择 appropriate 的正确释义：",
+                "options": [
+                  "适当的",
+                  "不合适的",
+                  "过时的",
+                  "奢侈的"
+                ],
+                "answer": "适当的"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             },
             {
-              "word": "integrity",
-              "meaning": "n. 诚信；完整",
-              "example": "He is a man of integrity.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "approve",
+              "meaning": "v. 批准；赞成",
+              "example": "The committee approved the proposal.",
+              "quiz": {
+                "question": "请选择 approve 的正确释义：",
+                "options": [
+                  "批准",
+                  "否决",
+                  "推迟",
+                  "修改"
+                ],
+                "answer": "批准"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             },
             {
-              "word": "intense",
-              "meaning": "adj. 强烈的；紧张的",
-              "example": "There was intense competition.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "arbitrary",
+              "meaning": "adj. 任意的；武断的",
+              "example": "The decision seemed completely arbitrary.",
+              "quiz": {
+                "question": "请选择 arbitrary 的正确释义：",
+                "options": [
+                  "任意的",
+                  "合理的",
+                  "谨慎的",
+                  "系统的"
+                ],
+                "answer": "任意的"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             },
             {
-              "word": "interact",
-              "meaning": "v. 互动；相互作用",
-              "example": "Students interact in small groups.",
-              "stage": 5,
-              "stage_label": "第 6 次复习",
-              "due_on": "2027-03-11",
-              "late_days": 0,
-              "first_learned_on": "2027-01-11",
-              "next_review_on": ""
+              "word": "assess",
+              "meaning": "v. 评估；评定",
+              "example": "Teachers assess students' progress.",
+              "quiz": {
+                "question": "请选择 assess 的正确释义：",
+                "options": [
+                  "评估",
+                  "忽略",
+                  "猜测",
+                  "隐瞒"
+                ],
+                "answer": "评估"
+              },
+              "stage_label": "新学",
+              "next_review_on": "2026-12-25"
             }
           ],
-          "new_word_count": 0,
-          "review_count": 10,
+          "review_words": [],
+          "new_word_count": 10,
+          "review_count": 0,
           "backlog": 0,
           "intervals": [
             1,
@@ -235,31 +296,80 @@
             30
           ],
           "quiz_enabled": true,
-          "learned_total": 572,
-          "bank_total": 572,
+          "learned_total": 20,
+          "bank_total": 692,
           "dedupe_key": "word_review_schedule(task_id, word)"
         },
-        "summary": "新学 0 词 / 复习 10 词",
+        "summary": "新学 10 词 / 复习 0 词",
         "tips": [],
-        "missing_fields": [
-          "词库中的单词已全部进入学习计划，新词名额为 0。"
-        ],
+        "missing_fields": [],
         "engine": "local_template"
       },
-      "message": "## 考研英语每日学习（2027-03-11）\n\n- 任务：考研英语每日10词（艾宾浩斯复习）（英语单词）\n- 计划时刻：2027-03-11T21:00:00+08:00\n\n今日新学 **0** 词 ｜ 今日复习 **10** 词（艾宾浩斯记忆曲线）\n\n- 复习间隔（天）：1 / 2 / 4 / 7 / 15 / 30\n- 词库进度：已进入计划 572 / 572 词\n\n### 一、今日新学\n\n- 词库中已无未学单词，今日只做复习。\n\n### 二、今日复习（艾宾浩斯）\n\n**1. initial**（第 6 次复习，首学 2027-01-11）\n\n- 释义：adj. 最初的 n. 首字母\n- 例句：The initial results were promising.\n- 下次复习：已完成全部复习\n\n**2. initiative**（第 6 次复习，首学 2027-01-11）\n\n- 释义：n. 主动性；倡议\n- 例句：She took the initiative to help.\n- 下次复习：已完成全部复习\n\n**3. inspect**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 检查；视察\n- 例句：Officials inspected the factory.\n- 下次复习：已完成全部复习\n\n**4. inspire**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 激励；启发\n- 例句：His story inspired many students.\n- 下次复习：已完成全部复习\n\n**5. install**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 安装；任命\n- 例句：We installed the software yesterday.\n- 下次复习：已完成全部复习\n\n**6. institute**（第 6 次复习，首学 2027-01-11）\n\n- 释义：n. 机构 v. 设立\n- 例句：The institute funds basic research.\n- 下次复习：已完成全部复习\n\n**7. integrate**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 整合；融入\n- 例句：The system integrates several tools.\n- 下次复习：已完成全部复习\n\n**8. integrity**（第 6 次复习，首学 2027-01-11）\n\n- 释义：n. 诚信；完整\n- 例句：He is a man of integrity.\n- 下次复习：已完成全部复习\n\n**9. intense**（第 6 次复习，首学 2027-01-11）\n\n- 释义：adj. 强烈的；紧张的\n- 例句：There was intense competition.\n- 下次复习：已完成全部复习\n\n**10. interact**（第 6 次复习，首学 2027-01-11）\n\n- 释义：v. 互动；相互作用\n- 例句：Students interact in small groups.\n- 下次复习：已完成全部复习\n\n### 数据不足说明\n\n- 词库中的单词已全部进入学习计划，新词名额为 0。\n\n---\n\n- 内容生成引擎：本地模板（仅整理已取得数据）\n- 来源数量：1\n\n> 提示词已记录于任务的 instruction 字段；当前为本地模板引擎，未调用大模型执行该提示词。设置 LLM_MODE=api 并提供 LLM_API_KEY 后将按提示词生成。\n",
+      "message": "## 考研英语每日学习（2026-12-24）\n\n- 任务：英语单词\n- 计划时刻：2026-12-24 10:02:41\n\n今日新学 **10** 词 ｜ 今日复习 **0** 词（艾宾浩斯记忆曲线）\n\n- 复习间隔（天）：1 / 2 / 4 / 7 / 15 / 30\n- 词库进度：已进入计划 20 / 692 词\n\n### 一、今日新学\n\n**1. ambiguous**\n\n- 释义：adj. 模棱两可的\n- 例句：His answer was deliberately ambiguous.\n- 小测：请选择 ambiguous 的正确释义：\n  - 模棱两可的\n  - 明确的\n  - 详细的\n  - 简短的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**2. analyze**\n\n- 释义：v. 分析\n- 例句：We analyzed the data in detail.\n- 小测：请选择 analyze 的正确释义：\n  - 分析\n  - 忽略\n  - 编造\n  - 复制\n- 下次复习：2026-12-25（第 1 次复习）\n\n**3. anticipate**\n\n- 释义：v. 预料；期待\n- 例句：We anticipate a rise in demand.\n- 小测：请选择 anticipate 的正确释义：\n  - 预料\n  - 忽视\n  - 否认\n  - 后悔\n- 下次复习：2026-12-25（第 1 次复习）\n\n**4. apparent**\n\n- 释义：adj. 明显的；表面的\n- 例句：It became apparent that he was right.\n- 小测：请选择 apparent 的正确释义：\n  - 明显的\n  - 隐藏的\n  - 可疑的\n  - 偶然的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**5. appeal**\n\n- 释义：v./n. 呼吁；吸引力\n- 例句：The campaign appeals to young people.\n- 小测：请选择 appeal 的正确释义：\n  - 吸引力\n  - 排斥\n  - 警告\n  - 命令\n- 下次复习：2026-12-25（第 1 次复习）\n\n**6. appreciate**\n\n- 释义：v. 欣赏；理解；感激\n- 例句：I appreciate your help very much.\n- 小测：请选择 appreciate 的正确释义：\n  - 感激\n  - 抱怨\n  - 忽略\n  - 批评\n- 下次复习：2026-12-25（第 1 次复习）\n\n**7. appropriate**\n\n- 释义：adj. 适当的；合适的\n- 例句：Please wear appropriate clothing.\n- 小测：请选择 appropriate 的正确释义：\n  - 适当的\n  - 不合适的\n  - 过时的\n  - 奢侈的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**8. approve**\n\n- 释义：v. 批准；赞成\n- 例句：The committee approved the proposal.\n- 小测：请选择 approve 的正确释义：\n  - 批准\n  - 否决\n  - 推迟\n  - 修改\n- 下次复习：2026-12-25（第 1 次复习）\n\n**9. arbitrary**\n\n- 释义：adj. 任意的；武断的\n- 例句：The decision seemed completely arbitrary.\n- 小测：请选择 arbitrary 的正确释义：\n  - 任意的\n  - 合理的\n  - 谨慎的\n  - 系统的\n- 下次复习：2026-12-25（第 1 次复习）\n\n**10. assess**\n\n- 释义：v. 评估；评定\n- 例句：Teachers assess students' progress.\n- 小测：请选择 assess 的正确释义：\n  - 评估\n  - 忽略\n  - 猜测\n  - 隐瞒\n- 下次复习：2026-12-25（第 1 次复习）\n\n### 二、今日复习（艾宾浩斯）\n\n- 今日无到期复习词。\n\n---\n\n*数据来源：1 条，结果可核对*",
       "sources": [
         {
           "kind": "word_bank",
           "title": "考研英语词库",
-          "url": "file:///F:/毕业设计/交付/01_可运行系统与源码/data/word_bank.json",
-          "published_at": "2027-03-10T21:00:00+08:00"
+          "url": "file:///E:/毕业设计/交付/01_可运行系统与源码/data/word_bank.json",
+          "published_at": "2026-12-23T10:02:41+08:00"
         }
       ],
-      "learning_records": [],
+      "learning_records": [
+        {
+          "word": "anticipate",
+          "status": "pending",
+          "feedback": ""
+        },
+        {
+          "word": "apparent",
+          "status": "pending",
+          "feedback": ""
+        },
+        {
+          "word": "appreciate",
+          "status": "pending",
+          "feedback": ""
+        },
+        {
+          "word": "appropriate",
+          "status": "pending",
+          "feedback": ""
+        },
+        {
+          "word": "appeal",
+          "status": "pending",
+          "feedback": ""
+        },
+        {
+          "word": "ambiguous",
+          "status": "pending",
+          "feedback": ""
+        },
+        {
+          "word": "analyze",
+          "status": "pending",
+          "feedback": ""
+        },
+        {
+          "word": "approve",
+          "status": "pending",
+          "feedback": ""
+        },
+        {
+          "word": "assess",
+          "status": "pending",
+          "feedback": ""
+        },
+        {
+          "word": "arbitrary",
+          "status": "pending",
+          "feedback": ""
+        }
+      ],
       "counts": {
         "results": 1,
         "sources": 1,
-        "learning_records": 0
+        "learning_records": 10
       }
     },
     "extra": {},
@@ -267,21 +377,21 @@
     "history": []
   },
   {
-    "id": "rec_90ada1f7faf8",
-    "execution_id": "exec_607a1952aef6",
-    "task_id": "task_0acc3ccdce10",
+    "id": "rec_5418a73c2239",
+    "execution_id": "exec_c7626a46b803",
+    "task_id": "task_3ff93f483ed6",
     "task_name": "合肥每日天气",
     "task_type": "weather",
-    "scheduled_at": "2027-03-11T08:00:00+08:00",
-    "started_at": "2026-12-12T15:25:44+08:00",
-    "finished_at": "2026-12-12T15:25:44+08:00",
-    "duration_ms": 2,
+    "scheduled_at": "2026-12-24T10:02:41+08:00",
+    "started_at": "2026-12-24T10:02:41+08:00",
+    "finished_at": "2026-12-24T10:02:42+08:00",
+    "duration_ms": 1172,
     "status": "success",
     "attempt": 1,
     "trigger_source": "schedule",
-    "conversation_id": "conv_2b41cf338928",
-    "input_text": "schema_version 1 captured_at 2026-12-12T15:25:44+08:00 task_snapshot id task_0acc3ccdce10 name 合肥每日天气 type weather instruction 查询合肥当日天气，给出温度、降水、更新时间和出行提示。 source_config source mock city 合肥 date_mode today time_of_day 08:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-12 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_2b41cf338928 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction 查询合肥当日天气，给出温度、降水、更新时间和出行提示。 source_config source mock city 合肥 date_mode today timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2027-03-11T08:00:00+08:00 attempt 1 trigger_source schedule timezone Asia/Shanghai metadata task_name 合肥每日天气 task_type weather",
-    "output_text": "合肥天气查询 合肥2027-03-11 阴 9~16℃ 无明显降水，适合正常出行。 气温较为平稳。 ## 合肥天气查询\n\n- 任务：合肥每日天气（天气查询）\n- 计划时刻：2027-03-11T08:00:00+08:00\n\n| 项目 | 结果 |\n| --- | --- |\n| 城市 | 合肥 |\n| 日期 | 2027-03-11 |\n| 天气 | 阴 |\n| 气温 | 9 ~ 16 ℃ |\n| 降水量 | 0 mm |\n| 湿度 | 47% |\n| 风力 | 东北风2级 |\n| 数据更新时间 | 2027-03-11T07:50:00+08:00 |\n\n---\n\n- 内容生成引擎：本地模板（仅整理已取得数据）\n- 来源数量：1\n\n> 提示词已记录于任务的 instruction 字段；当前为本地模板引擎，未调用大模型执行该提示词。设置 LLM_MODE=api 并提供 LLM_API_KEY 后将按提示词生成。\n\n\n### 出行提示\n\n- 无明显降水，适合正常出行。\n- 气温较为平稳。 合肥2027-03-11天气数据",
+    "conversation_id": "conv_42f5798d8b53",
+    "input_text": "schema_version 1 captured_at 2026-12-24T10:02:41+08:00 task_snapshot id task_3ff93f483ed6 name 合肥每日天气 type weather instruction 调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。 source_config source https://api.open-meteo.com/v1/forecast city 合肥 date_mode today latitude 31.8206 longitude 117.2272 timezone Asia/Shanghai mode forecast timeout_seconds 15 time_of_day 08:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-24 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_42f5798d8b53 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction 调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。 source_config source https://api.open-meteo.com/v1/forecast city 合肥 date_mode today latitude 31.8206 longitude 117.2272 timezone Asia/Shanghai mode forecast timeout_seconds 15 timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2026-12-24T10:02:41+08:00 attempt 1 trigger_source manual timezone Asia/Shanghai metadata manual True task_name 合肥每日天气 task_type weather",
+    "output_text": "合肥天气查询（2026-12-24） 合肥2026-12-24 阴 2.7~7.0℃ 无明显降水，适合正常出行。 气温较为平稳。 ## 合肥天气查询（2026-12-24）\n\n- 任务：合肥每日天气（天气查询）\n- 计划时刻：2026-12-24 10:02:41\n\n| 项目 | 结果 |\n| --- | --- |\n| 城市 | 合肥 |\n| 日期 | 2026-12-24 |\n| 天气 | 阴 |\n| 气温 | 2.7 ~ 7.0 ℃ |\n| 降水量 | 0.0 mm |\n| 湿度 | 70% |\n| 风力 | 风速 6.1 km/h（约 2 级） |\n| 数据更新时间 | 2026-12-24T10:00:00+08:00 |\n\n---\n\n*数据来源：1 条，结果可核对*\n\n### 出行提示\n\n- 无明显降水，适合正常出行。\n- 气温较为平稳。 合肥2026-12-24实况与预报（Open-Meteo）",
     "error_type": "",
     "error_message": "",
     "error_traceback": "",
@@ -289,39 +399,44 @@
     "source_count": 1,
     "result_count": 1,
     "learning_count": 0,
-    "auto_summary": "合肥2027-03-11 阴 9~16℃",
-    "summary": "合肥2027-03-11 阴 9~16℃",
+    "auto_summary": "合肥2026-12-24 阴 2.7~7.0℃",
+    "summary": "合肥2026-12-24 阴 2.7~7.0℃",
     "summary_source": "auto",
     "notes": "",
-    "search_text": "合肥每日天气 weather success schedule schema_version 1 captured_at 2026-12-12T15:25:44+08:00 task_snapshot id task_0acc3ccdce10 name 合肥每日天气 type weather instruction 查询合肥当日天气，给出温度、降水、更新时间和出行提示。 source_config source mock city 合肥 date_mode today time_of_day 08:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-12 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_2b41cf338928 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction 查询合肥当日天气，给出温度、降水、更新时间和出行提示。 source_config source mock city 合肥 date_mode today timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2027-03-11T08:00:00+08:00 attempt 1 trigger_source schedule timezone Asia/Shanghai metadata task_name 合肥每日天气 task_type weather 合肥天气查询 合肥2027-03-11 阴 9~16℃ 无明显降水，适合正常出行。 气温较为平稳。 ## 合肥天气查询\n\n- 任务：合肥每日天气（天气查询）\n- 计划时刻：2027-03-11T08:00:00+08:00\n\n| 项目 | 结果 |\n| --- | --- |\n| 城市 | 合肥 |\n| 日期 | 2027-03-11 |\n| 天气 | 阴 |\n| 气温 | 9 ~ 16 ℃ |\n| 降水量 | 0 mm |\n| 湿度 | 47% |\n| 风力 | 东北风2级 |\n| 数据更新时间 | 2027-03-11T07:50:00+08:00 |\n\n---\n\n- 内容生成引擎：本地模板（仅整理已取得数据）\n- 来源数量：1\n\n> 提示词已记录于任务的 instruction 字段；当前为本地模板引擎，未调用大模型执行该提示词。设置 LLM_MODE=api 并提供 LLM_API_KEY 后将按提示词生成。\n\n\n### 出行提示\n\n- 无明显降水，适合正常出行。\n- 气温较为平稳。 合肥2027-03-11天气数据 合肥2027-03-11 阴 9~16℃ 合肥2027-03-11 阴 9~16℃",
+    "search_text": "合肥每日天气 weather success schedule schema_version 1 captured_at 2026-12-24T10:02:41+08:00 task_snapshot id task_3ff93f483ed6 name 合肥每日天气 type weather instruction 调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。 source_config source https://api.open-meteo.com/v1/forecast city 合肥 date_mode today latitude 31.8206 longitude 117.2272 timezone Asia/Shanghai mode forecast timeout_seconds 15 time_of_day 08:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-24 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_42f5798d8b53 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction 调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。 source_config source https://api.open-meteo.com/v1/forecast city 合肥 date_mode today latitude 31.8206 longitude 117.2272 timezone Asia/Shanghai mode forecast timeout_seconds 15 timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2026-12-24T10:02:41+08:00 attempt 1 trigger_source manual timezone Asia/Shanghai metadata manual True task_name 合肥每日天气 task_type weather 合肥天气查询（2026-12-24） 合肥2026-12-24 阴 2.7~7.0℃ 无明显降水，适合正常出行。 气温较为平稳。 ## 合肥天气查询（2026-12-24）\n\n- 任务：合肥每日天气（天气查询）\n- 计划时刻：2026-12-24 10:02:41\n\n| 项目 | 结果 |\n| --- | --- |\n| 城市 | 合肥 |\n| 日期 | 2026-12-24 |\n| 天气 | 阴 |\n| 气温 | 2.7 ~ 7.0 ℃ |\n| 降水量 | 0.0 mm |\n| 湿度 | 70% |\n| 风力 | 风速 6.1 km/h（约 2 级） |\n| 数据更新时间 | 2026-12-24T10:00:00+08:00 |\n\n---\n\n*数据来源：1 条，结果可核对*\n\n### 出行提示\n\n- 无明显降水，适合正常出行。\n- 气温较为平稳。 合肥2026-12-24实况与预报（Open-Meteo） 合肥2026-12-24 阴 2.7~7.0℃ 合肥2026-12-24 阴 2.7~7.0℃",
     "schema_version": 1,
-    "created_at": "2026-12-12T15:25:44+08:00",
-    "updated_at": "2026-12-12T15:26:40+08:00",
+    "created_at": "2026-12-24T10:02:41+08:00",
+    "updated_at": "2026-12-24T10:02:43+08:00",
     "annotated_at": null,
     "annotated_by": "",
     "tag_count": 0,
     "input": {
       "schema_version": 1,
-      "captured_at": "2026-12-12T15:25:44+08:00",
+      "captured_at": "2026-12-24T10:02:41+08:00",
       "task_snapshot": {
-        "id": "task_0acc3ccdce10",
+        "id": "task_3ff93f483ed6",
         "name": "合肥每日天气",
         "type": "weather",
-        "instruction": "查询合肥当日天气，给出温度、降水、更新时间和出行提示。",
+        "instruction": "调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。",
         "source_config": {
-          "source": "mock",
+          "source": "https://api.open-meteo.com/v1/forecast",
           "city": "合肥",
-          "date_mode": "today"
+          "date_mode": "today",
+          "latitude": 31.8206,
+          "longitude": 117.2272,
+          "timezone": "Asia/Shanghai",
+          "mode": "forecast",
+          "timeout_seconds": 15
         },
         "time_of_day": "08:00",
         "repeat_type": "daily",
         "weekdays": "",
         "month_day": 1,
-        "start_date": "2026-12-12",
+        "start_date": "2026-12-24",
         "end_date": "2099-12-31",
         "timezone": "Asia/Shanghai",
         "conversation_mode": "fixed",
-        "conversation_id": "conv_2b41cf338928",
+        "conversation_id": "conv_42f5798d8b53",
         "delivery": "conversation",
         "timeout_seconds": 30,
         "max_retries": 2,
@@ -329,22 +444,28 @@
         "task_status": "enabled"
       },
       "parameters": {
-        "instruction": "查询合肥当日天气，给出温度、降水、更新时间和出行提示。",
+        "instruction": "调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。",
         "source_config": {
-          "source": "mock",
+          "source": "https://api.open-meteo.com/v1/forecast",
           "city": "合肥",
-          "date_mode": "today"
+          "date_mode": "today",
+          "latitude": 31.8206,
+          "longitude": 117.2272,
+          "timezone": "Asia/Shanghai",
+          "mode": "forecast",
+          "timeout_seconds": 15
         },
         "timeout_seconds": 30,
         "max_retries": 2,
         "misfire_policy": "merge"
       },
       "schedule": {
-        "scheduled_at": "2027-03-11T08:00:00+08:00",
+        "scheduled_at": "2026-12-24T10:02:41+08:00",
         "attempt": 1,
-        "trigger_source": "schedule",
+        "trigger_source": "manual",
         "timezone": "Asia/Shanghai",
         "metadata": {
+          "manual": true,
           "task_name": "合肥每日天气",
           "task_type": "weather"
         }
@@ -352,20 +473,21 @@
     },
     "output": {
       "result": {
-        "title": "合肥天气查询",
+        "title": "合肥天气查询（2026-12-24）",
         "data": {
           "city": "合肥",
-          "date": "2027-03-11",
+          "date": "2026-12-24",
           "condition": "阴",
-          "temp_min": 9,
-          "temp_max": 16,
-          "precipitation_mm": 0,
-          "humidity": 47,
-          "wind": "东北风2级",
-          "update_time": "2027-03-11T07:50:00+08:00",
-          "source_mode": "mock"
+          "temp_min": 2.7,
+          "temp_max": 7.0,
+          "precipitation_mm": 0.0,
+          "humidity": 70,
+          "wind": "风速 6.1 km/h（约 2 级）",
+          "update_time": "2026-12-24T10:00:00+08:00",
+          "source_mode": "open_meteo",
+          "api_url": "https://api.open-meteo.com/v1/forecast?latitude=31.8206&longitude=117.2272&current=temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weather_code&timezone=Asia%2FShanghai&forecast_days=2"
         },
-        "summary": "合肥2027-03-11 阴 9~16℃",
+        "summary": "合肥2026-12-24 阴 2.7~7.0℃",
         "tips": [
           "无明显降水，适合正常出行。",
           "气温较为平稳。"
@@ -373,13 +495,13 @@
         "missing_fields": [],
         "engine": "local_template"
       },
-      "message": "## 合肥天气查询\n\n- 任务：合肥每日天气（天气查询）\n- 计划时刻：2027-03-11T08:00:00+08:00\n\n| 项目 | 结果 |\n| --- | --- |\n| 城市 | 合肥 |\n| 日期 | 2027-03-11 |\n| 天气 | 阴 |\n| 气温 | 9 ~ 16 ℃ |\n| 降水量 | 0 mm |\n| 湿度 | 47% |\n| 风力 | 东北风2级 |\n| 数据更新时间 | 2027-03-11T07:50:00+08:00 |\n\n---\n\n- 内容生成引擎：本地模板（仅整理已取得数据）\n- 来源数量：1\n\n> 提示词已记录于任务的 instruction 字段；当前为本地模板引擎，未调用大模型执行该提示词。设置 LLM_MODE=api 并提供 LLM_API_KEY 后将按提示词生成。\n\n\n### 出行提示\n\n- 无明显降水，适合正常出行。\n- 气温较为平稳。",
+      "message": "## 合肥天气查询（2026-12-24）\n\n- 任务：合肥每日天气（天气查询）\n- 计划时刻：2026-12-24 10:02:41\n\n| 项目 | 结果 |\n| --- | --- |\n| 城市 | 合肥 |\n| 日期 | 2026-12-24 |\n| 天气 | 阴 |\n| 气温 | 2.7 ~ 7.0 ℃ |\n| 降水量 | 0.0 mm |\n| 湿度 | 70% |\n| 风力 | 风速 6.1 km/h（约 2 级） |\n| 数据更新时间 | 2026-12-24T10:00:00+08:00 |\n\n---\n\n*数据来源：1 条，结果可核对*\n\n### 出行提示\n\n- 无明显降水，适合正常出行。\n- 气温较为平稳。",
       "sources": [
         {
           "kind": "weather",
-          "title": "合肥2027-03-11天气数据",
-          "url": "https://weather.example.edu.cn/合肥/2027-03-11",
-          "published_at": "2027-03-11T07:50:00+08:00"
+          "title": "合肥2026-12-24实况与预报（Open-Meteo）",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=31.8206&longitude=117.2272&current=temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weather_code&timezone=Asia%2FShanghai&forecast_days=2",
+          "published_at": "2026-12-24T10:00:00+08:00"
         }
       ],
       "learning_records": [],
@@ -394,62 +516,66 @@
     "history": []
   },
   {
-    "id": "rec_da1b521c5559",
-    "execution_id": "exec_626e808251ec",
-    "task_id": "task_1df43d6ee06e",
-    "task_name": "每日央视新闻",
-    "task_type": "news",
-    "scheduled_at": "2027-03-11T07:30:00+08:00",
-    "started_at": "2026-12-12T15:25:43+08:00",
-    "finished_at": "2026-12-12T15:25:44+08:00",
-    "duration_ms": 2,
+    "id": "rec_e0fae47c2d0a",
+    "execution_id": "exec_11277256272c",
+    "task_id": "task_3ff93f483ed6",
+    "task_name": "合肥每日天气",
+    "task_type": "weather",
+    "scheduled_at": "2026-12-24T10:02:39+08:00",
+    "started_at": "2026-12-24T10:02:39+08:00",
+    "finished_at": "2026-12-24T10:02:41+08:00",
+    "duration_ms": 1175,
     "status": "success",
     "attempt": 1,
     "trigger_source": "schedule",
-    "conversation_id": "conv_6bd53f014961",
-    "input_text": "schema_version 1 captured_at 2026-12-12T15:25:43+08:00 task_snapshot id task_1df43d6ee06e name 每日央视新闻 type news instruction 获取今日央视新闻，去重后生成简报，并注明来源、发布时间和原文链接。 source_config source mock topic 央视新闻 max_items 5 lookback_days 7 time_of_day 07:30 repeat_type daily weekdays  month_day 1 start_date 2026-12-12 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_6bd53f014961 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction 获取今日央视新闻，去重后生成简报，并注明来源、发布时间和原文链接。 source_config source mock topic 央视新闻 max_items 5 lookback_days 7 timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2027-03-11T07:30:00+08:00 attempt 1 trigger_source schedule timezone Asia/Shanghai metadata task_name 每日央视新闻 task_type news",
-    "output_text": "央视新闻新闻简报 取得 5 条新增新闻简报  ## 央视新闻新闻简报\n\n- 任务：每日央视新闻（新闻跟踪）\n- 计划时刻：2027-03-11T07:30:00+08:00\n\n本次共取得 5 条新增新闻。\n\n### 1. 教育部部署做好寒假前后校园安全与教学安排工作\n\n- 来源：央视新闻\n- 发布时间：2027-03-11T05:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/教育部部署做好寒假前后校-0\n\n### 2. 农业农村部：冬小麦播种面积稳中有增 苗情总体好于常年\n\n- 来源：央视新闻\n- 发布时间：2027-03-11T04:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/农业农村部冬小麦播种面积-1\n\n### 3. 我国多地推进医保异地就医直接结算便利化\n\n- 来源：央视网\n- 发布时间：2027-03-11T03:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/我国多地推进医保异地就医-2\n\n### 4. 全国铁路今日起实行新的列车运行图 增开多趟旅客列车\n\n- 来源：央视新闻\n- 发布时间：2027-03-11T02:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/全国铁路今日起实行新的列-3\n\n### 5. 国家统计局发布最新居民消费价格指数月度数据\n\n- 来源：新华社\n- 发布时间：2027-03-11T01:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/国家统计局发布最新居民消-4\n\n---\n\n- 内容生成引擎：本地模板（仅整理已取得数据）\n- 来源数量：5\n\n> 提示词已记录于任务的 instruction 字段；当前为本地模板引擎，未调用大模型执行该提示词。设置 LLM_MODE=api 并提供 LLM_API_KEY 后将按提示词生成。\n 教育部部署做好寒假前后校园安全与教学安排工作 我国多地推进医保异地就医直接结算便利化 全国铁路今日起实行新的列车运行图 增开多趟旅客列车 国家统计局发布最新居民消费价格指数月度数据 农业农村部：冬小麦播种面积稳中有增 苗情总体好于常年",
+    "conversation_id": "conv_42f5798d8b53",
+    "input_text": "schema_version 1 captured_at 2026-12-24T10:02:39+08:00 task_snapshot id task_3ff93f483ed6 name 合肥每日天气 type weather instruction 调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。 source_config source https://api.open-meteo.com/v1/forecast city 合肥 date_mode today latitude 31.8206 longitude 117.2272 timezone Asia/Shanghai mode forecast timeout_seconds 15 time_of_day 08:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-24 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_42f5798d8b53 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction 调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。 source_config source https://api.open-meteo.com/v1/forecast city 合肥 date_mode today latitude 31.8206 longitude 117.2272 timezone Asia/Shanghai mode forecast timeout_seconds 15 timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2026-12-24T10:02:39+08:00 attempt 1 trigger_source manual timezone Asia/Shanghai metadata manual True task_name 合肥每日天气 task_type weather",
+    "output_text": "合肥天气查询（2026-12-24） 合肥2026-12-24 阴 2.7~7.0℃ 无明显降水，适合正常出行。 气温较为平稳。 ## 合肥天气查询（2026-12-24）\n\n- 任务：合肥每日天气（天气查询）\n- 计划时刻：2026-12-24 10:02:39\n\n| 项目 | 结果 |\n| --- | --- |\n| 城市 | 合肥 |\n| 日期 | 2026-12-24 |\n| 天气 | 阴 |\n| 气温 | 2.7 ~ 7.0 ℃ |\n| 降水量 | 0.0 mm |\n| 湿度 | 70% |\n| 风力 | 风速 6.1 km/h（约 2 级） |\n| 数据更新时间 | 2026-12-24T10:00:00+08:00 |\n\n---\n\n*数据来源：1 条，结果可核对*\n\n### 出行提示\n\n- 无明显降水，适合正常出行。\n- 气温较为平稳。 合肥2026-12-24实况与预报（Open-Meteo）",
     "error_type": "",
     "error_message": "",
     "error_traceback": "",
     "engine": "local_template",
-    "source_count": 5,
+    "source_count": 1,
     "result_count": 1,
     "learning_count": 0,
-    "auto_summary": "取得 5 条新增新闻简报",
-    "summary": "取得 5 条新增新闻简报",
+    "auto_summary": "合肥2026-12-24 阴 2.7~7.0℃",
+    "summary": "合肥2026-12-24 阴 2.7~7.0℃",
     "summary_source": "auto",
     "notes": "",
-    "search_text": "每日央视新闻 news success schedule schema_version 1 captured_at 2026-12-12T15:25:43+08:00 task_snapshot id task_1df43d6ee06e name 每日央视新闻 type news instruction 获取今日央视新闻，去重后生成简报，并注明来源、发布时间和原文链接。 source_config source mock topic 央视新闻 max_items 5 lookback_days 7 time_of_day 07:30 repeat_type daily weekdays  month_day 1 start_date 2026-12-12 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_6bd53f014961 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction 获取今日央视新闻，去重后生成简报，并注明来源、发布时间和原文链接。 source_config source mock topic 央视新闻 max_items 5 lookback_days 7 timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2027-03-11T07:30:00+08:00 attempt 1 trigger_source schedule timezone Asia/Shanghai metadata task_name 每日央视新闻 task_type news 央视新闻新闻简报 取得 5 条新增新闻简报  ## 央视新闻新闻简报\n\n- 任务：每日央视新闻（新闻跟踪）\n- 计划时刻：2027-03-11T07:30:00+08:00\n\n本次共取得 5 条新增新闻。\n\n### 1. 教育部部署做好寒假前后校园安全与教学安排工作\n\n- 来源：央视新闻\n- 发布时间：2027-03-11T05:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/教育部部署做好寒假前后校-0\n\n### 2. 农业农村部：冬小麦播种面积稳中有增 苗情总体好于常年\n\n- 来源：央视新闻\n- 发布时间：2027-03-11T04:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/农业农村部冬小麦播种面积-1\n\n### 3. 我国多地推进医保异地就医直接结算便利化\n\n- 来源：央视网\n- 发布时间：2027-03-11T03:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/我国多地推进医保异地就医-2\n\n### 4. 全国铁路今日起实行新的列车运行图 增开多趟旅客列车\n\n- 来源：央视新闻\n- 发布时间：2027-03-11T02:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/全国铁路今日起实行新的列-3\n\n### 5. 国家统计局发布最新居民消费价格指数月度数据\n\n- 来源：新华社\n- 发布时间：2027-03-11T01:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/国家统计局发布最新居民消-4\n\n---\n\n- 内容生成引擎：本地模板（仅整理已取得数据）\n- 来源数量：5\n\n> 提示词已记录于任务的 instruction 字段；当前为本地模板引擎，未调用大模型执行该提示词。设置 LLM_MODE=api 并提供 LLM_API_KEY 后将按提示词生成。\n 教育部部署做好寒假前后校园安全与教学安排工作 我国多地推进医保异地就医直接结算便利化 全国铁路今日起实行新的列车运行图 增开多趟旅客列车 国家统计局发布最新居民消费价格指数月度数据 农业农村部：冬小麦播种面积稳中有增 苗情总体好于常年 取得 5 条新增新闻简报 取得 5 条新增新闻简报",
+    "search_text": "合肥每日天气 weather success schedule schema_version 1 captured_at 2026-12-24T10:02:39+08:00 task_snapshot id task_3ff93f483ed6 name 合肥每日天气 type weather instruction 调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。 source_config source https://api.open-meteo.com/v1/forecast city 合肥 date_mode today latitude 31.8206 longitude 117.2272 timezone Asia/Shanghai mode forecast timeout_seconds 15 time_of_day 08:00 repeat_type daily weekdays  month_day 1 start_date 2026-12-24 end_date 2099-12-31 timezone Asia/Shanghai conversation_mode fixed conversation_id conv_42f5798d8b53 delivery conversation timeout_seconds 30 max_retries 2 misfire_policy merge task_status enabled parameters instruction 调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。 source_config source https://api.open-meteo.com/v1/forecast city 合肥 date_mode today latitude 31.8206 longitude 117.2272 timezone Asia/Shanghai mode forecast timeout_seconds 15 timeout_seconds 30 max_retries 2 misfire_policy merge schedule scheduled_at 2026-12-24T10:02:39+08:00 attempt 1 trigger_source manual timezone Asia/Shanghai metadata manual True task_name 合肥每日天气 task_type weather 合肥天气查询（2026-12-24） 合肥2026-12-24 阴 2.7~7.0℃ 无明显降水，适合正常出行。 气温较为平稳。 ## 合肥天气查询（2026-12-24）\n\n- 任务：合肥每日天气（天气查询）\n- 计划时刻：2026-12-24 10:02:39\n\n| 项目 | 结果 |\n| --- | --- |\n| 城市 | 合肥 |\n| 日期 | 2026-12-24 |\n| 天气 | 阴 |\n| 气温 | 2.7 ~ 7.0 ℃ |\n| 降水量 | 0.0 mm |\n| 湿度 | 70% |\n| 风力 | 风速 6.1 km/h（约 2 级） |\n| 数据更新时间 | 2026-12-24T10:00:00+08:00 |\n\n---\n\n*数据来源：1 条，结果可核对*\n\n### 出行提示\n\n- 无明显降水，适合正常出行。\n- 气温较为平稳。 合肥2026-12-24实况与预报（Open-Meteo） 合肥2026-12-24 阴 2.7~7.0℃ 合肥2026-12-24 阴 2.7~7.0℃",
     "schema_version": 1,
-    "created_at": "2026-12-12T15:25:43+08:00",
-    "updated_at": "2026-12-12T15:26:40+08:00",
+    "created_at": "2026-12-24T10:02:39+08:00",
+    "updated_at": "2026-12-24T10:02:43+08:00",
     "annotated_at": null,
     "annotated_by": "",
     "tag_count": 0,
     "input": {
       "schema_version": 1,
-      "captured_at": "2026-12-12T15:25:43+08:00",
+      "captured_at": "2026-12-24T10:02:39+08:00",
       "task_snapshot": {
-        "id": "task_1df43d6ee06e",
-        "name": "每日央视新闻",
-        "type": "news",
-        "instruction": "获取今日央视新闻，去重后生成简报，并注明来源、发布时间和原文链接。",
+        "id": "task_3ff93f483ed6",
+        "name": "合肥每日天气",
+        "type": "weather",
+        "instruction": "调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。",
         "source_config": {
-          "source": "mock",
-          "topic": "央视新闻",
-          "max_items": 5,
-          "lookback_days": 7
+          "source": "https://api.open-meteo.com/v1/forecast",
+          "city": "合肥",
+          "date_mode": "today",
+          "latitude": 31.8206,
+          "longitude": 117.2272,
+          "timezone": "Asia/Shanghai",
+          "mode": "forecast",
+          "timeout_seconds": 15
         },
-        "time_of_day": "07:30",
+        "time_of_day": "08:00",
         "repeat_type": "daily",
         "weekdays": "",
         "month_day": 1,
-        "start_date": "2026-12-12",
+        "start_date": "2026-12-24",
         "end_date": "2099-12-31",
         "timezone": "Asia/Shanghai",
         "conversation_mode": "fixed",
-        "conversation_id": "conv_6bd53f014961",
+        "conversation_id": "conv_42f5798d8b53",
         "delivery": "conversation",
         "timeout_seconds": 30,
         "max_retries": 2,
@@ -457,109 +583,70 @@
         "task_status": "enabled"
       },
       "parameters": {
-        "instruction": "获取今日央视新闻，去重后生成简报，并注明来源、发布时间和原文链接。",
+        "instruction": "调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。",
         "source_config": {
-          "source": "mock",
-          "topic": "央视新闻",
-          "max_items": 5,
-          "lookback_days": 7
+          "source": "https://api.open-meteo.com/v1/forecast",
+          "city": "合肥",
+          "date_mode": "today",
+          "latitude": 31.8206,
+          "longitude": 117.2272,
+          "timezone": "Asia/Shanghai",
+          "mode": "forecast",
+          "timeout_seconds": 15
         },
         "timeout_seconds": 30,
         "max_retries": 2,
         "misfire_policy": "merge"
       },
       "schedule": {
-        "scheduled_at": "2027-03-11T07:30:00+08:00",
+        "scheduled_at": "2026-12-24T10:02:39+08:00",
         "attempt": 1,
-        "trigger_source": "schedule",
+        "trigger_source": "manual",
         "timezone": "Asia/Shanghai",
         "metadata": {
-          "task_name": "每日央视新闻",
-          "task_type": "news"
+          "manual": true,
+          "task_name": "合肥每日天气",
+          "task_type": "weather"
         }
       }
     },
     "output": {
       "result": {
-        "title": "央视新闻新闻简报",
+        "title": "合肥天气查询（2026-12-24）",
         "data": {
-          "topic": "央视新闻",
-          "date": "2027-03-11",
-          "items": [
-            {
-              "title": "教育部部署做好寒假前后校园安全与教学安排工作",
-              "publisher": "央视新闻",
-              "published_at": "2027-03-11T05:30:00+08:00",
-              "url": "https://news.example.edu.cn/央视新闻/2027-03-11/教育部部署做好寒假前后校-0"
-            },
-            {
-              "title": "农业农村部：冬小麦播种面积稳中有增 苗情总体好于常年",
-              "publisher": "央视新闻",
-              "published_at": "2027-03-11T04:30:00+08:00",
-              "url": "https://news.example.edu.cn/央视新闻/2027-03-11/农业农村部冬小麦播种面积-1"
-            },
-            {
-              "title": "我国多地推进医保异地就医直接结算便利化",
-              "publisher": "央视网",
-              "published_at": "2027-03-11T03:30:00+08:00",
-              "url": "https://news.example.edu.cn/央视新闻/2027-03-11/我国多地推进医保异地就医-2"
-            },
-            {
-              "title": "全国铁路今日起实行新的列车运行图 增开多趟旅客列车",
-              "publisher": "央视新闻",
-              "published_at": "2027-03-11T02:30:00+08:00",
-              "url": "https://news.example.edu.cn/央视新闻/2027-03-11/全国铁路今日起实行新的列-3"
-            },
-            {
-              "title": "国家统计局发布最新居民消费价格指数月度数据",
-              "publisher": "新华社",
-              "published_at": "2027-03-11T01:30:00+08:00",
-              "url": "https://news.example.edu.cn/央视新闻/2027-03-11/国家统计局发布最新居民消-4"
-            }
-          ]
+          "city": "合肥",
+          "date": "2026-12-24",
+          "condition": "阴",
+          "temp_min": 2.7,
+          "temp_max": 7.0,
+          "precipitation_mm": 0.0,
+          "humidity": 70,
+          "wind": "风速 6.1 km/h（约 2 级）",
+          "update_time": "2026-12-24T10:00:00+08:00",
+          "source_mode": "open_meteo",
+          "api_url": "https://api.open-meteo.com/v1/forecast?latitude=31.8206&longitude=117.2272&current=temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weather_code&timezone=Asia%2FShanghai&forecast_days=2"
         },
-        "summary": "取得 5 条新增新闻简报",
-        "tips": [],
+        "summary": "合肥2026-12-24 阴 2.7~7.0℃",
+        "tips": [
+          "无明显降水，适合正常出行。",
+          "气温较为平稳。"
+        ],
         "missing_fields": [],
         "engine": "local_template"
       },
-      "message": "## 央视新闻新闻简报\n\n- 任务：每日央视新闻（新闻跟踪）\n- 计划时刻：2027-03-11T07:30:00+08:00\n\n本次共取得 5 条新增新闻。\n\n### 1. 教育部部署做好寒假前后校园安全与教学安排工作\n\n- 来源：央视新闻\n- 发布时间：2027-03-11T05:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/教育部部署做好寒假前后校-0\n\n### 2. 农业农村部：冬小麦播种面积稳中有增 苗情总体好于常年\n\n- 来源：央视新闻\n- 发布时间：2027-03-11T04:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/农业农村部冬小麦播种面积-1\n\n### 3. 我国多地推进医保异地就医直接结算便利化\n\n- 来源：央视网\n- 发布时间：2027-03-11T03:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/我国多地推进医保异地就医-2\n\n### 4. 全国铁路今日起实行新的列车运行图 增开多趟旅客列车\n\n- 来源：央视新闻\n- 发布时间：2027-03-11T02:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/全国铁路今日起实行新的列-3\n\n### 5. 国家统计局发布最新居民消费价格指数月度数据\n\n- 来源：新华社\n- 发布时间：2027-03-11T01:30:00+08:00\n- 原文链接：https://news.example.edu.cn/央视新闻/2027-03-11/国家统计局发布最新居民消-4\n\n---\n\n- 内容生成引擎：本地模板（仅整理已取得数据）\n- 来源数量：5\n\n> 提示词已记录于任务的 instruction 字段；当前为本地模板引擎，未调用大模型执行该提示词。设置 LLM_MODE=api 并提供 LLM_API_KEY 后将按提示词生成。\n",
+      "message": "## 合肥天气查询（2026-12-24）\n\n- 任务：合肥每日天气（天气查询）\n- 计划时刻：2026-12-24 10:02:39\n\n| 项目 | 结果 |\n| --- | --- |\n| 城市 | 合肥 |\n| 日期 | 2026-12-24 |\n| 天气 | 阴 |\n| 气温 | 2.7 ~ 7.0 ℃ |\n| 降水量 | 0.0 mm |\n| 湿度 | 70% |\n| 风力 | 风速 6.1 km/h（约 2 级） |\n| 数据更新时间 | 2026-12-24T10:00:00+08:00 |\n\n---\n\n*数据来源：1 条，结果可核对*\n\n### 出行提示\n\n- 无明显降水，适合正常出行。\n- 气温较为平稳。",
       "sources": [
         {
-          "kind": "news",
-          "title": "教育部部署做好寒假前后校园安全与教学安排工作",
-          "url": "https://news.example.edu.cn/央视新闻/2027-03-11/教育部部署做好寒假前后校-0",
-          "published_at": "2027-03-11T05:30:00+08:00"
-        },
-        {
-          "kind": "news",
-          "title": "我国多地推进医保异地就医直接结算便利化",
-          "url": "https://news.example.edu.cn/央视新闻/2027-03-11/我国多地推进医保异地就医-2",
-          "published_at": "2027-03-11T03:30:00+08:00"
-        },
-        {
-          "kind": "news",
-          "title": "全国铁路今日起实行新的列车运行图 增开多趟旅客列车",
-          "url": "https://news.example.edu.cn/央视新闻/2027-03-11/全国铁路今日起实行新的列-3",
-          "published_at": "2027-03-11T02:30:00+08:00"
-        },
-        {
-          "kind": "news",
-          "title": "国家统计局发布最新居民消费价格指数月度数据",
-          "url": "https://news.example.edu.cn/央视新闻/2027-03-11/国家统计局发布最新居民消-4",
-          "published_at": "2027-03-11T01:30:00+08:00"
-        },
-        {
-          "kind": "news",
-          "title": "农业农村部：冬小麦播种面积稳中有增 苗情总体好于常年",
-          "url": "https://news.example.edu.cn/央视新闻/2027-03-11/农业农村部冬小麦播种面积-1",
-          "published_at": "2027-03-11T04:30:00+08:00"
+          "kind": "weather",
+          "title": "合肥2026-12-24实况与预报（Open-Meteo）",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=31.8206&longitude=117.2272&current=temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weather_code&timezone=Asia%2FShanghai&forecast_days=2",
+          "published_at": "2026-12-24T10:00:00+08:00"
         }
       ],
       "learning_records": [],
       "counts": {
         "results": 1,
-        "sources": 5,
+        "sources": 1,
         "learning_records": 0
       }
     },

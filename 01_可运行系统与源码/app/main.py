@@ -12,6 +12,17 @@ from .scheduler import SchedulerEngine
 
 app = FastAPI(title="长周期定时任务 Agent 调度与结果归档系统", version="1.0.0")
 
+
+@app.middleware("http")
+async def refresh_ui_assets(request, call_next):
+    """页面与脚本禁用缓存，避免后端改了归档视图、前端仍显示旧模板（如 null~null℃）。"""
+    response = await call_next(request)
+    path = request.url.path
+    if path == "/" or path.endswith((".html", ".js", ".css")):
+        response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate"
+    return response
+
+
 db = get_db()
 executor = Executor(db)
 scheduler_engine = SchedulerEngine(db, executor)

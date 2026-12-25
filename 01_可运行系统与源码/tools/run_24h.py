@@ -127,7 +127,7 @@ report = {
     "failed_executions": failed,
     "success_rate": round(success / total, 4) if total else 0,
     "archive_completeness": round(archived / success, 4) if success else 0,
-    "note": "本文件仅在真实连续运行脚本执行结束后生成；加速时钟模拟证据另见 simulated_24h_heartbeat.jsonl。",
+    "note": "本文件仅在真实连续运行脚本执行结束后生成；验收脚本真实墙钟心跳见 04_测试与验收/real_run_heartbeat.jsonl。",
 }
 report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 conn.close()

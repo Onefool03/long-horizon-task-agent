@@ -1,7 +1,8 @@
 """英语复习适配器。
 
-两种模式（由 source_config.mode 决定）：
-- ebbinghaus（默认用于考研词库任务）：每日新学固定数量单词，并按艾宾浩斯间隔推送当日到期复习词
+三种模式（由 source_config.mode 决定）：
+- ebbinghaus（默认用于「英语单词」任务）：每日新学固定数量单词，并按艾宾浩斯间隔推送当日到期复习词
+- weekly（用于「英语单词周测」任务）：汇总「英语单词」本周所有新学与复习单词生成周测
 - legacy：从词库随机抽取若干词并做 3/7 天抽查，保留给历史任务与验收脚本
 
 选词、复习节点全部由数据库中的 word_review_schedule 驱动，重复执行不会重复推词。
@@ -27,8 +28,68 @@ def _quiz_for(word: Dict[str, Any], enabled: bool) -> Dict[str, Any]:
     return {
         "question": f"请选择 {word['word']} 的正确释义：",
         "options": options,
-        "answer": options[0] if options else word.get("meaning", ""),
+        "answer": word.get("answer") or (options[0] if options else word.get("meaning", "")),
     }
+
+
+def _load_bank(cfg: Dict[str, Any]):
+    """按任务配置加载词库：优先本地 Access 词库，未选词库时回退历史 JSON 词库。"""
+    from .. import wordbank
+
+    table = str(cfg.get("bank_table") or "")
+    use_access = cfg.get("bank_source") == "access" or bool(table) or str(cfg.get("source") or "").startswith("access")
+    if use_access:
+        table = table or "词汇总表"
+        if not wordbank.is_valid_table(table):
+            raise ValueError(f"未知词库表：{table}")
+        items = wordbank.read_bank(table)
+        bank: List[Dict[str, Any]] = []
+        for idx, it in enumerate(items):
+            q = wordbank_word_quiz(it, items)
+            bank.append({
+                "word": it["word"],
+                "meaning": it.get("meaning", ""),
+                "example": it.get("example", ""),
+                "phonetic": it.get("phonetic", ""),
+                "example_translation": it.get("example_translation", ""),
+                "options": q["options"],
+                "answer": q["answer"],
+                "priority": 1,
+                "_order": idx,
+            })
+        meta = wordbank.bank_meta(table)
+        return bank, f"{meta['label']}（本地 Access）", f"file:///{wordbank.wordbank_path().as_posix()}"
+
+    bank_path = resolve_path(cfg.get("source_file", "data/word_bank.json"))
+    raw: List[Dict[str, Any]] = json.loads(Path(bank_path).read_text(encoding="utf-8"))
+    bank = [dict(w, _order=idx) for idx, w in enumerate(raw)]
+    return bank, "考研英语词库", f"file:///{bank_path.as_posix()}"
+
+
+def wordbank_word_quiz(entry: Dict[str, Any], bank: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """为 Access 词条生成四选一释义选项（correct 置首，按词哈希稳定抽样）。"""
+    import hashlib
+
+    answer = (entry.get("meaning") or "").strip()
+    if not answer or len(bank) < 4:
+        return {"options": [], "answer": answer}
+    digest = hashlib.md5(entry["word"].encode("utf-8")).digest()
+    start = int.from_bytes(digest[:4], "big") % len(bank)
+    distractors: List[str] = []
+    seen = {answer}
+    for offset in range(1, min(len(bank), 200)):
+        cand = (bank[(start + offset * 7) % len(bank)].get("meaning") or "").strip()
+        if cand and cand not in seen:
+            seen.add(cand)
+            distractors.append(cand)
+            if len(distractors) == 3:
+                break
+    if len(distractors) < 3:
+        return {"options": [], "answer": answer}
+    options = [answer] + distractors
+    order = sorted(range(4), key=lambda i: (digest[4 + i], i))
+    shuffled = [options[i] for i in order]
+    return {"options": shuffled, "answer": answer}
 
 
 class EnglishAdapter(BaseAdapter):
@@ -39,7 +100,67 @@ class EnglishAdapter(BaseAdapter):
         mode = str(cfg.get("mode") or "legacy")
         if mode == "ebbinghaus":
             return self._fetch_ebbinghaus(task, context, cfg)
+        if mode == "weekly":
+            return self._fetch_weekly(task, context, cfg)
         return self._fetch_legacy(task, context, cfg)
+
+    # ------------------------------------------------------------------ 周测
+    def _fetch_weekly(self, task: dict, context: ExecutionContext, cfg: Dict[str, Any]) -> AdapterResult:
+        """汇总「英语单词」本周所有新学与复习单词，生成周测内容。"""
+        from .. import wordquiz_service as wq
+        from .. import wordbank
+
+        quiz = wq.build_weekly_quiz(context.db, task["id"], day=context.scheduled_at.date())
+        words = [{
+            "word": w["word"],
+            "phonetic": w.get("phonetic", ""),
+            "meaning": w.get("meaning", ""),
+            "example": w.get("example", ""),
+            "roles": w["roles"],
+            "mode": w["mode"],
+            "new_dates": w["new_dates"],
+            "review_dates": w["review_dates"],
+            "quiz": w.get("quiz", {}),
+        } for w in quiz["words"]]
+        stats = quiz["stats"]
+        bank_title = quiz.get("bank_label") or "英语单词词库"
+        source_item = SourceItem(
+            kind="word_bank",
+            title=bank_title,
+            url=f"file:///{wordbank.wordbank_path().as_posix()}",
+            published_at=fmt(context.scheduled_at - timedelta(days=1)),
+            raw={
+                "week_start": quiz["week_start"],
+                "week_end": quiz["week_end"],
+                "study_task_id": quiz["study_task_id"],
+                "new_words": [w["word"] for w in quiz["new_words"]],
+                "review_words": [w["word"] for w in quiz["review_words"]],
+            },
+        )
+        missing = []
+        if not words:
+            missing.append("本周「英语单词」暂无新学或复习单词，请先完成每日单词学习。")
+        return AdapterResult(
+            title=f"英语单词周测（{quiz['week_start']} ~ {quiz['week_end']}）",
+            data={
+                "week_start": quiz["week_start"],
+                "week_end": quiz["week_end"],
+                "study_task_id": quiz["study_task_id"],
+                "bank_table": quiz["bank_table"],
+                "words": words,
+                "new_words": [w["word"] for w in quiz["new_words"]],
+                "review_words": [w["word"] for w in quiz["review_words"]],
+                "total_words": stats["total"],
+                "new_word_count": stats["new_count"],
+                "review_count": stats["review_count"],
+                "quiz_enabled": bool(cfg.get("quiz", True)),
+                "source_mode": "weekly_word_quiz",
+                "interactive": True,
+            },
+            sources=[source_item],
+            missing_fields=missing,
+            metadata={"source_mode": "weekly_word_quiz", "mode": "weekly", "bank_size": 0},
+        )
 
     # ------------------------------------------------------------------ 艾宾浩斯
     def _fetch_ebbinghaus(self, task: dict, context: ExecutionContext, cfg: Dict[str, Any]) -> AdapterResult:
@@ -47,8 +168,7 @@ class EnglishAdapter(BaseAdapter):
         review_limit = int(cfg.get("review_limit", 120))
         intervals = normalize_intervals(cfg.get("intervals"))
         quiz = bool(cfg.get("quiz", True))
-        bank_path = resolve_path(cfg.get("source_file", "data/word_bank.json"))
-        bank: List[Dict[str, Any]] = json.loads(Path(bank_path).read_text(encoding="utf-8"))
+        bank, bank_title, bank_url = _load_bank(cfg)
         by_word = {str(w.get("word", "")).strip(): w for w in bank}
 
         today = context.scheduled_at.date()
@@ -60,9 +180,9 @@ class EnglishAdapter(BaseAdapter):
         backlog = max(0, len(due) - review_limit)
         due = due[:review_limit]
 
-        # 新词：优先取考研精选高频词（priority=1），再取其余词；同优先级按词库顺序，保证可复现
+        # 新词：优先取高优先级词，再按词库原有顺序取词，保证可复现且 O(n)
         fresh = [w for w in bank if str(w.get("word", "")).strip() not in learned]
-        fresh.sort(key=lambda w: (int(w.get("priority") or 2), bank.index(w)))
+        fresh.sort(key=lambda w: (int(w.get("priority") or 2), int(w.get("_order") or 0)))
         picked = fresh[:new_count] if new_count > 0 else []
 
         new_words: List[Dict[str, Any]] = []
@@ -74,8 +194,10 @@ class EnglishAdapter(BaseAdapter):
             new_words.append(
                 {
                     "word": word,
+                    "phonetic": w.get("phonetic", ""),
                     "meaning": w.get("meaning", ""),
                     "example": w.get("example", ""),
+                    "example_translation": w.get("example_translation", ""),
                     "quiz": quiz_payload,
                     "stage_label": stage_label(0),
                     "next_review_on": (next_review_date(today, 0, intervals) or today).isoformat(),
@@ -112,8 +234,10 @@ class EnglishAdapter(BaseAdapter):
             review_words.append(
                 {
                     "word": word,
+                    "phonetic": known.get("phonetic", ""),
                     "meaning": known.get("meaning", ""),
                     "example": known.get("example", ""),
+                    "example_translation": known.get("example_translation", ""),
                     "stage": stage_before,
                     "stage_label": review_label(stage_before),
                     "due_on": row.get("next_review_on"),
@@ -147,8 +271,8 @@ class EnglishAdapter(BaseAdapter):
 
         source_item = SourceItem(
             kind="word_bank",
-            title="考研英语词库",
-            url=f"file:///{bank_path.as_posix()}",
+            title=bank_title,
+            url=bank_url,
             published_at=fmt(context.scheduled_at - timedelta(days=1)),
             raw={
                 "bank_size": len(bank),
@@ -158,7 +282,7 @@ class EnglishAdapter(BaseAdapter):
             },
         )
         return AdapterResult(
-            title=f"考研英语每日学习（{today.isoformat()}）",
+            title=f"英语单词每日学习（{today.isoformat()}）",
             data={
                 "date": today.isoformat(),
                 "new_words": new_words,

@@ -1,15 +1,16 @@
 {
-  "in_process_startup_latency_ms": 760,
+  "in_process_startup_latency_ms": 700,
   "startup_latency_source": "验收脚本进程内初始化（含建表、恢复、4 个任务创建）",
   "total_tasks": 4,
-  "total_executions": 362,
-  "success_executions": 361,
+  "total_executions": 15,
+  "success_executions": 14,
   "failed_executions": 1,
-  "success_rate": 0.9972,
+  "success_rate": 0.9333,
   "archive_completeness": 1.0,
-  "average_duration_ms": 5.73,
+  "average_duration_ms": 430.14,
   "conversations": 4,
-  "messages": 361,
-  "simulation_window": "2026-12-12 ~ 2027-03-11",
-  "simulation_days": 90
+  "messages": 14,
+  "execution_window": "2026-12-24T10:02:30.205138+08:00 ~ 2026-12-24T10:02:46+08:00",
+  "real_rounds": 3,
+  "data_source_mode": "real_online"
 }

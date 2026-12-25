@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <title>长周期定时任务 Agent · 调度与归档</title>
-<link rel="stylesheet" href="/style.css?v=20261212c" />
+<link rel="stylesheet" href="/style.css?v=20261225pro4" />
 </head>
 <body>
 <!-- 四极光学散景：玻璃要有光可折，才不是一张白纸 -->
@@ -17,11 +17,11 @@
 </div>
 
 <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="ic-chat" viewBox="0 0 24 24"><path d="M4.5 6.5A2.5 2.5 0 0 1 7 4h10a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 17 16H9l-4.5 4v-13.5Z"/><path d="M8.5 8.75h7M8.5 12h4.5"/></symbol>
   <symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6V12l3 1.9"/></symbol>
   <symbol id="ic-archive" viewBox="0 0 24 24"><rect x="3.6" y="4.4" width="16.8" height="4.6" rx="1.6"/><path d="M5.2 9v8.4a2 2 0 0 0 2 2h9.6a2 2 0 0 0 2-2V9"/><path d="M10 13h4"/></symbol>
   <symbol id="ic-records" viewBox="0 0 24 24"><path d="M5 4.8h14M5 10h14M5 15.2h9M5 20h6"/><circle cx="18.4" cy="17.6" r="2.6"/></symbol>
   <symbol id="ic-stats" viewBox="0 0 24 24"><path d="M4 19.5h16"/><path d="M7 16.5V11"/><path d="M12 16.5V6.8"/><path d="M17 16.5v-3.4"/></symbol>
+  <symbol id="ic-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.4" rx="7.4" ry="2.8"/><path d="M4.6 5.4v13.2c0 1.55 3.3 2.8 7.4 2.8s7.4-1.25 7.4-2.8V5.4"/><path d="M4.6 12c0 1.55 3.3 2.8 7.4 2.8s7.4-1.25 7.4-2.8"/></symbol>
   <symbol id="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 3.2v2.2M12 18.6v2.2M3.2 12h2.2M18.6 12h2.2M5.9 5.9l1.6 1.6M16.5 16.5l1.6 1.6M18.1 5.9l-1.6 1.6M7.5 16.5l-1.6 1.6"/></symbol>
   <symbol id="ic-moon" viewBox="0 0 24 24"><path d="M20 13.6A8.2 8.2 0 0 1 10.4 4a8.4 8.4 0 1 0 9.6 9.6Z"/></symbol>
   <symbol id="ic-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.2"/><path d="M15.6 15.6 20 20"/></symbol>
@@ -32,6 +32,15 @@
   <symbol id="ic-play" viewBox="0 0 24 24"><path d="M8.4 5.6 18.6 12 8.4 18.4V5.6Z"/></symbol>
   <symbol id="ic-edit" viewBox="0 0 24 24"><path d="M15.6 5.2 18.8 8.4 9.4 17.8l-3.9.7.7-3.9 9.4-9.4Z"/></symbol>
   <symbol id="ic-trash" viewBox="0 0 24 24"><path d="M5.6 7.4h12.8"/><path d="M9.4 7.4V5.6h5.2v1.8"/><path d="M7.2 7.4l.8 11.2h8l.8-11.2"/></symbol>
+  <symbol id="ic-book" viewBox="0 0 24 24"><path d="M4.5 5.2A2.2 2.2 0 0 1 6.7 3h4.1c1.3 0 2.2.9 2.2 2.2v15.6c0-1.1-.9-2-2.2-2H6.7a2.2 2.2 0 0 1-2.2-2.2V5.2Z"/><path d="M19.5 5.2A2.2 2.2 0 0 0 17.3 3h-4.1c-1.3 0-2.2.9-2.2 2.2v15.6c0-1.1.9-2 2.2-2h4.1a2.2 2.2 0 0 0 2.2-2.2V5.2Z"/></symbol>
+  <symbol id="ic-volume" viewBox="0 0 24 24"><path d="M4.5 9.2h3.1l4.2-3.4v12.4l-4.2-3.4H4.5z"/><path d="M15.2 8.8a4.6 4.6 0 0 1 0 6.4"/><path d="M17.8 6.2a8.2 8.2 0 0 1 0 11.6"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24"><path d="m5 12.6 4.4 4.4L19 7.4"/></symbol>
+  <symbol id="ic-calendar" viewBox="0 0 24 24"><rect x="3.6" y="5.4" width="16.8" height="15" rx="2.6"/><path d="M3.6 9.8h16.8M8.2 3.4v4M15.8 3.4v4"/></symbol>
+  <symbol id="ic-stack" viewBox="0 0 24 24"><rect x="4.2" y="4.4" width="15.6" height="5" rx="1.8"/><rect x="4.2" y="10.2" width="15.6" height="5" rx="1.8"/><rect x="4.2" y="16" width="15.6" height="4" rx="1.8"/></symbol>
+  <symbol id="ic-filter" viewBox="0 0 24 24"><path d="M3.8 5.6h16.4L14.4 12v5.6l-4.8 2.6V12L3.8 5.6Z"/></symbol>
+  <symbol id="ic-chevron" viewBox="0 0 24 24"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"/></symbol>
+  <symbol id="ic-tag" viewBox="0 0 24 24"><path d="M11.4 4.2H5.6a1.4 1.4 0 0 0-1.4 1.4v5.8c0 .37.15.73.41.99l7.5 7.5a1.4 1.4 0 0 0 1.98 0l6.3-6.3a1.4 1.4 0 0 0 0-1.98l-7.5-7.5a1.4 1.4 0 0 0-.99-.41Z"/><circle cx="8.4" cy="8.4" r="1.15" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="ic-sort" viewBox="0 0 24 24"><path d="M7 4.8v14.4"/><path d="m4.2 16.4 2.8 2.8 2.8-2.8"/><path d="M17 19.2V4.8"/><path d="m14.2 7.6 2.8-2.8 2.8 2.8"/></symbol>
 </svg>
 
 <div class="app-shell sidebar-rail desktop-workbench">
@@ -46,8 +55,7 @@
 
     <nav class="rail-nav" id="railNav" aria-label="主导航">
       <span class="seg-pill" id="segPill" aria-hidden="true"></span>
-      <button class="tab active tap-target" data-tab="chat"><svg class="ic"><use href="#ic-chat"/></svg><span>对话</span></button>
-      <button class="tab tap-target" data-tab="tasks"><svg class="ic"><use href="#ic-clock"/></svg><span>任务</span></button>
+      <button class="tab active tap-target" data-tab="tasks"><svg class="ic"><use href="#ic-clock"/></svg><span>任务与数据库</span></button>
       <button class="tab tap-target" data-tab="archive"><svg class="ic"><use href="#ic-archive"/></svg><span>归档</span></button>
       <button class="tab tap-target" data-tab="records"><svg class="ic"><use href="#ic-records"/></svg><span>执行记录</span></button>
       <button class="tab tap-target" data-tab="stats"><svg class="ic"><use href="#ic-stats"/></svg><span>统计</span></button>
@@ -66,55 +74,28 @@
   <div class="workbench">
     <header class="topbar">
       <div class="topbar-title">
-        <h1 id="pageTitle">对话</h1>
-        <p id="pageSubtitle">任务结果会按任务名和计划时刻标注</p>
+        <h1 id="pageTitle">任务与数据库</h1>
+        <p id="pageSubtitle">每行一个任务，集中查看调度状态与 Access 归档库</p>
       </div>
       <div class="top-meta">
+        <span class="clock-date" id="clockDate"></span>
         <span class="clock capsule-num" id="clock">--:--:--</span>
         <span class="tz">Asia/Shanghai</span>
       </div>
     </header>
 
     <main>
-      <!-- 对话视图 -->
-      <section class="view active" id="view-chat">
-        <div class="chat-layout">
-          <aside class="sidebar glass-card card-r22">
-            <div class="side-title">
-              <span>对话列表</span>
-              <button class="icon-btn tap-target" id="refreshConv" title="刷新对话列表"><svg class="ic"><use href="#ic-refresh"/></svg></button>
-            </div>
-            <div id="convList" class="conv-list"></div>
-          </aside>
-
-          <div class="chat-area glass-card card-r28">
-            <div class="chat-head">
-              <div>
-                <h2 id="convTitle">选择一个对话</h2>
-                <p id="convSubtitle">任务结果会按任务名和计划时刻标注</p>
-              </div>
-              <div class="head-actions">
-                <button class="btn ghost tap-target" id="newConvBtn">新建对话</button>
-                <button class="btn primary tap-target" id="addTaskFromChat"><svg class="ic"><use href="#ic-plus"/></svg>添加任务</button>
-              </div>
-            </div>
-            <div id="taskCardStrip" class="task-card-strip"></div>
-            <div id="messages" class="messages"></div>
-            <div class="composer">
-              <input id="messageInput" placeholder="输入消息（非任务执行，仅用于对话记录）" />
-              <button class="btn primary tap-target" id="sendMessage">发送</button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 任务视图 -->
-      <section class="view" id="view-tasks">
+      <!-- 任务与数据库一体化视图 -->
+      <section class="view active" id="view-tasks">
         <div class="section-head">
           <span class="section-meta" id="taskMeta"></span>
-          <button class="btn primary tap-target" id="addTaskBtn"><svg class="ic"><use href="#ic-plus"/></svg>新建任务</button>
+          <div class="filter-actions">
+            <button class="btn tap-target" id="buildAllDbBtn"><svg class="ic"><use href="#ic-refresh"/></svg>生成全部</button>
+            <button class="btn primary tap-target" id="addTaskBtn"><svg class="ic"><use href="#ic-plus"/></svg>新建任务</button>
+          </div>
         </div>
-        <div id="taskGrid" class="task-grid"></div>
+        <div class="db-dir-note glass-inset" id="dbDirNote"></div>
+        <div id="taskGrid" class="task-list"></div>
       </section>
 
       <!-- 归档视图 -->
@@ -126,18 +107,18 @@
             <a class="btn tap-target" href="/api/archive/export?format=json" download><svg class="ic"><use href="#ic-down"/></svg>JSON</a>
           </div>
         </div>
-        <div class="filters glass-inset">
-          <label class="field"><span>任务</span><select id="filterTask"><option value="">全部任务</option></select></label>
-          <label class="field"><span>状态</span>
+        <div class="filters filters-pro glass-inset">
+          <label class="field f-task"><span><svg class="ic"><use href="#ic-stack"/></svg>任务</span><select id="filterTask"><option value="">全部任务</option></select></label>
+          <label class="field f-status"><span><svg class="ic"><use href="#ic-filter"/></svg>状态</span>
             <select id="filterStatus">
               <option value="">全部状态</option>
               <option value="success">成功</option><option value="failed">失败</option>
               <option value="queued">排队中</option><option value="running">运行中</option><option value="manual">人工</option>
             </select>
           </label>
-          <label class="field"><span>起始</span><input type="date" id="filterFrom" /></label>
-          <label class="field"><span>截止</span><input type="date" id="filterTo" /></label>
-          <button class="btn primary tap-target" id="filterBtn"><svg class="ic"><use href="#ic-search"/></svg>查询</button>
+          <label class="field f-from"><span><svg class="ic"><use href="#ic-calendar"/></svg>起始</span><input type="date" id="filterFrom" /></label>
+          <label class="field f-to"><span><svg class="ic"><use href="#ic-calendar"/></svg>截止</span><input type="date" id="filterTo" /></label>
+          <button class="btn primary tap-target filter-submit" id="filterBtn"><svg class="ic"><use href="#ic-search"/></svg>查询</button>
         </div>
         <div class="table-wrap glass-card card-r22">
           <table class="data-table">
@@ -158,9 +139,9 @@
           </div>
         </div>
         <div id="recordFacets" class="facet-bar"></div>
-        <div class="filters record-filters glass-inset">
-          <label class="field grow"><span>关键词</span><input id="recQ" placeholder="任务 / 参数 / 输出 / 错误 / 总结 / 备注 / 标签" /></label>
-          <label class="field"><span>状态</span>
+        <div class="filters record-filters filters-pro glass-inset">
+          <label class="field grow f-no-chevron"><span><svg class="ic"><use href="#ic-search"/></svg>关键词</span><input id="recQ" placeholder="任务 / 参数 / 输出 / 错误 / 总结 / 备注 / 标签" /></label>
+          <label class="field"><span><svg class="ic"><use href="#ic-filter"/></svg>状态</span>
             <select id="recStatus">
               <option value="">全部状态</option>
               <option value="success">成功</option><option value="failed">失败</option>
@@ -168,13 +149,13 @@
               <option value="manual">人工</option>
             </select>
           </label>
-          <label class="field"><span>任务</span><select id="recTask"><option value="">全部任务</option></select></label>
-          <label class="field"><span>标签</span><select id="recTag"><option value="">全部标签</option></select></label>
-          <label class="field"><span>标签模式</span><select id="recTagMode"><option value="any">任一标签</option><option value="all">同时具备</option></select></label>
-          <label class="field"><span>总结来源</span><select id="recSummarySource"><option value="">全部</option><option value="auto">自动生成</option><option value="manual">人工编辑</option></select></label>
-          <label class="field"><span>起始</span><input type="date" id="recFrom" /></label>
-          <label class="field"><span>截止</span><input type="date" id="recTo" /></label>
-          <label class="field"><span>排序</span>
+          <label class="field"><span><svg class="ic"><use href="#ic-stack"/></svg>任务</span><select id="recTask"><option value="">全部任务</option></select></label>
+          <label class="field"><span><svg class="ic"><use href="#ic-tag"/></svg>标签</span><select id="recTag"><option value="">全部标签</option></select></label>
+          <label class="field adv"><span><svg class="ic"><use href="#ic-tag"/></svg>标签模式</span><select id="recTagMode"><option value="any">任一标签</option><option value="all">同时具备</option></select></label>
+          <label class="field adv"><span><svg class="ic"><use href="#ic-edit"/></svg>总结来源</span><select id="recSummarySource"><option value="">全部</option><option value="auto">自动生成</option><option value="manual">人工编辑</option></select></label>
+          <label class="field adv"><span><svg class="ic"><use href="#ic-calendar"/></svg>起始</span><input type="date" id="recFrom" /></label>
+          <label class="field adv"><span><svg class="ic"><use href="#ic-calendar"/></svg>截止</span><input type="date" id="recTo" /></label>
+          <label class="field adv"><span><svg class="ic"><use href="#ic-sort"/></svg>排序</span>
             <select id="recSort">
               <option value="scheduled_at">按计划时刻</option>
               <option value="finished_at">按完成时刻</option>
@@ -184,8 +165,9 @@
             </select>
           </label>
           <div class="filter-actions">
-            <button class="btn primary tap-target" id="recSearchBtn">查询</button>
+            <button class="btn ghost tap-target" id="recMoreBtn" type="button" aria-expanded="false" aria-controls="view-records">更多筛选</button>
             <button class="btn ghost tap-target" id="recResetBtn">重置</button>
+            <button class="btn primary tap-target filter-submit" id="recSearchBtn"><svg class="ic"><use href="#ic-search"/></svg>查询</button>
           </div>
         </div>
         <div class="table-wrap glass-card card-r22">
@@ -210,6 +192,7 @@
           <div id="logList" class="log-list"></div>
         </div>
       </section>
+
     </main>
   </div>
 </div>
@@ -234,20 +217,15 @@
         <label>任务名称<input name="name" required placeholder="例如：合肥每日天气" /></label>
         <label>任务类型<select name="type" id="taskType"></select></label>
         <label>执行时刻<input name="time_of_day" type="time" value="07:30" required /></label>
-        <label>重复周期<select name="repeat_type"><option value="daily">每天</option><option value="weekly">每周</option><option value="monthly">每月</option><option value="once">一次性</option></select></label>
+        <label>重复周期<select name="repeat_type"><option value="hourly">每小时</option><option value="daily">每天</option><option value="weekly">每周</option><option value="monthly">每月</option><option value="once">一次性</option></select></label>
         <label>开始日期<input name="start_date" type="date" required /></label>
         <label>结束日期<input name="end_date" type="date" required /></label>
         <label>星期（每周，1-7 逗号分隔）<input name="weekdays" placeholder="1,3,5" /></label>
         <label>每月几日<input name="month_day" type="number" min="1" max="31" value="1" /></label>
-        <label>对话模式<select name="conversation_mode"><option value="fixed">持续使用指定对话</option><option value="new">每次执行新建对话</option></select></label>
-        <label>绑定对话<select name="conversation_id" id="conversationSelect"><option value="">自动创建</option></select></label>
         <label>超时（秒）<input name="timeout_seconds" type="number" value="30" /></label>
         <label>最大重试<input name="max_retries" type="number" value="2" /></label>
         <label>错过策略<select name="misfire_policy"><option value="skip">跳过</option><option value="merge">合并补查</option><option value="manual">人工补跑</option></select></label>
-        <label>结果投递<select name="delivery"><option value="conversation">对话展示</option><option value="conversation+archive">对话+归档</option></select></label>
       </div>
-      <label>任务指令<textarea name="instruction" rows="2"></textarea></label>
-      <label>来源配置（JSON，留空使用模板默认）<textarea name="source_config" rows="4"></textarea></label>
       <div class="modal-actions">
         <button type="button" class="btn ghost tap-target" id="cancelTask">取消</button>
         <button type="submit" class="btn primary tap-target">保存任务</button>
@@ -267,6 +245,62 @@
   </div>
 </div>
 
+<!-- 人民币汇率速览：固定基准 CNY + 目标币种切换 -->
+<div class="modal-mask" id="exchangeModal">
+  <div class="modal glass-sheet card-r28" id="exchangeModalCard">
+    <div class="modal-head">
+      <div>
+        <h3 id="exchangeModalTitle">每日人民币汇率速览</h3>
+        <p class="run-sub">基准货币固定为人民币 CNY，可切换目标币种</p>
+      </div>
+      <button class="icon-btn tap-target" id="closeExchangeModal"><svg class="ic"><use href="#ic-close"/></svg></button>
+    </div>
+    <div id="exchangeModalBody" class="modal-body exchange-body"></div>
+  </div>
+</div>
+
+<!-- 五大联赛赛事速览：联赛切换 -->
+<div class="modal-mask" id="sportsModal">
+  <div class="modal glass-sheet card-r28" id="sportsModalCard">
+    <div class="modal-head">
+      <div>
+        <h3 id="sportsModalTitle">每日五大联赛赛事速览</h3>
+        <p class="run-sub">可多选切换查询的联赛，保存后每日定时执行同步生效</p>
+      </div>
+      <button class="icon-btn tap-target" id="closeSportsModal"><svg class="ic"><use href="#ic-close"/></svg></button>
+    </div>
+    <div id="sportsModalBody" class="modal-body exchange-body"></div>
+  </div>
+</div>
+
+<!-- 每日待办提醒：三端只读采集状态 + 可勾选待办清单 -->
+<div class="modal-mask" id="todoModal">
+  <div class="modal wide todo-modal glass-sheet card-r28" id="todoModalCard">
+    <div class="modal-head">
+      <div>
+        <h3 id="todoModalTitle">每日待办提醒</h3>
+        <p id="todoModalSubtitle" class="run-sub">微信 · 钉钉 · QQ 只读总结，整理今天需要完成的事情</p>
+      </div>
+      <button class="icon-btn tap-target" id="closeTodoModal" aria-label="关闭待办清单"><svg class="ic"><use href="#ic-close"/></svg></button>
+    </div>
+    <div id="todoModalBody" class="modal-body todo-body"></div>
+  </div>
+</div>
+
+<!-- 通用任务立即执行交互弹窗 -->
+<div class="modal-mask" id="runModal">
+  <div class="modal wide glass-sheet card-r28" id="runModalCard">
+    <div class="modal-head">
+      <div>
+        <h3 id="runModalTitle">立即执行</h3>
+        <p id="runModalSubtitle" class="run-sub"></p>
+      </div>
+      <button class="icon-btn tap-target" id="closeRunModal"><svg class="ic"><use href="#ic-close"/></svg></button>
+    </div>
+    <div id="runModalBody" class="modal-body run-body"></div>
+  </div>
+</div>
+
 <!-- 执行记录详情 / 标注弹窗 -->
 <div class="modal-mask" id="recordModal">
   <div class="modal wide glass-sheet card-r28" id="recordModalCard">
@@ -278,8 +312,50 @@
   </div>
 </div>
 
+<!-- 「英语单词」交互练习弹窗（首次选择词库 → 新学 / 复习） -->
+<div class="modal-mask" id="wordStudyModal">
+  <div class="modal wide word-study-modal glass-sheet card-r28" id="wordStudyCard">
+    <div class="modal-head ws-head">
+      <div class="ws-head-left">
+        <span class="ws-logo" aria-hidden="true"><svg class="ic"><use href="#ic-book"/></svg></span>
+        <div>
+          <h3 id="wsTitle">英语单词</h3>
+          <p id="wsSubtitle">选择词库，开始今日学习</p>
+        </div>
+      </div>
+      <div class="ws-head-actions">
+        <button class="btn small ghost tap-target" id="wsSwitchBank" style="display:none">切换词库</button>
+        <button class="btn small ghost tap-target" id="wsSettingsBtn" style="display:none">学习计划</button>
+        <button class="icon-btn tap-target" id="closeWordStudy"><svg class="ic"><use href="#ic-close"/></svg></button>
+      </div>
+    </div>
+    <div id="wordStudyBody" class="modal-body ws-body"></div>
+  </div>
+</div>
+
+<!-- 「英语单词周测」交互测验弹窗 -->
+<div class="modal-mask" id="weeklyQuizModal">
+  <div class="modal wide word-study-modal glass-sheet card-r28" id="weeklyQuizCard">
+    <div class="modal-head ws-head">
+      <div class="ws-head-left">
+        <span class="ws-logo"><svg class="ic"><use href="#ic-book"/></svg></span>
+        <div>
+          <h3 id="wqTitle">英语单词周测</h3>
+          <p id="wqSubtitle">汇总「英语单词」本周所有新学与复习单词</p>
+        </div>
+      </div>
+      <div class="ws-head-actions">
+        <button class="btn small ghost tap-target" id="wqFinishTop" style="display:none">完成并归档</button>
+        <button class="icon-btn tap-target" id="closeWeeklyQuiz"><svg class="ic"><use href="#ic-close"/></svg></button>
+      </div>
+    </div>
+    <div id="weeklyQuizBody" class="modal-body ws-body"></div>
+  </div>
+</div>
+
+<div class="pro-pop-layer" id="proPopLayer" aria-hidden="true"></div>
 <div class="droplet-layer" id="dropletLayer" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/app.js?v=20261212c"></script>
+<script src="/app.js?v=20261225pro4"></script>
 </body>
 </html>

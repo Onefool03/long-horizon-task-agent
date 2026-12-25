@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T15:26:40+08:00",
-  "synced_records": 362,
-  "total_executions": 362,
+  "generated_at": "2026-12-24T10:02:44+08:00",
+  "synced_records": 15,
+  "total_executions": 15,
   "schema_tables": [
     "execution_records",
     "record_tags",
@@ -11,11 +11,11 @@
     "execution_record_fts"
   ],
   "record_stats": {
-    "total_executions": 362,
-    "total_records": 362,
+    "total_executions": 15,
+    "total_records": 15,
     "coverage": 1.0,
-    "input_captured": 362,
-    "output_captured": 362,
+    "input_captured": 15,
+    "output_captured": 15,
     "error_captured": 1,
     "failed_records": 1,
     "failed_with_error": 1,
@@ -25,180 +25,180 @@
   },
   "annotation_examples": [
     {
-      "record_id": "rec_f1bcccab2002",
-      "execution_id": "exec_c6cba7189cb9",
+      "record_id": "rec_31d66240cb74",
+      "execution_id": "exec_c40ec2e291b5",
       "task_type": "weather",
       "summary_source": "manual",
       "tags": [
-        "重要",
         "待复核",
-        "天气"
+        "天气",
+        "重要"
       ],
       "history_count": 3
     },
     {
-      "record_id": "rec_bf527c40c374",
-      "execution_id": "exec_396a4b6d3309",
+      "record_id": "rec_9f3f82eb1e71",
+      "execution_id": "exec_519d349a9497",
       "task_type": "weather",
       "summary_source": "manual",
       "tags": [
-        "重要",
         "待复核",
-        "天气"
+        "天气",
+        "重要"
       ],
       "history_count": 3
     },
     {
-      "record_id": "rec_df7ffddacb27",
-      "execution_id": "exec_93449d852b23",
+      "record_id": "rec_ec533e841af6",
+      "execution_id": "exec_e077e3c443a7",
       "task_type": "news",
       "summary_source": "manual",
       "tags": [
+        "待复核",
         "新闻",
-        "重要",
+        "重要"
+      ],
+      "history_count": 3
+    },
+    {
+      "record_id": "rec_ddbe5adb45ec",
+      "execution_id": "exec_c8ac87870c46",
+      "task_type": "news",
+      "summary_source": "manual",
+      "tags": [
+        "待复核",
+        "新闻",
+        "重要"
+      ],
+      "history_count": 3
+    },
+    {
+      "record_id": "rec_21425708ab75",
+      "execution_id": "exec_03ebfbb86ac4",
+      "task_type": "history",
+      "summary_source": "manual",
+      "tags": [
+        "历史",
         "待复核"
       ],
       "history_count": 3
     },
     {
-      "record_id": "rec_28d9e8387a9c",
-      "execution_id": "exec_4cea1ec2c267",
-      "task_type": "news",
+      "record_id": "rec_29822b53551a",
+      "execution_id": "exec_dd7823a919b3",
+      "task_type": "history",
       "summary_source": "manual",
       "tags": [
-        "新闻",
-        "重要",
+        "历史",
         "待复核"
       ],
       "history_count": 3
     },
     {
-      "record_id": "rec_da4491a97eed",
-      "execution_id": "exec_8543b249ea76",
-      "task_type": "history",
-      "summary_source": "manual",
-      "tags": [
-        "待复核",
-        "历史"
-      ],
-      "history_count": 3
-    },
-    {
-      "record_id": "rec_2de3b2e920f8",
-      "execution_id": "exec_61433f90eec4",
-      "task_type": "history",
-      "summary_source": "manual",
-      "tags": [
-        "待复核",
-        "历史"
-      ],
-      "history_count": 3
-    },
-    {
-      "record_id": "rec_d2e64d0b81ae",
-      "execution_id": "exec_6e0d8743ae89",
+      "record_id": "rec_af104bea7bd6",
+      "execution_id": "exec_23e306058dbb",
       "task_type": "english",
       "summary_source": "manual",
       "tags": [
-        "待复核",
-        "英语"
+        "英语",
+        "待复核"
       ],
       "history_count": 3
     },
     {
-      "record_id": "rec_7f8f873aa7d5",
-      "execution_id": "exec_c70ed1de01ce",
+      "record_id": "rec_888c9b2b5918",
+      "execution_id": "exec_19bf9ab2e3b1",
       "task_type": "english",
       "summary_source": "manual",
       "tags": [
-        "待复核",
-        "英语"
+        "英语",
+        "待复核"
       ],
       "history_count": 3
     }
   ],
   "tag_dictionary": [
     {
-      "id": "tag_becef652eca9",
+      "id": "tag_44c207e24201",
       "name": "待复核",
       "color": "#d98a00",
       "description": "结果需要人工核对",
-      "created_at": "2026-12-12T15:26:40+08:00",
-      "updated_at": "2026-12-12T15:26:40+08:00",
+      "created_at": "2026-12-24T10:02:43+08:00",
+      "updated_at": "2026-12-24T10:02:43+08:00",
       "usage_count": 8
     },
     {
-      "id": "tag_8c2dec425952",
+      "id": "tag_c0960c5c31be",
       "name": "重要",
       "color": "#d03a3a",
       "description": "需要重点关注的记录",
-      "created_at": "2026-12-12T15:26:40+08:00",
-      "updated_at": "2026-12-12T15:26:40+08:00",
+      "created_at": "2026-12-24T10:02:43+08:00",
+      "updated_at": "2026-12-24T10:02:43+08:00",
       "usage_count": 4
     },
     {
-      "id": "tag_d1210ba09a7b",
+      "id": "tag_09a2ab80f93d",
       "name": "历史",
       "color": "#8b5cf6",
       "description": "",
-      "created_at": "2026-12-12T15:26:40+08:00",
-      "updated_at": "2026-12-12T15:26:40+08:00",
+      "created_at": "2026-12-24T10:02:43+08:00",
+      "updated_at": "2026-12-24T10:02:43+08:00",
       "usage_count": 2
     },
     {
-      "id": "tag_f59f6eac50a8",
+      "id": "tag_82f6f3c35ae2",
       "name": "天气",
       "color": "#d98a00",
       "description": "",
-      "created_at": "2026-12-12T15:26:40+08:00",
-      "updated_at": "2026-12-12T15:26:40+08:00",
+      "created_at": "2026-12-24T10:02:43+08:00",
+      "updated_at": "2026-12-24T10:02:43+08:00",
       "usage_count": 2
     },
     {
-      "id": "tag_5a8b0347e6f7",
+      "id": "tag_85112535f94a",
       "name": "新闻",
       "color": "#ec4899",
       "description": "",
-      "created_at": "2026-12-12T15:26:40+08:00",
-      "updated_at": "2026-12-12T15:26:40+08:00",
+      "created_at": "2026-12-24T10:02:43+08:00",
+      "updated_at": "2026-12-24T10:02:43+08:00",
       "usage_count": 2
     },
     {
-      "id": "tag_c3a4ddb58e39",
+      "id": "tag_16ed73877149",
       "name": "英语",
       "color": "#3b6cf6",
       "description": "",
-      "created_at": "2026-12-12T15:26:40+08:00",
-      "updated_at": "2026-12-12T15:26:40+08:00",
+      "created_at": "2026-12-24T10:02:43+08:00",
+      "updated_at": "2026-12-24T10:02:43+08:00",
       "usage_count": 2
     },
     {
-      "id": "tag_d5a4ab162d69",
+      "id": "tag_fb0c3cf2baf3",
       "name": "故障复盘",
       "color": "#0ea5e9",
       "description": "用于失败原因分析与重试策略复盘",
-      "created_at": "2026-12-12T15:26:40+08:00",
-      "updated_at": "2026-12-12T15:26:40+08:00",
+      "created_at": "2026-12-24T10:02:43+08:00",
+      "updated_at": "2026-12-24T10:02:43+08:00",
       "usage_count": 1
     },
     {
-      "id": "tag_1d862ef9f001",
+      "id": "tag_620543abc6b8",
       "name": "数据不足",
       "color": "#8b5cf6",
       "description": "来源字段缺失，需补充数据源",
-      "created_at": "2026-12-12T15:26:40+08:00",
-      "updated_at": "2026-12-12T15:26:40+08:00",
+      "created_at": "2026-12-24T10:02:43+08:00",
+      "updated_at": "2026-12-24T10:02:43+08:00",
       "usage_count": 0
     }
   ],
   "search_cases": [
     {
-      "name": "按时间范围（2026-12-12 ~ 2026-12-16）",
+      "name": "按时间范围（2026-12-24）",
       "params": {
-        "date_from": "2026-12-12",
-        "date_to": "2026-12-16"
+        "date_from": "2026-12-24",
+        "date_to": "2026-12-25"
       },
-      "total": 20,
+      "total": 15,
       "passed": true
     },
     {
@@ -214,7 +214,7 @@
       "params": {
         "status": "success,failed"
       },
-      "total": 362,
+      "total": 15,
       "passed": true
     },
     {
@@ -222,23 +222,23 @@
       "params": {
         "q": "合肥"
       },
-      "total": 90,
+      "total": 4,
       "passed": true
     },
     {
-      "name": "按关键词（多词 AND：央视 新闻）",
+      "name": "按关键词（中文子串：国内要闻）",
       "params": {
-        "q": "央视 新闻"
+        "q": "国内要闻"
       },
-      "total": 90,
+      "total": 3,
       "passed": true
     },
     {
-      "name": "按关键词（历史事件）",
+      "name": "按关键词（历史年份：2001）",
       "params": {
-        "q": "西安事变"
+        "q": "2001"
       },
-      "total": 1,
+      "total": 4,
       "passed": true
     },
     {
@@ -263,7 +263,7 @@
       "params": {
         "task_type": "weather"
       },
-      "total": 90,
+      "total": 4,
       "passed": true
     },
     {
@@ -271,7 +271,7 @@
       "params": {
         "task_type": "history"
       },
-      "total": 92,
+      "total": 5,
       "passed": true
     },
     {
@@ -279,7 +279,7 @@
       "params": {
         "task_type": "english"
       },
-      "total": 90,
+      "total": 3,
       "passed": true
     },
     {
@@ -301,23 +301,23 @@
     {
       "name": "组合检索（任务+状态+日期）",
       "params": {
-        "task_id": "task_0acc3ccdce10",
+        "task_id": "task_3ff93f483ed6",
         "status": "success",
-        "date_from": "2026-12-12",
-        "date_to": "2027-01-10"
+        "date_from": "2026-12-24",
+        "date_to": "2026-12-25"
       },
-      "total": 30,
+      "total": 4,
       "passed": true
     }
   ],
   "search_passed": 14,
   "search_total": 14,
   "facets": {
-    "total": 362,
+    "total": 15,
     "by_status": [
       {
         "value": "success",
-        "count": 361
+        "count": 14
       },
       {
         "value": "failed",
@@ -327,25 +327,25 @@
     "by_task_type": [
       {
         "value": "history",
-        "count": 92
-      },
-      {
-        "value": "english",
-        "count": 90
-      },
-      {
-        "value": "news",
-        "count": 90
+        "count": 5
       },
       {
         "value": "weather",
-        "count": 90
+        "count": 4
+      },
+      {
+        "value": "english",
+        "count": 3
+      },
+      {
+        "value": "news",
+        "count": 3
       }
     ],
     "by_trigger_source": [
       {
         "value": "schedule",
-        "count": 361
+        "count": 14
       },
       {
         "value": "test",
@@ -364,8 +364,8 @@
         "count": 4
       },
       {
-        "value": "新闻",
-        "color": "#ec4899",
+        "value": "历史",
+        "color": "#8b5cf6",
         "count": 2
       },
       {
@@ -374,13 +374,13 @@
         "count": 2
       },
       {
-        "value": "历史",
-        "color": "#8b5cf6",
+        "value": "天气",
+        "color": "#d98a00",
         "count": 2
       },
       {
-        "value": "天气",
-        "color": "#d98a00",
+        "value": "新闻",
+        "color": "#ec4899",
         "count": 2
       },
       {
@@ -392,8 +392,8 @@
     "annotated": 9,
     "with_notes": 9,
     "date_range": {
-      "earliest": "2026-11-02T21:00:00+08:00",
-      "latest": "2027-03-11T21:00:00+08:00"
+      "earliest": "2026-12-24T09:59:30+08:00",
+      "latest": "2026-12-24T10:02:41+08:00"
     }
   }
 }

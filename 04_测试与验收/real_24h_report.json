@@ -18,5 +18,5 @@
   "failed_executions": 0,
   "success_rate": 0,
   "archive_completeness": 0,
-  "note": "本文件仅在真实连续运行脚本执行结束后生成；加速时钟模拟证据另见 simulated_24h_heartbeat.jsonl。"
+  "note": "本文件仅在真实连续运行脚本执行结束后生成；验收脚本真实墙钟心跳见 04_测试与验收/real_run_heartbeat.jsonl。"
 }

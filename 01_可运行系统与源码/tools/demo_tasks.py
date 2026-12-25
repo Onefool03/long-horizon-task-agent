@@ -1,4 +1,8 @@
-"""演示与验收共用的任务定义：合肥天气、央视新闻、历史上的今天、考研英语每日 10 词。"""
+"""演示与验收共用的任务定义：历史上的今天、国内要闻、合肥天气、考研英语每日 10 词。
+
+前三个在线任务均使用真实公开接口（api.brtl.cn 中文历史 / 中国新闻网 RSS / Open-Meteo），
+接口失败时如实报错，不编造内容；英语任务保持本地词库 + 艾宾浩斯复习。
+"""
 from __future__ import annotations
 
 from datetime import date
@@ -59,52 +63,60 @@ def _daily(name: str, task_type: str, hhmm: str, source_config: Dict, instructio
 DEMO_TASKS: List[Dict] = [
     {
         "key": "history_today",
-        "note": "每天 07:00 取「历史上的今天」，未收录日期按最近日期回退并标注",
+        "note": "每天 07:00 调用 api.brtl.cn 真实中文历史接口，取当天的历史事件并保留接口来源",
         "payload": _daily(
             "历史上的今天",
             "history",
             "07:00",
             {
-                "source": "fixture",
-                "fixture_file": "data/history_fixture.json",
+                "source": "https://api.brtl.cn/api/history",
                 "max_items": 3,
-                "fallback": "nearest",
+                "timeout_seconds": 15,
             },
-            "查询今天的历史事件，给出年份、事件与简要背景，并注明数据来源。",
+            "调用 api.brtl.cn 真实中文历史接口获取当天历史事件，保留年份、事件原文与来源链接；接口失败时如实提示，不编造。",
         ),
     },
     {
         "key": "cctv_news_daily",
-        "note": "每天 07:30 获取央视新闻简报，带来源与原文链接",
+        "note": "每天 07:30 从中国新闻网即时新闻 RSS 获取真实国内要闻，带来源与原文链接",
         "payload": _daily(
-            "每日央视新闻",
+            "每日国内要闻",
             "news",
             "07:30",
             {
-                "source": "mock",
-                "topic": "央视新闻",
+                "source": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+                "topic": "国内要闻",
                 "max_items": 5,
-                "lookback_days": 7,
+                "lookback_days": 0,
+                "timeout_seconds": 15,
             },
-            "获取今日央视新闻，去重后生成简报，并注明来源、发布时间和原文链接。",
+            "从中国新闻网即时新闻 RSS 获取真实国内要闻，保留标题、来源、发布时间与原文链接；接口失败时如实提示，不编造。",
         ),
     },
     {
         "key": "hefei_weather_daily",
-        "note": "每天 08:00 查询合肥当日天气并生成出行提示",
+        "note": "每天 08:00 调用 Open-Meteo 真实天气接口查询合肥当日天气并生成出行提示",
         "payload": _daily(
             "合肥每日天气",
             "weather",
             "08:00",
-            {"source": "mock", "city": "合肥", "date_mode": "today"},
-            "查询合肥当日天气，给出温度、降水、更新时间和出行提示。",
+            {
+                "source": "https://api.open-meteo.com/v1/forecast",
+                "city": "合肥",
+                "latitude": 31.8206,
+                "longitude": 117.2272,
+                "timezone": "Asia/Shanghai",
+                "mode": "forecast",
+                "timeout_seconds": 15,
+            },
+            "调用 Open-Meteo 真实天气接口获取合肥当日温度、降水、湿度、风力与实况更新时间，并生成出行提示；接口失败时如实提示，不编造。",
         ),
     },
     {
         "key": "english_daily_words",
         "note": "每天 21:00 新学 10 个考研单词，并按艾宾浩斯曲线复习到期单词",
         "payload": _daily(
-            "考研英语每日10词（艾宾浩斯复习）",
+            "英语单词",
             "english",
             "21:00",
             {

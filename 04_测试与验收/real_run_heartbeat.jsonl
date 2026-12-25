@@ -1,0 +1,9 @@
+{"mode": "REAL_CLOCK", "timestamp": "2026-12-24T10:02:30+08:00", "elapsed_seconds": 0.7, "stage": "startup", "service": "ok", "note": "建表、恢复、4 个真实在线任务创建完成"}
+{"mode": "REAL_CLOCK", "timestamp": "2026-12-24T10:02:32+08:00", "elapsed_seconds": 2.63, "stage": "real_round_1", "service": "ok", "note": "第 1 轮真实在线取数完成（4 个任务）"}
+{"mode": "REAL_CLOCK", "timestamp": "2026-12-24T10:02:36+08:00", "elapsed_seconds": 6.42, "stage": "real_round_2", "service": "ok", "note": "第 2 轮真实在线取数完成（4 个任务）"}
+{"mode": "REAL_CLOCK", "timestamp": "2026-12-24T10:02:41+08:00", "elapsed_seconds": 10.89, "stage": "real_round_3", "service": "ok", "note": "第 3 轮真实在线取数完成（4 个任务）"}
+{"mode": "REAL_CLOCK", "timestamp": "2026-12-24T10:02:42+08:00", "elapsed_seconds": 12.2, "stage": "lifecycle", "service": "ok", "note": "启停与历史保留验证完成"}
+{"mode": "REAL_CLOCK", "timestamp": "2026-12-24T10:02:42+08:00", "elapsed_seconds": 12.55, "stage": "restart_recovery", "service": "ok", "note": "幂等与重启恢复验证完成"}
+{"mode": "REAL_CLOCK", "timestamp": "2026-12-24T10:02:44+08:00", "elapsed_seconds": 14.49, "stage": "records", "service": "ok", "note": "执行记录回填、标注与检索验证完成"}
+{"mode": "REAL_CLOCK", "timestamp": "2026-12-24T10:02:46+08:00", "elapsed_seconds": 16.44, "stage": "ebbinghaus", "service": "ok", "note": "艾宾浩斯算法验证完成（独立临时库，加速时间轴）"}
+{"mode": "REAL_CLOCK", "timestamp": "2026-12-24T10:02:47+08:00", "elapsed_seconds": 16.91, "stage": "finished", "service": "ok", "note": "验收脚本执行结束"}

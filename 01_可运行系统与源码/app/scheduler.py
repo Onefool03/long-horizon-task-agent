@@ -142,6 +142,31 @@ class SchedulerEngine:
         if policy == "manual":
             self.db.log("misfire", f"{task['name']} 转入人工补跑", payload, fmt(now_dt))
             return self._create_execution(task, scheduled_at, "manual", payload)
+        # merge 策略：小时任务改为「逐槽补偿」，服务停机/休眠恢复后把错过的每个整点
+        # 都补成一条真实执行实例，避免 next_run_at 直接跳到当前整点导致整段小时计划丢失。
+        # 其他周期仍保持原来的「合并为一条」语义。
+        if task.get("repeat_type") == "hourly":
+            limit = int(CONFIG.get("hourly_catchup_limit", 24))
+            slots = [scheduled_at] + [parse(s) for s in missed]
+            created = 0
+            seen = set()
+            for slot in slots:
+                if created >= limit:
+                    break
+                key = fmt(slot)
+                if key in seen or slot > now_dt:
+                    continue
+                seen.add(key)
+                created += self._create_execution(
+                    task, slot, "queued", {**payload, "catch_up": True, "catch_up_total": min(len(slots), limit)}
+                )
+            self.db.log(
+                "misfire",
+                f"{task['name']} 逐小时补偿执行",
+                {"task_id": task["id"], "slots": len(seen), "created": created, "limit": limit},
+                fmt(now_dt),
+            )
+            return created
         return self._create_execution(task, scheduled_at, "queued", {**payload, "merged": True})
 
     def _missed_slots(self, task: dict, start, end, limit: int = 50) -> List[str]:

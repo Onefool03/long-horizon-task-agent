@@ -256,6 +256,11 @@ class Executor:
                 for row in metadata.get("word_schedule", []):
                     self._upsert_word_schedule(task["id"], row, stamp)
 
+            if task["type"] == "todo":
+                from .todo_service import ingest_todo_result
+
+                ingest_todo_result(self.db, task, ex["id"], result.data, stamp)
+
             if task["type"] == "homework":
                 processed_ids = metadata.get("processed_message_ids", [])
                 for mid in processed_ids:

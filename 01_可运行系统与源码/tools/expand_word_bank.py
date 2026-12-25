@@ -427,6 +427,126 @@ vulnerable|adj. 易受伤害的；脆弱的|Old systems are vulnerable to attack
 welfare|n. 福利；幸福|The law protects animal welfare.
 withdraw|v. 撤回；提取|He withdrew his application.
 witness|n. 目击者 v. 目睹|We witnessed a great change.
+abate|v. 减弱；减轻|The storm began to abate after midnight.
+abolish|v. 废除；取消|The committee voted to abolish the outdated rule.
+abrupt|adj. 突然的；唐突的|The meeting came to an abrupt end.
+absurd|adj. 荒谬的；荒唐的|It is absurd to blame the weather for the delay.
+abundance|n. 丰富；充裕|The region has an abundance of natural resources.
+accrue|v. 积累；产生（利息等）|Interest will accrue on the unpaid balance.
+adjacent|adj. 相邻的；毗邻的|The library is adjacent to the science building.
+admonish|v. 劝告；警告|The teacher admonished him for being late.
+affirm|v. 断言；确认|The court affirmed the original decision.
+afflict|v. 折磨；使痛苦|Drought continues to afflict the region.
+agenda|n. 议程；待议事项|Several items were added to the agenda.
+aggregate|n. 总计；集合体 v. 汇总|The aggregate cost of the project is rising.
+alienate|v. 使疏远；离间|The new policy alienated many supporters.
+allege|v. 声称；指控（未经证实）|The report alleges that the data were altered.
+analogy|n. 类比；类推|He explained the algorithm by analogy with a library.
+annex|v. 并入；附加|The university annexed the nearby research center.
+anomaly|n. 异常；反常现象|The sensor recorded an anomalous spike.
+antipathy|n. 厌恶；反感|She showed a strong antipathy to rigid schedules.
+apparatus|n. 仪器；装置；机构|The laboratory installed new measuring apparatus.
+appraisal|n. 评估；鉴定|An independent appraisal of the system was published.
+apprehend|v. 忧虑；理解；逮捕|Police apprehended the suspect at the station.
+apt|adj. 恰当的；有…倾向的|This is an apt description of the problem.
+arbitration|n. 仲裁；调解|The dispute was settled through arbitration.
+ardent|adj. 热情的；热烈的|He is an ardent supporter of open science.
+articulate|adj. 表达清晰的 v. 清晰表达|She articulated the plan in simple terms.
+ascend|v. 上升；攀登|Temperatures ascend rapidly in July.
+ascertain|v. 查明；确定|We need to ascertain the exact cause of the failure.
+ascribe|v. 把…归因于|He ascribed his success to careful planning.
+aspire|v. 渴望；有志于|Many students aspire to work in artificial intelligence.
+assent|n./v. 同意；赞成|The council gave its assent to the proposal.
+assert|v. 断言；主张|The author asserts that the data are reliable.
+assimilate|v. 吸收；同化|It takes time to assimilate new concepts.
+audit|n./v. 审计；核查|The annual audit found no irregularities.
+augment|v. 增加；扩充|Additional examples augment the training set.
+auspicious|adj. 吉利的；有利的|The launch got off to an auspicious start.
+austerity|n. 紧缩；朴素|The government introduced a period of austerity.
+autonomy|n. 自治；自主权|The team was given autonomy over its schedule.
+avert|v. 避免；转移（目光）|Regular backups avert the risk of data loss.
+baffle|v. 使困惑；难倒|The sudden change baffled the researchers.
+ballot|n. 选票；投票|The proposal was approved by ballot.
+banish|v. 放逐；消除|The decision banished all doubts about the schedule.
+barren|adj. 贫瘠的；不毛的|The soil is too barren for crops.
+bastion|n. 堡垒；据点|The lab is a bastion of basic research.
+beckon|v. 招手；吸引|New opportunities beckon graduates in AI.
+benevolent|adj. 仁慈的；善意的|The foundation made a benevolent donation.
+bewilder|v. 使迷惑；使不知所措|The complex rules bewildered new users.
+blatant|adj. 公然的；明显的|The error was a blatant violation of the spec.
+bleak|adj. 荒凉的；黯淡的|The economic outlook remains bleak.
+bolster|v. 支持；增强|The new evidence bolsters the hypothesis.
+brink|n. 边缘；临界点|The system stood on the brink of failure.
+brittle|adj. 易碎的；脆弱的|The old glass is extremely brittle.
+bureaucracy|n. 官僚机构；繁文缛节|Excessive bureaucracy slowed the approval.
+burgeon|v. 迅速发展；激增|Online learning platforms burgeon after 2020.
+bypass|v. 绕过；回避|The script bypasses the broken dependency.
+calibrate|v. 校准；标定|Technicians calibrate the sensors every month.
+candid|adj. 坦率的；直言不讳的|She gave a candid assessment of the prototype.
+captivate|v. 迷住；吸引|The demo captivated the audience.
+categorical|adj. 明确的；绝对的|The manager gave a categorical refusal.
+cater|v. 迎合；提供饮食|The platform caters to long-term task scheduling.
+caustic|adj. 腐蚀性的；尖刻的|The critique was caustic but accurate.
+censor|v. 审查；删改|The report was censored before publication.
+census|n. 人口普查；统计|The census provides reliable demographic data.
+certify|v. 证明；认证|The lab certified the instrument as accurate.
+chronic|adj. 慢性的；长期的|The system had a chronic memory leak.
+chronicle|n. 编年史 v. 记载|The diary chronicles daily life at the lab.
+clasp|v. 扣紧；握紧|He clasped the notebook tightly.
+cohesive|adj. 有凝聚力的；连贯的|The report presents a cohesive argument.
+coincide|v. 同时发生；一致|The two deadlines coincide on Friday.
+collaborate|v. 合作；协作|The two teams collaborate on the dataset.
+collateral|adj. 附带的；抵押的|The upgrade had collateral benefits.
+commemorate|v. 纪念；庆祝|The event commemorates the founding of the lab.
+compel|v. 迫使；强迫|The deadline compelled us to simplify the design.
+compile|v. 汇编；编译|We compiled the results into one table.
+comprehend|v. 理解；包含|Few users comprehend the full scheduling logic.
+concede|v. 承认；让步|He conceded that the test was incomplete.
+conceive|v. 构想；设想|She conceived the idea during a seminar.
+concise|adj. 简明的；简洁的|Please keep the summary concise.
+condone|v. 纵容；宽恕|The policy does not condone data fabrication.
+confer|v. 商议；授予|The committee conferred the award on her.
+confiscate|v. 没收；充公|Customs confiscated the undeclared equipment.
+conjecture|n./v. 推测；猜想|Without evidence, this remains mere conjecture.
+conjunction|n. 结合；连词|The report was written in conjunction with the team.
+connotation|n. 含义；言外之意|The word has a negative connotation in this context.
+conquest|n. 征服；攻克|The conquest of the summit took two days.
+conscience|n. 良心；良知|His conscience would not allow him to falsify results.
+consensus|n. 共识；一致意见|The panel reached a consensus after discussion.
+consolidate|v. 巩固；合并|The company consolidated its three databases.
+conspicuous|adj. 显眼的；引人注目的|The error was conspicuous in the final chart.
+conspire|v. 密谋；共同促成|Circumstances conspired to delay the launch.
+contemplate|v. 考虑；凝视|We contemplate a wider rollout next term.
+contend|v. 竞争；主张|Two methods contend for the same resource.
+contingent|adj. 视…而定的；偶然的|The schedule is contingent on the weather.
+contrive|v. 设法做到；策划|They contrived a clever workaround.
+converge|v. 汇聚；趋同|The two trends converge in the final quarter.
+convict|v. 判罪；证明有罪|The court convicted him of fraud.
+corroborate|v. 证实；确证|Independent logs corroborate the finding.
+counsel|n./v. 建议；咨询|The adviser counseled patience.
+counterpart|n. 对应的人或物|The Access archive has a SQLite counterpart.
+covet|v. 垂涎；渴望|The startup covets a share of the market.
+credible|adj. 可信的；可靠的|Only credible sources enter the archive.
+crumble|v. 崩塌；瓦解|The old argument crumbled under scrutiny.
+cumulative|adj. 累积的；渐增的|Cumulative errors can distort the forecast.
+daunt|v. 使气馁；使畏惧|A tight deadline did not daunt the team.
+decipher|v. 破译；解读|Researchers deciphered the encoded log.
+decisive|adj. 决定性的；果断的|The test provided decisive evidence.
+deduct|v. 扣除；推断|The system deducts the setup time from the total.
+deem|v. 认为；视为|The record is deemed complete.
+deficient|adj. 不足的；有缺陷的|The report was deficient in detail.
+deflect|v. 使偏转；转移|The shield deflected the impact.
+degrade|v. 降低；退化|Repeated retries degrade performance.
+delude|v. 欺骗；误导|Do not delude users with invented data.
+denounce|v. 谴责；告发|The paper denounces misleading metrics.
+deplete|v. 耗尽；使枯竭|Long runs deplete the battery quickly.
+deploy|v. 部署；调配|The team deployed the service on a local machine.
+deter|v. 阻止；威慑|Strict idempotency deters duplicate execution.
+devise|v. 设计；想出|We devised a simple recovery mechanism.
+diagnose|v. 诊断；判断|Logs help diagnose intermittent failures.
+diffuse|adj. 扩散的；冗长的 v. 扩散|The update diffused across all nodes.
+dilute|v. 稀释；削弱|Too many options dilute the main message.
+discern|v. 辨别；看出|Users can discern simulated data from real data.
 """
 
 POS_RE = re.compile(r"^(?:n|v|adj|adv|prep|conj|pron)\.\s*")

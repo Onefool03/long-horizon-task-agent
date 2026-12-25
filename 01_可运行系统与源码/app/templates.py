@@ -54,6 +54,62 @@ TASK_TEMPLATES: Dict[str, Dict[str, Any]] = {
         },
         "default_time": "07:00",
     },
+    "science": {
+        "label": "每日科普",
+        "description": "按当天月内日号取一条科普常识，含标题、类别与简要讲解，未收录日号如实标注。",
+        "default_instruction": "取今日科普常识一条，给出标题、类别与简要讲解，并注明数据来源。",
+        "default_source_config": {
+            "source": "fixture",
+            "fixture_file": "data/science_fixture.json",
+        },
+        "default_time": "08:00",
+    },
+    "trivia": {
+        "label": "每日冷知识",
+        "description": "按当天月内日号取一条趣味冷知识，风格偏趣味/反差/冷门，未收录日号如实标注。",
+        "default_instruction": "取今日冷知识一条，给出标题、类别与简要讲解，并注明数据来源。",
+        "default_source_config": {
+            "source": "fixture",
+            "fixture_file": "data/trivia_fixture.json",
+        },
+        "default_time": "08:00",
+    },
+    "exchange": {
+        "label": "人民币汇率速览",
+        "description": "以人民币（CNY）为固定基准，查询可切换的目标币种参考汇率，注明参考日期与来源。",
+        "default_instruction": "以人民币（CNY）为固定基准获取所选目标币种的最新参考汇率，注明日期与数据来源。",
+        "default_source_config": {
+            "source": "https://api.frankfurter.dev/v1/latest",
+            "base": "CNY",
+            "symbols": ["USD", "EUR", "JPY", "GBP", "HKD"],
+            "timeout_seconds": 15,
+        },
+        "default_time": "08:30",
+    },
+    "sports": {
+        "label": "五大联赛赛事速览",
+        "description": "通过 ESPN 公开接口查询英超、西甲、NBA、中超等所选联赛的赛程、比分与比赛状态。",
+        "default_instruction": "获取所选联赛的当日赛程与比分，注明比赛时间、状态与数据来源。",
+        "default_source_config": {
+            "source": "https://site.api.espn.com/apis/site/v2/sports",
+            "leagues": ["eng.1", "esp.1", "nba", "chn.1"],
+            "max_items_per_league": 5,
+            "timeout_seconds": 15,
+        },
+        "default_time": "08:30",
+    },
+    "todo": {
+        "label": "每日待办提醒",
+        "description": "通过 DSH『查看QQ、微信、钉钉』只读技能采集聊天中的待办、截止时间与作业通知，生成可勾选完成的每日待办清单。",
+        "default_instruction": "只读查看当前电脑可见的 QQ、微信、钉钉 会话，提取与当前登录账号有关的待办、截止时间和作业提交要求，按来源标注并给出可交互的待办清单。",
+        "default_source_config": {
+            "source": "dsbridge",
+            "dsh_bridge": "tools/dsh_chat_review_bridge.py",
+            "bridge_timeout_seconds": 45,
+            "include_kinds": ["todo", "deadline", "homework"],
+        },
+        "default_time": "20:00",
+    },
     "homework": {
         "label": "群内作业检查",
         "description": "检查新增教师消息，提取课程、作业内容和截止时间并保留原消息关联。",

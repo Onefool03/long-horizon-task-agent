@@ -12,5 +12,15 @@ __pycache__/
 app.db-wal
 app.db-shm
 Thumbs.db
+# 桌面玻璃版运行期缓存 / 启动诊断
+.desktop-glass/
+glass-error.log
 desktop.ini
 .DS_Store
+
+# 工作区备份、运行期状态与本机隐私数据（不入库）
+/.workbuddy/
+**/data/app.db.bak_*
+**/data/.guard.pid
+**/data/real_group_messages.json
+**/data/real_group_messages.before_todo_refresh.json

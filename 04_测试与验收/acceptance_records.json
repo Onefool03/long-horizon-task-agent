@@ -1,36 +1,37 @@
 {
-  "generated_at": "2026-12-12T15:26:41+08:00",
-  "scope": "4 个每日任务：历史上的今天 / 每日央视新闻 / 合肥每日天气 / 考研英语每日10词（艾宾浩斯复习）",
-  "simulation_window": "2026-12-12 ~ 2027-03-11",
+  "generated_at": "2026-12-24T10:02:46+08:00",
+  "scope": "4 个每日任务：历史上的今天 / 每日国内要闻 / 合肥每日天气 / 英语单词；在线任务全部使用真实公开接口",
+  "execution_window": "2026-12-24T10:02:30.205138+08:00 ~ 2026-12-24T10:02:46+08:00",
+  "data_source_mode": "real_online",
   "tasks": [
     {
       "key": "history_today",
-      "id": "task_44f13c2a9d5d",
+      "id": "task_3701473d3a03",
       "name": "历史上的今天",
       "type": "history",
       "time_of_day": "07:00",
-      "note": "每天 07:00 取「历史上的今天」，未收录日期按最近日期回退并标注"
+      "note": "每天 07:00 调用 api.brtl.cn 真实中文历史接口，取当天的历史事件并保留接口来源"
     },
     {
       "key": "cctv_news_daily",
-      "id": "task_1df43d6ee06e",
-      "name": "每日央视新闻",
+      "id": "task_68f1844b6224",
+      "name": "每日国内要闻",
       "type": "news",
       "time_of_day": "07:30",
-      "note": "每天 07:30 获取央视新闻简报，带来源与原文链接"
+      "note": "每天 07:30 从中国新闻网即时新闻 RSS 获取真实国内要闻，带来源与原文链接"
     },
     {
       "key": "hefei_weather_daily",
-      "id": "task_0acc3ccdce10",
+      "id": "task_3ff93f483ed6",
       "name": "合肥每日天气",
       "type": "weather",
       "time_of_day": "08:00",
-      "note": "每天 08:00 查询合肥当日天气并生成出行提示"
+      "note": "每天 08:00 调用 Open-Meteo 真实天气接口查询合肥当日天气并生成出行提示"
     },
     {
       "key": "english_daily_words",
-      "id": "task_23fbf4f12080",
-      "name": "考研英语每日10词（艾宾浩斯复习）",
+      "id": "task_b0a83a53cc59",
+      "name": "英语单词",
       "type": "english",
       "time_of_day": "21:00",
       "note": "每天 21:00 新学 10 个考研单词，并按艾宾浩斯曲线复习到期单词"
@@ -41,7 +42,7 @@
     "metrics.json",
     "one_year_simulation.json",
     "restart_recovery_test.json",
-    "simulated_24h_heartbeat.jsonl",
+    "real_run_heartbeat.jsonl",
     "real_run_notice.md",
     "test_report.md",
     "ebbinghaus_review.json",
@@ -52,12 +53,12 @@
   ],
   "coverage": {
     "task_count": 4,
-    "schedule_count": 362,
+    "schedule_count": 15,
     "executions_by_type": {
-      "history": 92,
-      "news": 90,
-      "weather": 90,
-      "english": 90
+      "history": 5,
+      "weather": 4,
+      "news": 3,
+      "english": 3
     },
     "scenario_samples": {
       "weather": 2,
@@ -77,9 +78,9 @@
       },
       "enabled": {
         "status": "enabled",
-        "next_run_at": "2026-12-13T08:00:00+08:00"
+        "next_run_at": "2026-12-25T08:00:00+08:00"
       },
-      "history_executions": 90,
+      "history_executions": 4,
       "passed": true
     },
     "dedupe": {
@@ -102,38 +103,40 @@
       "passed": true
     },
     "one_year_simulation": {
-      "period": "2026-12-12 ~ 2027-12-12",
+      "period": "2026-12-24 ~ 2027-12-24",
+      "method": "基于 compute_next_run 的一年期调度规则计算，不涉及在线取数",
       "tasks": {
         "历史上的今天": {
           "task_type": "history",
           "occurrences_in_365_days": 365,
-          "first": "2026-12-12T07:00:00+08:00",
-          "last": "2027-12-11T07:00:00+08:00"
+          "first": "2026-12-24T07:00:00+08:00",
+          "last": "2027-12-23T07:00:00+08:00"
         },
-        "每日央视新闻": {
+        "每日国内要闻": {
           "task_type": "news",
           "occurrences_in_365_days": 365,
-          "first": "2026-12-12T07:30:00+08:00",
-          "last": "2027-12-11T07:30:00+08:00"
+          "first": "2026-12-24T07:30:00+08:00",
+          "last": "2027-12-23T07:30:00+08:00"
         },
         "合肥每日天气": {
           "task_type": "weather",
           "occurrences_in_365_days": 365,
-          "first": "2026-12-12T08:00:00+08:00",
-          "last": "2027-12-11T08:00:00+08:00"
+          "first": "2026-12-24T08:00:00+08:00",
+          "last": "2027-12-23T08:00:00+08:00"
         },
-        "考研英语每日10词（艾宾浩斯复习）": {
+        "英语单词": {
           "task_type": "english",
           "occurrences_in_365_days": 365,
-          "first": "2026-12-12T21:00:00+08:00",
-          "last": "2027-12-11T21:00:00+08:00"
+          "first": "2026-12-24T21:00:00+08:00",
+          "last": "2027-12-23T21:00:00+08:00"
         }
       },
       "total_occurrences": 1460,
       "passed": true
     },
     "ebbinghaus": {
-      "generated_at": "2026-12-12T15:26:40+08:00",
+      "generated_at": "2026-12-24T10:02:46+08:00",
+      "method": "本地真实词库的加速时间轴算法验证（独立临时库，未写入验收库，不涉及在线取数）",
       "intervals_days": [
         1,
         2,
@@ -143,14 +146,19 @@
         30
       ],
       "max_reviews_per_word": 6,
-      "bank_size": 572,
-      "words_entered_plan": 572,
+      "bank_size": 692,
+      "words_entered_plan": 692,
       "words_graduated": 310,
       "stage_distribution": [
         {
+          "stage": 4,
+          "status": "learning",
+          "count": 82
+        },
+        {
           "stage": 5,
           "status": "learning",
-          "count": 262
+          "count": 300
         },
         {
           "stage": 6,
@@ -159,28 +167,30 @@
         }
       ],
       "english_executions": 90,
-      "new_words_total": 572,
-      "reviews_total": 3170,
-      "peak_reviews_in_a_day": 50,
+      "new_words_total": 692,
+      "reviews_total": 3688,
+      "peak_reviews_in_a_day": 60,
       "days_with_backlog": 0,
-      "bank_exhausted_on_day": 59,
+      "bank_exhausted_on_day": 71,
       "passed": true
     },
-    "24h_mode_label": "加速时钟模拟，详见 simulated_24h_heartbeat.jsonl；真实运行见 real_run_notice.md"
+    "data_source_mode": "real_online",
+    "24h_mode_label": "真实时钟短周期验收，未执行 24 小时连续运行；详见 real_run_notice.md"
   },
   "metrics": {
-    "in_process_startup_latency_ms": 760,
+    "in_process_startup_latency_ms": 700,
     "startup_latency_source": "验收脚本进程内初始化（含建表、恢复、4 个任务创建）",
     "total_tasks": 4,
-    "total_executions": 362,
-    "success_executions": 361,
+    "total_executions": 15,
+    "success_executions": 14,
     "failed_executions": 1,
-    "success_rate": 0.9972,
+    "success_rate": 0.9333,
     "archive_completeness": 1.0,
-    "average_duration_ms": 5.73,
+    "average_duration_ms": 430.14,
     "conversations": 4,
-    "messages": 361,
-    "simulation_window": "2026-12-12 ~ 2027-03-11",
-    "simulation_days": 90
+    "messages": 14,
+    "execution_window": "2026-12-24T10:02:30.205138+08:00 ~ 2026-12-24T10:02:46+08:00",
+    "real_rounds": 3,
+    "data_source_mode": "real_online"
   }
 }
